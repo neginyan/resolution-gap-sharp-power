@@ -7,11 +7,12 @@ Code, stored records, interval-arithmetic checks and a verification script for t
 **Paper:** T. Namba, *The sharp logarithmic lower bound on the resolution gap of the arrow of time for every state*, preprint, Zenodo (2026), doi: to be added.
 
 [![DOI](https://img.shields.io/badge/DOI-to%20be%20added-lightgrey.svg)](#citation)
+[![verify](https://github.com/neginyan/resolution-gap-sharp-power/actions/workflows/verify.yml/badge.svg)](https://github.com/neginyan/resolution-gap-sharp-power/actions/workflows/verify.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 ## The result in brief
 
-An observer sees a state of the pendulum near its upper equilibrium through Gaussian noise of width σ; the resolution gap g measures how much of the true expansion rate the blurred description loses. The logarithmic law g ≥ c′/√(ℓ + C′), ℓ = ln(1/σ), was conjectured in [Paper E](https://doi.org/10.5281/zenodo.23617342). **This paper proves it for every state, with the sharp power ℓ^{−1/2} and explicit constants.**
+An observer sees a state of the pendulum near its upper equilibrium through Gaussian noise of width σ; the resolution gap g measures how much of the true expansion rate the blurred description loses. The logarithmic law g ≥ c′/√(ℓ + C′), ℓ = ln(1/σ), was conjectured in [Paper E](https://doi.org/10.5281/zenodo.23617342). **This paper proves it for every state, with the sharp power ℓ<sup>−1/2</sup> and explicit constants.**
 
 - **Theorem 1.** Assume only a finite first moment, E|X| < ∞, and the confinement of the problem, Var(X_z) ≤ π². With c′ = 0.02106 and C′ = 2.990:
   (a) for 0 < σ ≤ 10⁻² and every state with M ≥ 112σ², g ≥ c′/√(ℓ + C′);
@@ -29,7 +30,7 @@ pip install -r requirements.txt
 python verification/quick.py          # a few seconds; no other repository needed
 ```
 
-`quick.py` reruns the interval arithmetic and regenerates the table of App. D, recomputes the constants, the bracket and the range independently in double precision, checks the identities of App. B on Gaussian mixtures, evaluates every step on representative point-mass states with the independent evaluator, summarizes the stored records of Sec. VIII again, and checks every number printed in the text (`verification/text_numbers.py`: 137 numbers, each computed, a parameter of the proof, or quoted; seven deliberately wrong values are rejected).
+`quick.py` reruns the interval arithmetic and regenerates the tables of App. D, recomputes the constants, the bracket and the range independently in double precision, checks the identities of App. B on Gaussian mixtures, evaluates every step on representative point-mass states with the independent evaluator, summarizes the stored records of Sec. VIII again, and checks every number printed in the text (`verification/text_numbers.py`: 136 numbers, each computed, a parameter of the proof, or quoted; seven deliberately wrong values are rejected).
 
 ## What is where
 
