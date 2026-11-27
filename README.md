@@ -4,9 +4,9 @@
 
 Code, stored records, interval-arithmetic checks and a verification script for the paper by Taishi Namba (2026).
 
-**Paper:** T. Namba, *The sharp logarithmic lower bound on the resolution gap of the arrow of time for every state*, preprint, Zenodo (2026), doi: to be added.
+**Paper:** T. Namba, *The sharp logarithmic lower bound on the resolution gap of the arrow of time for every state*, preprint, Zenodo (2026), [doi:10.5281/zenodo.24585504](https://doi.org/10.5281/zenodo.24585504) (all versions).
 
-[![DOI](https://img.shields.io/badge/DOI-to%20be%20added-lightgrey.svg)](#citation)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24585504.svg)](https://doi.org/10.5281/zenodo.24585504)
 [![verify](https://github.com/neginyan/resolution-gap-sharp-power/actions/workflows/verify.yml/badge.svg)](https://github.com/neginyan/resolution-gap-sharp-power/actions/workflows/verify.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
@@ -68,7 +68,7 @@ The study was carried out with AI assistants (Anthropic Claude, Google Gemini an
 
 ## Citation
 
-Please cite the paper (doi: to be added) and this repository; see `CITATION.cff`.
+Please cite the paper ([doi:10.5281/zenodo.24585504](https://doi.org/10.5281/zenodo.24585504)) and this repository ([doi:10.5281/zenodo.24585315](https://doi.org/10.5281/zenodo.24585315)); see `CITATION.cff`.
 
 ## License
 

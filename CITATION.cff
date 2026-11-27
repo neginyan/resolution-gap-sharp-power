@@ -3,7 +3,7 @@ message: "If you use this code, please cite the paper and this repository."
 title: "resolution-gap-sharp-power: code, interval arithmetic and verification for 'The sharp logarithmic lower bound on the resolution gap of the arrow of time for every state'"
 type: software
 version: 1.0.0
-# doi: to be added when the code is archived at Zenodo
+doi: "10.5281/zenodo.24585315"
 date-released: 2026-11-27
 license: MIT
 repository-code: "https://github.com/neginyan/resolution-gap-sharp-power"
@@ -29,4 +29,5 @@ preferred-citation:
   year: 2026
   publisher:
     name: "Zenodo"
+  doi: "10.5281/zenodo.24585504"
   notes: "Preprint"
