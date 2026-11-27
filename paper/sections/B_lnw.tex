@@ -1,0 +1,73 @@
+\section{Log-convexity of the Fisher information in one dimension}
+\label{app:lnw}
+
+\begin{lemma}[Log-convexity~\cite{LNW}]\label{lem:lnw}
+Let $\nu$ be a positive finite measure on $\mathbb R$ with bounded support and mass $q>0$, let $f_t=\nu*\gaussk_t$ with $\gaussk_t$ the centred Gaussian density of variance $t$, and let $J(t)=\int(f_t')^2/f_t\,dx$.
+Then $t\mapsto\ln J(t)$ is convex on $(0,\infty)$; more precisely,
+\[
+J(t)J''(t)-J'(t)^2\ \ge\ \frac{J(t)}{45}\int(\partial_x\ln f_t)^6f_t\,dx\ \ge\ 0 .
+\]
+\end{lemma}
+
+This lemma and its proof are due to Ledoux, Nair and Wang, whose Theorem~1 states that $I(X+\sqrt t\,Z)$ is a log-convex function of $t$ for every real random variable $X$~\cite{LNW}.
+We include the argument for completeness, in the form and with the boundary terms used here.
+
+\paragraph*{Notation.}
+$v_k=\partial_x^k\ln f_t$ and $\langle\phi\rangle=\int\phi\,f_t\,dx$; $\partial_tf_t=\frac12\partial_x^2f_t$ and $J=\langle v_1^2\rangle$.
+All identities below are homogeneous in $q$, and $J(cf)=cJ(f)$, so no normalization is needed.
+
+\paragraph*{Step 0: finiteness and boundary terms.}
+Let the support of $\nu$ lie in $[-R,R]$.
+The posterior of a point $X\sim\nu/q$ given $x=X+\sqrt t\,Z$ lives on $[-R,R]$, and $v_1=(\bar m(x)-x)/t$, $v_2=(\bar V(x)-t)/t^2$ and $v_k=\kappa_k(x)/t^k$ for $k\ge3$, where $\bar m$, $\bar V$ and $\kappa_k$ are the posterior mean, variance and cumulants, so $|\bar m|\le R$, $0\le\bar V\le R^2$ and $|\kappa_k|\le c_kR^k$.
+So $v_1$ grows at most linearly in $|x|$ and $v_k$ is bounded for $k\ge2$, while $f_t(x)\le q\,\gaussk_t(|x|-R)$ for $|x|>R$.
+Every product $\prod_iv_{k_i}^{m_i}f_t$ is therefore bounded by a polynomial times a Gaussian, integrable and vanishing as $|x|\to\infty$, uniformly for $t$ in compact subsets of $(0,\infty)$; differentiation in $t$ under the integral is justified by dominated convergence.
+
+\paragraph*{Step 1: integrations by parts.}
+For $k\ge2$ and a polynomial $\phi$ in the $v_j$, $f_t'=v_1f_t$ and Step~0 give $\langle\phi v_k+\phi v_1v_{k-1}+\phi'v_{k-1}\rangle=\int(\phi v_{k-1}f_t)'\,dx=0$.
+We use six instances:
+\begin{align*}
+&\text{P1 } (\phi=v_2,\ k=2): && \langle v_2^2+v_1^2v_2+v_1v_3\rangle=0,\\
+&\text{P2 } (\phi=v_1^2,\ k=2): && \langle v_1^4+3v_1^2v_2\rangle=0,\\
+&\text{P3 } (\phi=v_1^3,\ k=3): && \langle v_1^3v_3+v_1^4v_2+3v_1^2v_2^2\rangle=0,\\
+&\text{P4 } (\phi=v_1^4,\ k=2): && \langle v_1^6+5v_1^4v_2\rangle=0,\\
+&\text{P5 } (\phi=v_2,\ k=4): && \langle v_2v_4+v_1v_2v_3+v_3^2\rangle=0,\\
+&\text{P6 } (\phi=v_2^2,\ k=2): && \langle v_2^3+v_1^2v_2^2+2v_1v_2v_3\rangle=0 .
+\end{align*}
+
+\paragraph*{Step 2: time derivatives.}
+From the heat equation, $\partial_tv_k=\frac12\big(v_{k+2}+\sum_{i=0}^{k}\binom kiv_{i+1}v_{k-i+1}\big)$, and $\frac{d}{dt}\langle\phi\rangle=\langle\partial_t\phi\rangle-\frac12\langle\phi'v_1\rangle$ (integrate $\int\phi\,\frac12f_t''$ by parts once).
+In particular $\partial_tv_1=\frac12(v_3+2v_1v_2)$ and $\partial_tv_2=\frac12(v_4+2v_1v_3+2v_2^2)$.
+
+\paragraph*{Step 3: the first derivative.}
+$J'=\langle2v_1\partial_tv_1\rangle-\frac12\langle2v_1v_2\,v_1\rangle=\langle v_1v_3+v_1^2v_2\rangle=-\langle v_2^2\rangle$ by P1.
+
+\paragraph*{Step 4: the second derivative.}
+$J''=-\frac{d}{dt}\langle v_2^2\rangle=-\langle v_2(v_4+2v_1v_3+2v_2^2)\rangle+\langle v_1v_2v_3\rangle=-\langle v_2v_4+v_1v_2v_3+2v_2^3\rangle$.
+P5 removes $\langle v_2v_4\rangle$, which gives $\langle v_3^2-2v_2^3\rangle$, and P6 removes $\langle v_2^3\rangle$:
+$J''=\langle v_3^2+2v_1^2v_2^2+4v_1v_2v_3\rangle$.
+
+\paragraph*{Step 5: the auxiliary function.}
+Let $W=v_3+2v_1v_2+\frac13v_1^3$.
+By P2 and P1, $\langle v_1W\rangle=\langle v_1v_3\rangle+2\langle v_1^2v_2\rangle+\frac13\langle v_1^4\rangle=\langle v_1v_3+v_1^2v_2\rangle=J'$.
+Expanding, $J''-\langle W^2\rangle=\langle-2v_1^2v_2^2-\frac19v_1^6-\frac23v_1^3v_3-\frac43v_1^4v_2\rangle$.
+By P3, $-\frac23\langle v_1^3v_3\rangle=\frac23\langle v_1^4v_2\rangle+2\langle v_1^2v_2^2\rangle$, which leaves $\langle-\frac19v_1^6-\frac23v_1^4v_2\rangle$, and by P4, $\langle v_1^4v_2\rangle=-\frac15\langle v_1^6\rangle$.
+So $\langle W^2\rangle=J''-\frac1{45}\langle v_1^6\rangle$.
+
+\paragraph*{Step 6: Cauchy--Schwarz.}
+$J'^2=\langle v_1W\rangle^2\le\langle v_1^2\rangle\langle W^2\rangle=J\,(J''-\frac1{45}\langle v_1^6\rangle)$. \qed
+
+\begin{proof}[Proof of Lemma~\ref{lem:onedim}]
+\eqref{eq:slice1}: $4((\sqrt{f_t})'')^2=f_t(v_2+\frac12v_1^2)^2$, and P2 gives $\langle(v_2+\frac12v_1^2)^2\rangle=\langle v_2^2\rangle-\frac1{12}\langle v_1^4\rangle\le\langle v_2^2\rangle=-J'$.
+\eqref{eq:slice2}: $f_t''/f_t=v_2+v_1^2$, and P2 gives $\langle(v_2+v_1^2)^2\rangle=\langle v_2^2\rangle+\frac13\langle v_1^4\rangle$; since $\bar V\ge0$, $v_2\ge-1/t$, so $\frac13\langle v_1^4\rangle=-\langle v_1^2v_2\rangle\le J/t$.
+\eqref{eq:chord}: first, $J(s)\le q/s$ for every $s>0$.
+Indeed $f_s'(x)=\int\gaussk_s'(x-y)\,d\nu(y)$, and Cauchy--Schwarz gives $(f_s')^2\le f_s\int(\gaussk_s')^2/\gaussk_s(x-y)\,d\nu(y)$; integrating in $x$, $\int(\gaussk_s')^2/\gaussk_s=1/s$.
+By Lemma~\ref{lem:lnw}, the slope of the convex function $\ln J$ at $t$ is at least its chord slope on $[\tau t,t]$:
+\[
+\frac{-J'(t)}{J(t)}\le\frac{\ln J(\tau t)-\ln J(t)}{(1-\tau)t}\le\frac{1}{(1-\tau)t}\ln\frac{q}{\tau tJ(t)} .\qedhere
+\]
+\end{proof}
+
+\paragraph*{Use on the slices.}
+In Theorem~\ref{thm:core} the measure is $\nu_z$, fixed while the variance $t$ of the one-dimensional flow varies, and the original slice is recovered at $t=\sigma^2$; the chord uses the times $[\tau\sigma^2,\sigma^2]\subset(0,\infty)$.
+The mass $q(z)$ enters only through $J(\tau t)\le q/(\tau t)$ and through the weights of Jensen's inequality.
+In Lemma~\ref{lem:W} the same is done on the lines $\{p=\mathrm{const}\}$.

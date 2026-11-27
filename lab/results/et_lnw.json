@@ -1,0 +1,2062 @@
+[
+ {
+  "kind": "atoms",
+  "n": 9,
+  "min_scaled_second_derivative_lnJ": 0.5329905179991452,
+  "slope_-dlnJ": 0.6384106412015434,
+  "best_chord": 0.6671823147654633,
+  "crude_tau_half": 2.53466258338822
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 3,
+  "min_scaled_second_derivative_lnJ": 0.004633526690206176,
+  "slope_-dlnJ": 0.3885347080279622,
+  "best_chord": 0.3979345114448597,
+  "crude_tau_half": 3.382039521266439
+ },
+ {
+  "kind": "periodic",
+  "n": 10,
+  "min_scaled_second_derivative_lnJ": 0.01215430947006446,
+  "slope_-dlnJ": 5.446834849729663,
+  "best_chord": 5.450634215914435,
+  "crude_tau_half": 8.87323228723403
+ },
+ {
+  "kind": "atoms",
+  "n": 3,
+  "min_scaled_second_derivative_lnJ": 0.8481157963664048,
+  "slope_-dlnJ": 0.9935692709553134,
+  "best_chord": 1.0464628609107762,
+  "crude_tau_half": 1.3992016359096737
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 5,
+  "min_scaled_second_derivative_lnJ": 0.023340095899800156,
+  "slope_-dlnJ": 0.43906382695265717,
+  "best_chord": 0.4491765918580554,
+  "crude_tau_half": 3.043591334125536
+ },
+ {
+  "kind": "periodic",
+  "n": 7,
+  "min_scaled_second_derivative_lnJ": 0.010406582910967188,
+  "slope_-dlnJ": 2.7541048112183475,
+  "best_chord": 2.763105640959721,
+  "crude_tau_half": 7.497913556242018
+ },
+ {
+  "kind": "atoms",
+  "n": 2,
+  "min_scaled_second_derivative_lnJ": 0.743834348465339,
+  "slope_-dlnJ": 0.9412458922901075,
+  "best_chord": 0.9886310104702866,
+  "crude_tau_half": 1.5085286035338936
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 7,
+  "min_scaled_second_derivative_lnJ": 0.030990932889069844,
+  "slope_-dlnJ": 0.36530156114664075,
+  "best_chord": 0.37618967637146244,
+  "crude_tau_half": 3.6281308414850724
+ },
+ {
+  "kind": "periodic",
+  "n": 10,
+  "min_scaled_second_derivative_lnJ": 0.011364636133018635,
+  "slope_-dlnJ": 3.326749181776031,
+  "best_chord": 3.331856268750245,
+  "crude_tau_half": 6.879450907152991
+ },
+ {
+  "kind": "atoms",
+  "n": 5,
+  "min_scaled_second_derivative_lnJ": 0.5492554757588242,
+  "slope_-dlnJ": 0.947763216958665,
+  "best_chord": 0.9957375245203407,
+  "crude_tau_half": 1.4936568394624816
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 4,
+  "min_scaled_second_derivative_lnJ": 0.003045956049677556,
+  "slope_-dlnJ": 0.5749788658997201,
+  "best_chord": 0.5888829373376364,
+  "crude_tau_half": 3.009021212490363
+ },
+ {
+  "kind": "periodic",
+  "n": 9,
+  "min_scaled_second_derivative_lnJ": 0.012831844438526474,
+  "slope_-dlnJ": 10.866914480357243,
+  "best_chord": 10.86706609607957,
+  "crude_tau_half": 17.160822850514098
+ },
+ {
+  "kind": "atoms",
+  "n": 5,
+  "min_scaled_second_derivative_lnJ": 0.8079532675673372,
+  "slope_-dlnJ": 0.9306403325379081,
+  "best_chord": 0.9854664548365859,
+  "crude_tau_half": 2.2002227289767937
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 4,
+  "min_scaled_second_derivative_lnJ": 0.040710342037532266,
+  "slope_-dlnJ": 0.4907238264678986,
+  "best_chord": 0.5037963829065507,
+  "crude_tau_half": 2.842867986766126
+ },
+ {
+  "kind": "periodic",
+  "n": 6,
+  "min_scaled_second_derivative_lnJ": 0.014088279717444863,
+  "slope_-dlnJ": 2.5872226402508183,
+  "best_chord": 2.5969443316836376,
+  "crude_tau_half": 4.574466508079361
+ },
+ {
+  "kind": "atoms",
+  "n": 10,
+  "min_scaled_second_derivative_lnJ": 0.8359017289239744,
+  "slope_-dlnJ": 1.4023510047161634,
+  "best_chord": 1.479021568542119,
+  "crude_tau_half": 2.667679351731694
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 4,
+  "min_scaled_second_derivative_lnJ": 0.17837339457153326,
+  "slope_-dlnJ": 0.6176713618254758,
+  "best_chord": 0.6397184534254414,
+  "crude_tau_half": 2.420634465928064
+ },
+ {
+  "kind": "periodic",
+  "n": 10,
+  "min_scaled_second_derivative_lnJ": 0.01119268226042891,
+  "slope_-dlnJ": 4.394793972589509,
+  "best_chord": 4.398733490223516,
+  "crude_tau_half": 8.639535131202651
+ },
+ {
+  "kind": "atoms",
+  "n": 9,
+  "min_scaled_second_derivative_lnJ": 0.7875538018550196,
+  "slope_-dlnJ": 0.9472644141785493,
+  "best_chord": 0.9917583923504674,
+  "crude_tau_half": 2.1150972905266983
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 10,
+  "min_scaled_second_derivative_lnJ": 0.016291873045465297,
+  "slope_-dlnJ": 0.5925185115739531,
+  "best_chord": 0.6114249802642113,
+  "crude_tau_half": 2.4541465418581976
+ },
+ {
+  "kind": "periodic",
+  "n": 7,
+  "min_scaled_second_derivative_lnJ": 0.014026344547309222,
+  "slope_-dlnJ": 2.42226405135293,
+  "best_chord": 2.4262677584093866,
+  "crude_tau_half": 4.9834953678186995
+ },
+ {
+  "kind": "atoms",
+  "n": 3,
+  "min_scaled_second_derivative_lnJ": 0.7562401508168448,
+  "slope_-dlnJ": 1.1471262759817717,
+  "best_chord": 1.1935626805162594,
+  "crude_tau_half": 1.7743906306584074
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 6,
+  "min_scaled_second_derivative_lnJ": 0.11435564476199327,
+  "slope_-dlnJ": 0.6175525410170299,
+  "best_chord": 0.6454633484976627,
+  "crude_tau_half": 2.592692479843911
+ },
+ {
+  "kind": "periodic",
+  "n": 2,
+  "min_scaled_second_derivative_lnJ": 0.01151440763502265,
+  "slope_-dlnJ": 19.88306555132476,
+  "best_chord": 19.883065582282867,
+  "crude_tau_half": 36.13088772956359
+ },
+ {
+  "kind": "atoms",
+  "n": 10,
+  "min_scaled_second_derivative_lnJ": 0.7188872307810202,
+  "slope_-dlnJ": 1.0807669221772171,
+  "best_chord": 1.15673878341936,
+  "crude_tau_half": 2.138988735748791
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 7,
+  "min_scaled_second_derivative_lnJ": 0.807351673431361,
+  "slope_-dlnJ": 0.8461755388999469,
+  "best_chord": 0.8931216511268273,
+  "crude_tau_half": 2.021638942739954
+ },
+ {
+  "kind": "periodic",
+  "n": 3,
+  "min_scaled_second_derivative_lnJ": 0.06615094252200837,
+  "slope_-dlnJ": 1.679477564565004,
+  "best_chord": 1.745288970955609,
+  "crude_tau_half": 3.6792636308718203
+ },
+ {
+  "kind": "atoms",
+  "n": 8,
+  "min_scaled_second_derivative_lnJ": 0.8960468934280469,
+  "slope_-dlnJ": 0.9967469479590239,
+  "best_chord": 1.0499913331653052,
+  "crude_tau_half": 1.3928113408190423
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 9,
+  "min_scaled_second_derivative_lnJ": 0.24144493980523424,
+  "slope_-dlnJ": 0.8139270218254254,
+  "best_chord": 0.8493216210830155,
+  "crude_tau_half": 3.8090987329101194
+ },
+ {
+  "kind": "periodic",
+  "n": 10,
+  "min_scaled_second_derivative_lnJ": 0.040598706396758555,
+  "slope_-dlnJ": 1.3361465869450861,
+  "best_chord": 1.3739771609749165,
+  "crude_tau_half": 3.568651222040218
+ },
+ {
+  "kind": "atoms",
+  "n": 9,
+  "min_scaled_second_derivative_lnJ": 0.5441214870692858,
+  "slope_-dlnJ": 0.649469237807054,
+  "best_chord": 0.6907069629754116,
+  "crude_tau_half": 2.726862132877938
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 3,
+  "min_scaled_second_derivative_lnJ": 0.17112471236318014,
+  "slope_-dlnJ": 0.40213191871699266,
+  "best_chord": 0.41258664869036243,
+  "crude_tau_half": 3.2955024086691256
+ },
+ {
+  "kind": "periodic",
+  "n": 7,
+  "min_scaled_second_derivative_lnJ": 0.01197523986285809,
+  "slope_-dlnJ": 2.047525075651244,
+  "best_chord": 2.1909911286163553,
+  "crude_tau_half": 7.626736383675344
+ },
+ {
+  "kind": "atoms",
+  "n": 9,
+  "min_scaled_second_derivative_lnJ": 0.6828526027554199,
+  "slope_-dlnJ": 1.2097659762892854,
+  "best_chord": 1.2995298373340383,
+  "crude_tau_half": 3.4287243156000913
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 4,
+  "min_scaled_second_derivative_lnJ": 0.3967922846880814,
+  "slope_-dlnJ": 0.5495090422061121,
+  "best_chord": 0.579072904560201,
+  "crude_tau_half": 3.7079611420071434
+ },
+ {
+  "kind": "periodic",
+  "n": 4,
+  "min_scaled_second_derivative_lnJ": 0.007491523924072041,
+  "slope_-dlnJ": NaN,
+  "best_chord": NaN,
+  "crude_tau_half": NaN
+ },
+ {
+  "kind": "atoms",
+  "n": 7,
+  "min_scaled_second_derivative_lnJ": 0.5951551435598963,
+  "slope_-dlnJ": 0.6810308789610017,
+  "best_chord": 0.7204989708557507,
+  "crude_tau_half": 2.539580206450354
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 7,
+  "min_scaled_second_derivative_lnJ": 0.29544581047149493,
+  "slope_-dlnJ": 0.3417391506278842,
+  "best_chord": 0.35798021850552586,
+  "crude_tau_half": 5.229505425724148
+ },
+ {
+  "kind": "periodic",
+  "n": 6,
+  "min_scaled_second_derivative_lnJ": 0.011249393905403693,
+  "slope_-dlnJ": 5.520434053755519,
+  "best_chord": 5.522297637307206,
+  "crude_tau_half": 10.383185181161858
+ },
+ {
+  "kind": "atoms",
+  "n": 7,
+  "min_scaled_second_derivative_lnJ": 0.6358366746118996,
+  "slope_-dlnJ": 1.7855550988730982,
+  "best_chord": 1.8860193774348608,
+  "crude_tau_half": 2.775234864122608
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 6,
+  "min_scaled_second_derivative_lnJ": 0.0039266499190507564,
+  "slope_-dlnJ": 0.5004494247445046,
+  "best_chord": 0.5224437438000118,
+  "crude_tau_half": 4.858069440901176
+ },
+ {
+  "kind": "periodic",
+  "n": 9,
+  "min_scaled_second_derivative_lnJ": 0.009801891672392316,
+  "slope_-dlnJ": 6.314182961802011,
+  "best_chord": 6.314614696446589,
+  "crude_tau_half": 13.906445384105636
+ },
+ {
+  "kind": "atoms",
+  "n": 9,
+  "min_scaled_second_derivative_lnJ": 0.9090091286127756,
+  "slope_-dlnJ": 1.164268979207012,
+  "best_chord": 1.213716202922304,
+  "crude_tau_half": 2.157833776832314
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 8,
+  "min_scaled_second_derivative_lnJ": 0.07263530963786832,
+  "slope_-dlnJ": 0.38429457139483225,
+  "best_chord": 0.39283546017926646,
+  "crude_tau_half": 3.353035145647304
+ },
+ {
+  "kind": "periodic",
+  "n": 6,
+  "min_scaled_second_derivative_lnJ": 0.01082963844606688,
+  "slope_-dlnJ": 37.56872509743852,
+  "best_chord": 37.56872511026868,
+  "crude_tau_half": 71.27225477824801
+ },
+ {
+  "kind": "atoms",
+  "n": 10,
+  "min_scaled_second_derivative_lnJ": 0.5302255955997294,
+  "slope_-dlnJ": 0.8742149240246313,
+  "best_chord": 0.9517316000744748,
+  "crude_tau_half": 3.1074552205453805
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 6,
+  "min_scaled_second_derivative_lnJ": 0.03275864073763249,
+  "slope_-dlnJ": 0.5082473982442534,
+  "best_chord": 0.5323626429999357,
+  "crude_tau_half": 3.534645653323628
+ },
+ {
+  "kind": "periodic",
+  "n": 9,
+  "min_scaled_second_derivative_lnJ": 0.011156844702023605,
+  "slope_-dlnJ": 14.61818308150699,
+  "best_chord": 14.618185022722589,
+  "crude_tau_half": 26.77750972891857
+ },
+ {
+  "kind": "atoms",
+  "n": 4,
+  "min_scaled_second_derivative_lnJ": 0.9959141185061255,
+  "slope_-dlnJ": 0.9998858372203204,
+  "best_chord": 1.0534783098542064,
+  "crude_tau_half": 1.3865226997593205
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 8,
+  "min_scaled_second_derivative_lnJ": 0.14912875757581595,
+  "slope_-dlnJ": 0.30258796975220725,
+  "best_chord": 0.3105680302273301,
+  "crude_tau_half": 3.975555022559719
+ },
+ {
+  "kind": "periodic",
+  "n": 8,
+  "min_scaled_second_derivative_lnJ": 0.007930662814612077,
+  "slope_-dlnJ": 2.82991244366086,
+  "best_chord": 2.869381640438439,
+  "crude_tau_half": 10.489614189779115
+ },
+ {
+  "kind": "atoms",
+  "n": 4,
+  "min_scaled_second_derivative_lnJ": 0.8154694670880973,
+  "slope_-dlnJ": 1.0573854386149764,
+  "best_chord": 1.1012239192150883,
+  "crude_tau_half": 1.5261432518644658
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 8,
+  "min_scaled_second_derivative_lnJ": 0.13022960935882003,
+  "slope_-dlnJ": 0.7957509708527769,
+  "best_chord": 0.8355141299692617,
+  "crude_tau_half": 2.0608072052732913
+ },
+ {
+  "kind": "periodic",
+  "n": 9,
+  "min_scaled_second_derivative_lnJ": 0.011139668208677733,
+  "slope_-dlnJ": 30.20700186735005,
+  "best_chord": 30.207001866909565,
+  "crude_tau_half": 56.494440103869884
+ },
+ {
+  "kind": "atoms",
+  "n": 2,
+  "min_scaled_second_derivative_lnJ": 0.9432062330463282,
+  "slope_-dlnJ": 1.067473320938208,
+  "best_chord": 1.1283491346628032,
+  "crude_tau_half": 1.522089115369482
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 2,
+  "min_scaled_second_derivative_lnJ": 0.12372299895138028,
+  "slope_-dlnJ": 0.3575158783575329,
+  "best_chord": 0.373191400171988,
+  "crude_tau_half": 3.993557530552644
+ },
+ {
+  "kind": "periodic",
+  "n": 7,
+  "min_scaled_second_derivative_lnJ": 0.01233644826505298,
+  "slope_-dlnJ": NaN,
+  "best_chord": NaN,
+  "crude_tau_half": NaN
+ },
+ {
+  "kind": "atoms",
+  "n": 5,
+  "min_scaled_second_derivative_lnJ": 0.6014699574591743,
+  "slope_-dlnJ": 0.7542323879592806,
+  "best_chord": 0.8089179208279922,
+  "crude_tau_half": 2.8015490870253617
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 2,
+  "min_scaled_second_derivative_lnJ": 0.0015816099508560758,
+  "slope_-dlnJ": 0.231014354749778,
+  "best_chord": 0.23381241190489,
+  "crude_tau_half": 4.3233987694599785
+ },
+ {
+  "kind": "periodic",
+  "n": 3,
+  "min_scaled_second_derivative_lnJ": 0.06743700034012967,
+  "slope_-dlnJ": 1.7334250833894067,
+  "best_chord": 1.837910517810802,
+  "crude_tau_half": 3.956029568777645
+ },
+ {
+  "kind": "atoms",
+  "n": 7,
+  "min_scaled_second_derivative_lnJ": 0.6177550363903409,
+  "slope_-dlnJ": 1.0446608416661465,
+  "best_chord": 1.128398774222198,
+  "crude_tau_half": 2.7683821755006206
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 2,
+  "min_scaled_second_derivative_lnJ": 0.03857448760651466,
+  "slope_-dlnJ": 0.7909385425340874,
+  "best_chord": 0.8259706704758395,
+  "crude_tau_half": 1.941827891051021
+ },
+ {
+  "kind": "periodic",
+  "n": 10,
+  "min_scaled_second_derivative_lnJ": 0.011687560891154192,
+  "slope_-dlnJ": 34.5800229535578,
+  "best_chord": 34.58002296111374,
+  "crude_tau_half": 64.19192545583945
+ },
+ {
+  "kind": "atoms",
+  "n": 2,
+  "min_scaled_second_derivative_lnJ": 0.9467450812982885,
+  "slope_-dlnJ": 0.9842999306279226,
+  "best_chord": 1.0362289948066588,
+  "crude_tau_half": 1.4184803005417896
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 8,
+  "min_scaled_second_derivative_lnJ": 0.012934633866986789,
+  "slope_-dlnJ": 0.511342108687421,
+  "best_chord": 0.5296702511256356,
+  "crude_tau_half": 3.009902760269158
+ },
+ {
+  "kind": "periodic",
+  "n": 5,
+  "min_scaled_second_derivative_lnJ": 0.05189525667886663,
+  "slope_-dlnJ": 1.9284800221560567,
+  "best_chord": 1.94273637287624,
+  "crude_tau_half": 3.0794112295591733
+ },
+ {
+  "kind": "atoms",
+  "n": 3,
+  "min_scaled_second_derivative_lnJ": 0.6519155537625771,
+  "slope_-dlnJ": 1.4824665971415316,
+  "best_chord": 1.55381738921902,
+  "crude_tau_half": 2.1319456281382236
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 7,
+  "min_scaled_second_derivative_lnJ": 0.009212416724784053,
+  "slope_-dlnJ": 0.5593950394356088,
+  "best_chord": 0.5772198327563238,
+  "crude_tau_half": 2.6205011257102466
+ },
+ {
+  "kind": "periodic",
+  "n": 5,
+  "min_scaled_second_derivative_lnJ": 0.018476812184671232,
+  "slope_-dlnJ": 2.6584696847702527,
+  "best_chord": 2.6719284415990825,
+  "crude_tau_half": 3.2264773270213265
+ },
+ {
+  "kind": "atoms",
+  "n": 4,
+  "min_scaled_second_derivative_lnJ": 0.5767770545413013,
+  "slope_-dlnJ": 0.9755183737873669,
+  "best_chord": 1.0264404477666385,
+  "crude_tau_half": 1.4358682861207324
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 5,
+  "min_scaled_second_derivative_lnJ": 0.013601345720652955,
+  "slope_-dlnJ": 0.39367996071070055,
+  "best_chord": 0.41039163161940073,
+  "crude_tau_half": 4.097580520617979
+ },
+ {
+  "kind": "periodic",
+  "n": 4,
+  "min_scaled_second_derivative_lnJ": 0.009204775468846904,
+  "slope_-dlnJ": 21.668796259013437,
+  "best_chord": 21.668796260117713,
+  "crude_tau_half": 43.13635320981213
+ },
+ {
+  "kind": "atoms",
+  "n": 4,
+  "min_scaled_second_derivative_lnJ": 0.6443707306727188,
+  "slope_-dlnJ": 1.2566980492746074,
+  "best_chord": 1.3653181727292658,
+  "crude_tau_half": 2.6044668135562126
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 10,
+  "min_scaled_second_derivative_lnJ": 0.07982803216251008,
+  "slope_-dlnJ": 0.28764526920368044,
+  "best_chord": 0.29384423284490374,
+  "crude_tau_half": 4.042804456711224
+ },
+ {
+  "kind": "periodic",
+  "n": 3,
+  "min_scaled_second_derivative_lnJ": 0.013627883805838792,
+  "slope_-dlnJ": 2.5784822044829303,
+  "best_chord": 2.586695146330197,
+  "crude_tau_half": 4.753600125640233
+ },
+ {
+  "kind": "atoms",
+  "n": 10,
+  "min_scaled_second_derivative_lnJ": 0.42110847426768333,
+  "slope_-dlnJ": 0.8472375277748656,
+  "best_chord": 0.8854492723952714,
+  "crude_tau_half": 1.7199853207944966
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 4,
+  "min_scaled_second_derivative_lnJ": 0.520149018300658,
+  "slope_-dlnJ": 0.6741895439144353,
+  "best_chord": 0.7222886268649251,
+  "crude_tau_half": 3.407825005699074
+ },
+ {
+  "kind": "periodic",
+  "n": 9,
+  "min_scaled_second_derivative_lnJ": 0.012089575354281124,
+  "slope_-dlnJ": NaN,
+  "best_chord": NaN,
+  "crude_tau_half": NaN
+ },
+ {
+  "kind": "atoms",
+  "n": 2,
+  "min_scaled_second_derivative_lnJ": 0.7696679586575065,
+  "slope_-dlnJ": 0.9795067652871161,
+  "best_chord": 1.0551297194084395,
+  "crude_tau_half": 2.1332230512417376
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 7,
+  "min_scaled_second_derivative_lnJ": 0.030571909942927716,
+  "slope_-dlnJ": 0.5650121042585377,
+  "best_chord": 0.5820364904174272,
+  "crude_tau_half": 2.5420186578543236
+ },
+ {
+  "kind": "periodic",
+  "n": 10,
+  "min_scaled_second_derivative_lnJ": 0.011987149488163595,
+  "slope_-dlnJ": NaN,
+  "best_chord": NaN,
+  "crude_tau_half": NaN
+ },
+ {
+  "kind": "atoms",
+  "n": 3,
+  "min_scaled_second_derivative_lnJ": 0.9933290448855244,
+  "slope_-dlnJ": 0.9998118599447824,
+  "best_chord": 1.0533961144703752,
+  "crude_tau_half": 1.3866706788367709
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 4,
+  "min_scaled_second_derivative_lnJ": 0.0007048123921743581,
+  "slope_-dlnJ": 0.3218476144872254,
+  "best_chord": 0.3271624382627668,
+  "crude_tau_half": 3.655728774865604
+ },
+ {
+  "kind": "periodic",
+  "n": 9,
+  "min_scaled_second_derivative_lnJ": 0.008280074094239254,
+  "slope_-dlnJ": 3.1392830856717806,
+  "best_chord": 3.24623527057449,
+  "crude_tau_half": 11.754831540355513
+ },
+ {
+  "kind": "atoms",
+  "n": 9,
+  "min_scaled_second_derivative_lnJ": 0.616341356441436,
+  "slope_-dlnJ": 0.9817876348485083,
+  "best_chord": 1.033390065863764,
+  "crude_tau_half": 1.423059373035167
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 2,
+  "min_scaled_second_derivative_lnJ": 0.0009298741798927784,
+  "slope_-dlnJ": 0.35580590545788576,
+  "best_chord": 0.3622981981047559,
+  "crude_tau_half": 3.4538180335216198
+ },
+ {
+  "kind": "periodic",
+  "n": 10,
+  "min_scaled_second_derivative_lnJ": 0.011370708538336771,
+  "slope_-dlnJ": 31.7807861736431,
+  "best_chord": 31.780786172878063,
+  "crude_tau_half": 59.1793527894049
+ },
+ {
+  "kind": "atoms",
+  "n": 8,
+  "min_scaled_second_derivative_lnJ": 0.6889416092892371,
+  "slope_-dlnJ": 1.133760041646295,
+  "best_chord": 1.1767737563616631,
+  "crude_tau_half": 2.5296210009886995
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 4,
+  "min_scaled_second_derivative_lnJ": 0.4967105868826226,
+  "slope_-dlnJ": 0.9406965164821484,
+  "best_chord": 0.9898781876370765,
+  "crude_tau_half": 1.547925672931366
+ },
+ {
+  "kind": "periodic",
+  "n": 4,
+  "min_scaled_second_derivative_lnJ": 0.012688872981319932,
+  "slope_-dlnJ": 10.086797899975895,
+  "best_chord": 10.087024167129789,
+  "crude_tau_half": 16.14930900839331
+ },
+ {
+  "kind": "atoms",
+  "n": 4,
+  "min_scaled_second_derivative_lnJ": 0.8706182429621291,
+  "slope_-dlnJ": 1.0406889851963141,
+  "best_chord": 1.0895212635107592,
+  "crude_tau_half": 1.9582312927057801
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 6,
+  "min_scaled_second_derivative_lnJ": 0.030914698551089078,
+  "slope_-dlnJ": 0.6145816053082628,
+  "best_chord": 0.6399811507432939,
+  "crude_tau_half": 2.6048824040479825
+ },
+ {
+  "kind": "periodic",
+  "n": 7,
+  "min_scaled_second_derivative_lnJ": 0.011124886148454749,
+  "slope_-dlnJ": 10.915569030198325,
+  "best_chord": 10.915605234827172,
+  "crude_tau_half": 20.03644237969804
+ },
+ {
+  "kind": "atoms",
+  "n": 3,
+  "min_scaled_second_derivative_lnJ": 0.943683679330956,
+  "slope_-dlnJ": 0.998346731828242,
+  "best_chord": 1.0517683642733784,
+  "crude_tau_half": 1.3896036716889086
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 5,
+  "min_scaled_second_derivative_lnJ": 0.01047648642434941,
+  "slope_-dlnJ": 0.5131733822728487,
+  "best_chord": 0.5328219180236426,
+  "crude_tau_half": 3.2242105581826306
+ },
+ {
+  "kind": "periodic",
+  "n": 9,
+  "min_scaled_second_derivative_lnJ": 0.007206718198350615,
+  "slope_-dlnJ": 2.782648203784914,
+  "best_chord": 3.0293676955035864,
+  "crude_tau_half": 11.127251557547043
+ },
+ {
+  "kind": "atoms",
+  "n": 6,
+  "min_scaled_second_derivative_lnJ": 0.9843282747920961,
+  "slope_-dlnJ": 0.999557214563716,
+  "best_chord": 1.0531131850961701,
+  "crude_tau_half": 1.387180130544008
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 2,
+  "min_scaled_second_derivative_lnJ": 0.0006588959861287304,
+  "slope_-dlnJ": 0.30791701819065176,
+  "best_chord": 0.31282018288668173,
+  "crude_tau_half": 3.7480387771400583
+ },
+ {
+  "kind": "periodic",
+  "n": 8,
+  "min_scaled_second_derivative_lnJ": 0.010366944956617274,
+  "slope_-dlnJ": 4.854200575986704,
+  "best_chord": 4.855718713737208,
+  "crude_tau_half": 10.62221515375848
+ },
+ {
+  "kind": "atoms",
+  "n": 8,
+  "min_scaled_second_derivative_lnJ": 0.7537136596652779,
+  "slope_-dlnJ": 0.9623025962773635,
+  "best_chord": 1.0118421668077646,
+  "crude_tau_half": 1.4635484484655221
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 8,
+  "min_scaled_second_derivative_lnJ": 0.02211752891932417,
+  "slope_-dlnJ": 0.4695708559972861,
+  "best_chord": 0.48198807522280296,
+  "crude_tau_half": 2.958465380863994
+ },
+ {
+  "kind": "periodic",
+  "n": 8,
+  "min_scaled_second_derivative_lnJ": 0.009721903229111817,
+  "slope_-dlnJ": 4.722809638093991,
+  "best_chord": 4.7231383131579685,
+  "crude_tau_half": 11.416716277599795
+ },
+ {
+  "kind": "atoms",
+  "n": 3,
+  "min_scaled_second_derivative_lnJ": 0.9862912248771498,
+  "slope_-dlnJ": 0.9996135686482092,
+  "best_chord": 1.0531757977482585,
+  "crude_tau_half": 1.3870673744464632
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 4,
+  "min_scaled_second_derivative_lnJ": 0.16302383365974477,
+  "slope_-dlnJ": 0.7461747988317947,
+  "best_chord": 0.7861045743298081,
+  "crude_tau_half": 2.4454874443632617
+ },
+ {
+  "kind": "periodic",
+  "n": 7,
+  "min_scaled_second_derivative_lnJ": 0.035700284269789995,
+  "slope_-dlnJ": 1.6120019168262911,
+  "best_chord": 1.6145411213072924,
+  "crude_tau_half": 2.826013728880707
+ },
+ {
+  "kind": "atoms",
+  "n": 7,
+  "min_scaled_second_derivative_lnJ": 0.7398699501690205,
+  "slope_-dlnJ": 0.894222944153054,
+  "best_chord": 0.9372494251859134,
+  "crude_tau_half": 1.6151255546439023
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 5,
+  "min_scaled_second_derivative_lnJ": 0.008840587293960159,
+  "slope_-dlnJ": 0.5026972226485701,
+  "best_chord": 0.5178165391716747,
+  "crude_tau_half": 2.8608867321021485
+ },
+ {
+  "kind": "periodic",
+  "n": 8,
+  "min_scaled_second_derivative_lnJ": 0.05542957128794268,
+  "slope_-dlnJ": 1.5045935259356962,
+  "best_chord": 1.5083671407164079,
+  "crude_tau_half": 2.90765455150295
+ },
+ {
+  "kind": "atoms",
+  "n": 9,
+  "min_scaled_second_derivative_lnJ": 0.8094310319921478,
+  "slope_-dlnJ": 0.9936823294112117,
+  "best_chord": 1.0465880165938215,
+  "crude_tau_half": 1.3989701155662524
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 10,
+  "min_scaled_second_derivative_lnJ": 0.008261934867823402,
+  "slope_-dlnJ": 0.3965487492280511,
+  "best_chord": 0.4059697113713056,
+  "crude_tau_half": 3.3227140532062753
+ },
+ {
+  "kind": "periodic",
+  "n": 10,
+  "min_scaled_second_derivative_lnJ": 0.026311590597774437,
+  "slope_-dlnJ": 2.101144919026796,
+  "best_chord": 2.2364052528833107,
+  "crude_tau_half": 5.903074489905581
+ },
+ {
+  "kind": "atoms",
+  "n": 8,
+  "min_scaled_second_derivative_lnJ": 0.6093692400156638,
+  "slope_-dlnJ": 0.9715971122396628,
+  "best_chord": 1.0220990435737187,
+  "crude_tau_half": 1.4439549880957334
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 9,
+  "min_scaled_second_derivative_lnJ": 0.006992713165145942,
+  "slope_-dlnJ": 0.34436133921854206,
+  "best_chord": 0.3516796162292179,
+  "crude_tau_half": 3.6019938544903707
+ },
+ {
+  "kind": "periodic",
+  "n": 8,
+  "min_scaled_second_derivative_lnJ": 0.011184033874846122,
+  "slope_-dlnJ": 4.8516531222600205,
+  "best_chord": 4.853753044712672,
+  "crude_tau_half": 9.354490068856384
+ },
+ {
+  "kind": "atoms",
+  "n": 7,
+  "min_scaled_second_derivative_lnJ": 0.6904727109824007,
+  "slope_-dlnJ": 0.9014398511216016,
+  "best_chord": 0.9463902394061554,
+  "crude_tau_half": 1.714199421994387
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 8,
+  "min_scaled_second_derivative_lnJ": 0.016620006553807687,
+  "slope_-dlnJ": 0.6541633717622944,
+  "best_chord": 0.6778324022430587,
+  "crude_tau_half": 2.2872611171274837
+ },
+ {
+  "kind": "periodic",
+  "n": 10,
+  "min_scaled_second_derivative_lnJ": 0.011511360412676197,
+  "slope_-dlnJ": 5.662231781627441,
+  "best_chord": 5.6642197234353,
+  "crude_tau_half": 10.200698155270375
+ },
+ {
+  "kind": "atoms",
+  "n": 3,
+  "min_scaled_second_derivative_lnJ": 0.9753171516274823,
+  "slope_-dlnJ": 1.0336100950043647,
+  "best_chord": 1.0895867248793596,
+  "crude_tau_half": 1.4358116397308676
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 3,
+  "min_scaled_second_derivative_lnJ": 0.02445798198066501,
+  "slope_-dlnJ": 0.3403993062368129,
+  "best_chord": 0.3514488635745143,
+  "crude_tau_half": 3.881122132619882
+ },
+ {
+  "kind": "periodic",
+  "n": 4,
+  "min_scaled_second_derivative_lnJ": 0.12977245898603318,
+  "slope_-dlnJ": 1.4443958356328626,
+  "best_chord": 1.4818772651251406,
+  "crude_tau_half": 3.1615516563393444
+ },
+ {
+  "kind": "atoms",
+  "n": 7,
+  "min_scaled_second_derivative_lnJ": 0.6219906041493195,
+  "slope_-dlnJ": 0.7786986429097837,
+  "best_chord": 0.8158874810848696,
+  "crude_tau_half": 2.3128882642322233
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 3,
+  "min_scaled_second_derivative_lnJ": 0.3299928755670216,
+  "slope_-dlnJ": 0.7718836746798994,
+  "best_chord": 0.8151737063927019,
+  "crude_tau_half": 2.4791427988074903
+ },
+ {
+  "kind": "periodic",
+  "n": 10,
+  "min_scaled_second_derivative_lnJ": 0.02058979229082869,
+  "slope_-dlnJ": 1.6018406456579235,
+  "best_chord": 1.6253628563319127,
+  "crude_tau_half": 5.2756278639715
+ },
+ {
+  "kind": "atoms",
+  "n": 10,
+  "min_scaled_second_derivative_lnJ": 0.6045433312218289,
+  "slope_-dlnJ": 0.9766935950855731,
+  "best_chord": 1.0277433802019202,
+  "crude_tau_half": 1.4334669246943692
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 7,
+  "min_scaled_second_derivative_lnJ": 0.02112040718760297,
+  "slope_-dlnJ": 0.6537309715184513,
+  "best_chord": 0.6769346653444656,
+  "crude_tau_half": 2.2648343441330607
+ },
+ {
+  "kind": "periodic",
+  "n": 2,
+  "min_scaled_second_derivative_lnJ": 0.18444473645487136,
+  "slope_-dlnJ": 1.5344063128251224,
+  "best_chord": 1.547580078198801,
+  "crude_tau_half": 1.7451249533901254
+ },
+ {
+  "kind": "atoms",
+  "n": 6,
+  "min_scaled_second_derivative_lnJ": 0.8523151299675109,
+  "slope_-dlnJ": 0.9953711315554853,
+  "best_chord": 1.0484632925867425,
+  "crude_tau_half": 1.3955736007964639
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 7,
+  "min_scaled_second_derivative_lnJ": 0.0034365056109303058,
+  "slope_-dlnJ": 0.33835040146847384,
+  "best_chord": 0.3453667105361212,
+  "crude_tau_half": 5.2268524965987
+ },
+ {
+  "kind": "periodic",
+  "n": 10,
+  "min_scaled_second_derivative_lnJ": 0.009286835600615717,
+  "slope_-dlnJ": 5.6289856189779774,
+  "best_chord": 5.629430530818342,
+  "crude_tau_half": 13.572799137340608
+ },
+ {
+  "kind": "atoms",
+  "n": 3,
+  "min_scaled_second_derivative_lnJ": 0.8682278530228889,
+  "slope_-dlnJ": 0.9959020065045469,
+  "best_chord": 1.0490528731941684,
+  "crude_tau_half": 1.3945072546700892
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 2,
+  "min_scaled_second_derivative_lnJ": 0.0005510656555948942,
+  "slope_-dlnJ": 0.45061338622218106,
+  "best_chord": 0.4565921332037245,
+  "crude_tau_half": 4.251305570094655
+ },
+ {
+  "kind": "periodic",
+  "n": 7,
+  "min_scaled_second_derivative_lnJ": 0.01118764299196151,
+  "slope_-dlnJ": 9.097572767199988,
+  "best_chord": 9.097729245241151,
+  "crude_tau_half": 16.59374415259447
+ },
+ {
+  "kind": "atoms",
+  "n": 2,
+  "min_scaled_second_derivative_lnJ": 0.8623952042093666,
+  "slope_-dlnJ": 0.9860860749541074,
+  "best_chord": 1.0381627958170483,
+  "crude_tau_half": 1.414377317092244
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 6,
+  "min_scaled_second_derivative_lnJ": 0.30752478210490963,
+  "slope_-dlnJ": 0.8443063090991241,
+  "best_chord": 0.8862625136291198,
+  "crude_tau_half": 1.9006958763207942
+ },
+ {
+  "kind": "periodic",
+  "n": 7,
+  "min_scaled_second_derivative_lnJ": 0.011662833154279184,
+  "slope_-dlnJ": 5.941923147772258,
+  "best_chord": 5.943862519046409,
+  "crude_tau_half": 10.494590861375695
+ },
+ {
+  "kind": "atoms",
+  "n": 3,
+  "min_scaled_second_derivative_lnJ": 0.7254862193864423,
+  "slope_-dlnJ": 0.8201889079202381,
+  "best_chord": 0.8751574956158862,
+  "crude_tau_half": 2.1778877059347934
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 6,
+  "min_scaled_second_derivative_lnJ": 0.0018946190202696334,
+  "slope_-dlnJ": 0.2683323747984189,
+  "best_chord": 0.27464659175550676,
+  "crude_tau_half": 4.369429658472226
+ },
+ {
+  "kind": "periodic",
+  "n": 3,
+  "min_scaled_second_derivative_lnJ": 0.012905130860096037,
+  "slope_-dlnJ": NaN,
+  "best_chord": NaN,
+  "crude_tau_half": NaN
+ },
+ {
+  "kind": "atoms",
+  "n": 7,
+  "min_scaled_second_derivative_lnJ": 0.7518223905914779,
+  "slope_-dlnJ": 0.9293376131667289,
+  "best_chord": 0.9775626236288514,
+  "crude_tau_half": 2.303673512069885
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 4,
+  "min_scaled_second_derivative_lnJ": 0.5744377175360607,
+  "slope_-dlnJ": 1.0154252983240655,
+  "best_chord": 1.063788176880087,
+  "crude_tau_half": 1.7110728610114216
+ },
+ {
+  "kind": "periodic",
+  "n": 6,
+  "min_scaled_second_derivative_lnJ": 0.011906041193185503,
+  "slope_-dlnJ": 6.3611223981960405,
+  "best_chord": 6.363027376545051,
+  "crude_tau_half": 10.692000866509346
+ },
+ {
+  "kind": "atoms",
+  "n": 7,
+  "min_scaled_second_derivative_lnJ": 0.8817153015684565,
+  "slope_-dlnJ": 1.0058760809287046,
+  "best_chord": 1.0613928730879318,
+  "crude_tau_half": 1.7971472156453618
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 6,
+  "min_scaled_second_derivative_lnJ": 0.05431102919026377,
+  "slope_-dlnJ": 0.7617059407605843,
+  "best_chord": 0.7980814053014061,
+  "crude_tau_half": 2.3919303187464678
+ },
+ {
+  "kind": "periodic",
+  "n": 4,
+  "min_scaled_second_derivative_lnJ": 0.012751883724691382,
+  "slope_-dlnJ": 5.776079296968404,
+  "best_chord": 5.780968279904225,
+  "crude_tau_half": 8.5059740751509
+ },
+ {
+  "kind": "atoms",
+  "n": 5,
+  "min_scaled_second_derivative_lnJ": 0.8077433477690895,
+  "slope_-dlnJ": 0.9331651341968961,
+  "best_chord": 0.9800197762421213,
+  "crude_tau_half": 1.5296293861127637
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 7,
+  "min_scaled_second_derivative_lnJ": 0.7739667848055042,
+  "slope_-dlnJ": 0.9551734791771064,
+  "best_chord": 1.0098913522584139,
+  "crude_tau_half": 2.158878888499926
+ },
+ {
+  "kind": "periodic",
+  "n": 7,
+  "min_scaled_second_derivative_lnJ": 0.01216787293269661,
+  "slope_-dlnJ": NaN,
+  "best_chord": NaN,
+  "crude_tau_half": NaN
+ },
+ {
+  "kind": "atoms",
+  "n": 10,
+  "min_scaled_second_derivative_lnJ": 0.5870322331466895,
+  "slope_-dlnJ": 0.9789765615210176,
+  "best_chord": 1.0302743906881973,
+  "crude_tau_half": 1.4288044715548451
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 9,
+  "min_scaled_second_derivative_lnJ": 0.19177967747432384,
+  "slope_-dlnJ": 0.9361032959012878,
+  "best_chord": 0.9804437907553599,
+  "crude_tau_half": 3.9374784262329063
+ },
+ {
+  "kind": "periodic",
+  "n": 3,
+  "min_scaled_second_derivative_lnJ": 0.012946916357657656,
+  "slope_-dlnJ": NaN,
+  "best_chord": NaN,
+  "crude_tau_half": NaN
+ },
+ {
+  "kind": "atoms",
+  "n": 3,
+  "min_scaled_second_derivative_lnJ": 0.9578181325733819,
+  "slope_-dlnJ": 0.9987868514381958,
+  "best_chord": 1.0522573047957688,
+  "crude_tau_half": 1.388722133508756
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 10,
+  "min_scaled_second_derivative_lnJ": 0.033837498299702944,
+  "slope_-dlnJ": 0.3917265857910738,
+  "best_chord": 0.40197934004415115,
+  "crude_tau_half": 3.3984812697644693
+ },
+ {
+  "kind": "periodic",
+  "n": 8,
+  "min_scaled_second_derivative_lnJ": 0.011216548215895017,
+  "slope_-dlnJ": 7.386525250171523,
+  "best_chord": 7.387074301630409,
+  "crude_tau_half": 13.53782968451614
+ },
+ {
+  "kind": "atoms",
+  "n": 2,
+  "min_scaled_second_derivative_lnJ": 0.8095990129451182,
+  "slope_-dlnJ": 0.977218912361313,
+  "best_chord": 1.028337179456985,
+  "crude_tau_half": 1.4325185384749173
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 4,
+  "min_scaled_second_derivative_lnJ": 0.007515315619724252,
+  "slope_-dlnJ": 0.566950182029899,
+  "best_chord": 0.5842249949096892,
+  "crude_tau_half": 2.543233469182276
+ },
+ {
+  "kind": "periodic",
+  "n": 7,
+  "min_scaled_second_derivative_lnJ": 0.012630460095326868,
+  "slope_-dlnJ": 6.337836552073378,
+  "best_chord": 6.341035273821587,
+  "crude_tau_half": 9.602387808351683
+ },
+ {
+  "kind": "atoms",
+  "n": 6,
+  "min_scaled_second_derivative_lnJ": 0.595705589289532,
+  "slope_-dlnJ": 0.9721885463612362,
+  "best_chord": 1.0227518251434005,
+  "crude_tau_half": 1.4427116059933673
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 2,
+  "min_scaled_second_derivative_lnJ": 0.01161038577563496,
+  "slope_-dlnJ": 0.6012401768583037,
+  "best_chord": 0.6181740226439095,
+  "crude_tau_half": 2.469863922751063
+ },
+ {
+  "kind": "periodic",
+  "n": 2,
+  "min_scaled_second_derivative_lnJ": 0.01709847772739792,
+  "slope_-dlnJ": NaN,
+  "best_chord": NaN,
+  "crude_tau_half": NaN
+ },
+ {
+  "kind": "atoms",
+  "n": 10,
+  "min_scaled_second_derivative_lnJ": 0.6178140616910185,
+  "slope_-dlnJ": 0.9742310143933244,
+  "best_chord": 1.0250201731438358,
+  "crude_tau_half": 1.438575965207525
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 10,
+  "min_scaled_second_derivative_lnJ": 0.007713896342903297,
+  "slope_-dlnJ": 0.2530193609908703,
+  "best_chord": 0.2568094689602951,
+  "crude_tau_half": 4.184232442133087
+ },
+ {
+  "kind": "periodic",
+  "n": 9,
+  "min_scaled_second_derivative_lnJ": 0.014928330019978729,
+  "slope_-dlnJ": 2.5299605821731985,
+  "best_chord": 2.543154753400181,
+  "crude_tau_half": 4.482697152989077
+ },
+ {
+  "kind": "atoms",
+  "n": 6,
+  "min_scaled_second_derivative_lnJ": 0.7364479387497362,
+  "slope_-dlnJ": 0.9009009057384656,
+  "best_chord": 0.9678101432755519,
+  "crude_tau_half": 2.228440954458966
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 2,
+  "min_scaled_second_derivative_lnJ": 0.005951455700924341,
+  "slope_-dlnJ": 0.5974945271448576,
+  "best_chord": 0.6160924661661119,
+  "crude_tau_half": 2.416425163918408
+ },
+ {
+  "kind": "periodic",
+  "n": 7,
+  "min_scaled_second_derivative_lnJ": 0.08827341624018725,
+  "slope_-dlnJ": 1.593688490289195,
+  "best_chord": 1.6381948202186567,
+  "crude_tau_half": 3.873380497388395
+ },
+ {
+  "kind": "atoms",
+  "n": 2,
+  "min_scaled_second_derivative_lnJ": 0.9541706210299135,
+  "slope_-dlnJ": 1.000000000015572,
+  "best_chord": 1.0536051565832716,
+  "crude_tau_half": 1.3862943611209297
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 8,
+  "min_scaled_second_derivative_lnJ": 0.007718495218300801,
+  "slope_-dlnJ": 0.48118672098140236,
+  "best_chord": 0.49774388619009713,
+  "crude_tau_half": 5.443731671613754
+ },
+ {
+  "kind": "periodic",
+  "n": 10,
+  "min_scaled_second_derivative_lnJ": 0.00835496886449505,
+  "slope_-dlnJ": 28.35059574642683,
+  "best_chord": 28.350595746686846,
+  "crude_tau_half": 57.581959182917124
+ },
+ {
+  "kind": "atoms",
+  "n": 4,
+  "min_scaled_second_derivative_lnJ": 0.5718652744867116,
+  "slope_-dlnJ": 0.7910175417099639,
+  "best_chord": 0.852516450834309,
+  "crude_tau_half": 2.4769463057676564
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 5,
+  "min_scaled_second_derivative_lnJ": 0.3489036165889885,
+  "slope_-dlnJ": 0.560063822254049,
+  "best_chord": 0.5798632679163844,
+  "crude_tau_half": 2.6487322845057357
+ },
+ {
+  "kind": "periodic",
+  "n": 5,
+  "min_scaled_second_derivative_lnJ": 0.012784237837093926,
+  "slope_-dlnJ": NaN,
+  "best_chord": NaN,
+  "crude_tau_half": NaN
+ },
+ {
+  "kind": "atoms",
+  "n": 6,
+  "min_scaled_second_derivative_lnJ": 0.6018490471042712,
+  "slope_-dlnJ": 0.7030682650163221,
+  "best_chord": 0.7368745836850238,
+  "crude_tau_half": 2.218021403363682
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 3,
+  "min_scaled_second_derivative_lnJ": 0.08462862331277987,
+  "slope_-dlnJ": 0.4095228317272471,
+  "best_chord": 0.4236483398256323,
+  "crude_tau_half": 3.4207242015830293
+ },
+ {
+  "kind": "periodic",
+  "n": 8,
+  "min_scaled_second_derivative_lnJ": 0.09046963861114765,
+  "slope_-dlnJ": 1.5572071290652132,
+  "best_chord": 1.5840229090183107,
+  "crude_tau_half": 3.541022113795763
+ },
+ {
+  "kind": "atoms",
+  "n": 2,
+  "min_scaled_second_derivative_lnJ": 0.8763264885294273,
+  "slope_-dlnJ": 1.0002712688224438,
+  "best_chord": 1.0537782611904607,
+  "crude_tau_half": 1.3863430434227713
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 9,
+  "min_scaled_second_derivative_lnJ": 0.004252913280217478,
+  "slope_-dlnJ": 0.3903216440311356,
+  "best_chord": 0.3984741743075798,
+  "crude_tau_half": 3.285271185126045
+ },
+ {
+  "kind": "periodic",
+  "n": 2,
+  "min_scaled_second_derivative_lnJ": 0.0130242719476783,
+  "slope_-dlnJ": 25.195280352545282,
+  "best_chord": 25.19528035351535,
+  "crude_tau_half": 43.95175595790939
+ },
+ {
+  "kind": "atoms",
+  "n": 8,
+  "min_scaled_second_derivative_lnJ": 0.6042853975091753,
+  "slope_-dlnJ": 0.7519274610176564,
+  "best_chord": 0.7851948720119422,
+  "crude_tau_half": 2.029257510858253
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 9,
+  "min_scaled_second_derivative_lnJ": 0.21455340486386718,
+  "slope_-dlnJ": 0.4025015861178135,
+  "best_chord": 0.4146340650202096,
+  "crude_tau_half": 3.4314121748119275
+ },
+ {
+  "kind": "periodic",
+  "n": 3,
+  "min_scaled_second_derivative_lnJ": 0.011148378695262195,
+  "slope_-dlnJ": 36.48007287627263,
+  "best_chord": 36.480072890435274,
+  "crude_tau_half": 68.72956996410464
+ },
+ {
+  "kind": "atoms",
+  "n": 3,
+  "min_scaled_second_derivative_lnJ": 0.6190091771241377,
+  "slope_-dlnJ": 0.8409099559874518,
+  "best_chord": 0.8789062909896412,
+  "crude_tau_half": 1.739192544929859
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 10,
+  "min_scaled_second_derivative_lnJ": 0.32854756369460014,
+  "slope_-dlnJ": 0.6049097780310605,
+  "best_chord": 0.6278772264594732,
+  "crude_tau_half": 2.527106866883743
+ },
+ {
+  "kind": "periodic",
+  "n": 6,
+  "min_scaled_second_derivative_lnJ": 0.011053628201707966,
+  "slope_-dlnJ": 3.5195821908547233,
+  "best_chord": 3.521580036808015,
+  "crude_tau_half": 7.585328503724981
+ },
+ {
+  "kind": "atoms",
+  "n": 4,
+  "min_scaled_second_derivative_lnJ": 0.5422372179483954,
+  "slope_-dlnJ": 1.2215424600757814,
+  "best_chord": 1.336956926344329,
+  "crude_tau_half": 2.8344758212163597
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 6,
+  "min_scaled_second_derivative_lnJ": 0.26407893371358293,
+  "slope_-dlnJ": 0.6920556964514845,
+  "best_chord": 0.7156094652495408,
+  "crude_tau_half": 2.4276143066431577
+ },
+ {
+  "kind": "periodic",
+  "n": 9,
+  "min_scaled_second_derivative_lnJ": 0.01208490507419846,
+  "slope_-dlnJ": 18.761116368588112,
+  "best_chord": 18.761116493446153,
+  "crude_tau_half": 33.12430962668226
+ },
+ {
+  "kind": "atoms",
+  "n": 9,
+  "min_scaled_second_derivative_lnJ": 0.8767787182535897,
+  "slope_-dlnJ": 0.9959961002802827,
+  "best_chord": 1.0491574190322877,
+  "crude_tau_half": 1.3943187658537874
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 5,
+  "min_scaled_second_derivative_lnJ": 0.6003380204911158,
+  "slope_-dlnJ": 0.8731593622968165,
+  "best_chord": 0.92360714310435,
+  "crude_tau_half": 2.1048622846759213
+ },
+ {
+  "kind": "periodic",
+  "n": 8,
+  "min_scaled_second_derivative_lnJ": 0.011354594259664452,
+  "slope_-dlnJ": 16.63525613006159,
+  "best_chord": 16.635256555599703,
+  "crude_tau_half": 30.243980642500585
+ },
+ {
+  "kind": "atoms",
+  "n": 8,
+  "min_scaled_second_derivative_lnJ": 0.8981707193326826,
+  "slope_-dlnJ": 1.2351569848487554,
+  "best_chord": 1.3072541175687242,
+  "crude_tau_half": 2.1118356570479255
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 6,
+  "min_scaled_second_derivative_lnJ": 0.035533207466376504,
+  "slope_-dlnJ": 0.7749817440871173,
+  "best_chord": 0.8195760323434534,
+  "crude_tau_half": 2.768462708405752
+ },
+ {
+  "kind": "periodic",
+  "n": 10,
+  "min_scaled_second_derivative_lnJ": 0.010109353008024513,
+  "slope_-dlnJ": 2.5723525342724893,
+  "best_chord": 2.6255404086368417,
+  "crude_tau_half": 7.5274498891866015
+ },
+ {
+  "kind": "atoms",
+  "n": 5,
+  "min_scaled_second_derivative_lnJ": 0.7379645107410182,
+  "slope_-dlnJ": 1.3268415400177276,
+  "best_chord": 1.3717786518221817,
+  "crude_tau_half": 1.6640581140869957
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 7,
+  "min_scaled_second_derivative_lnJ": 0.17697854948827968,
+  "slope_-dlnJ": 0.4809280403270374,
+  "best_chord": 0.4933327089462024,
+  "crude_tau_half": 4.738557302060021
+ },
+ {
+  "kind": "periodic",
+  "n": 2,
+  "min_scaled_second_derivative_lnJ": 0.01800381007410401,
+  "slope_-dlnJ": 2.363726336335923,
+  "best_chord": 2.364497223930982,
+  "crude_tau_half": 4.074613606435806
+ },
+ {
+  "kind": "atoms",
+  "n": 4,
+  "min_scaled_second_derivative_lnJ": 0.5820256662298964,
+  "slope_-dlnJ": 1.0090009250009127,
+  "best_chord": 1.1053157161465301,
+  "crude_tau_half": 2.7959747182565526
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 6,
+  "min_scaled_second_derivative_lnJ": 0.3348497936756664,
+  "slope_-dlnJ": 0.4679497739792489,
+  "best_chord": 0.48588223011854353,
+  "crude_tau_half": 3.199072826883758
+ },
+ {
+  "kind": "periodic",
+  "n": 5,
+  "min_scaled_second_derivative_lnJ": 0.011157938544062773,
+  "slope_-dlnJ": NaN,
+  "best_chord": NaN,
+  "crude_tau_half": NaN
+ },
+ {
+  "kind": "atoms",
+  "n": 2,
+  "min_scaled_second_derivative_lnJ": 0.8811923208660294,
+  "slope_-dlnJ": 1.0001957697487693,
+  "best_chord": 1.0537281766675777,
+  "crude_tau_half": 1.3863284360464034
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 4,
+  "min_scaled_second_derivative_lnJ": 0.013660285423103553,
+  "slope_-dlnJ": 0.21049355862699565,
+  "best_chord": 0.21337164948471027,
+  "crude_tau_half": 4.576742727103983
+ },
+ {
+  "kind": "periodic",
+  "n": 3,
+  "min_scaled_second_derivative_lnJ": 0.1069220872878045,
+  "slope_-dlnJ": 1.6474326456369852,
+  "best_chord": 1.656516848161571,
+  "crude_tau_half": 2.3840019207156193
+ },
+ {
+  "kind": "atoms",
+  "n": 8,
+  "min_scaled_second_derivative_lnJ": 0.7602167238387998,
+  "slope_-dlnJ": 0.9445280298018107,
+  "best_chord": 0.9923125212765531,
+  "crude_tau_half": 1.5022637433097596
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 2,
+  "min_scaled_second_derivative_lnJ": 0.0019775682962343555,
+  "slope_-dlnJ": 0.40037006629248195,
+  "best_chord": 0.4088472450452271,
+  "crude_tau_half": 3.229285114276928
+ },
+ {
+  "kind": "periodic",
+  "n": 9,
+  "min_scaled_second_derivative_lnJ": 0.011846365454784014,
+  "slope_-dlnJ": 2.2520010689277763,
+  "best_chord": 2.277609141139676,
+  "crude_tau_half": 6.522172530894873
+ },
+ {
+  "kind": "atoms",
+  "n": 8,
+  "min_scaled_second_derivative_lnJ": 0.5919337142850742,
+  "slope_-dlnJ": 0.8706677522645887,
+  "best_chord": 0.9245075652913385,
+  "crude_tau_half": 2.770821573449972
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 6,
+  "min_scaled_second_derivative_lnJ": 0.001195037691953782,
+  "slope_-dlnJ": 0.34611707969356903,
+  "best_chord": 0.3526305500712157,
+  "crude_tau_half": 3.543799488611786
+ },
+ {
+  "kind": "periodic",
+  "n": 4,
+  "min_scaled_second_derivative_lnJ": 0.012202932310264814,
+  "slope_-dlnJ": 11.809328887027819,
+  "best_chord": 11.809369516723827,
+  "crude_tau_half": 20.03681280080844
+ },
+ {
+  "kind": "atoms",
+  "n": 9,
+  "min_scaled_second_derivative_lnJ": 0.5898928581474854,
+  "slope_-dlnJ": 0.7234740001673017,
+  "best_chord": 0.7774813035253331,
+  "crude_tau_half": 2.5758854495360044
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 9,
+  "min_scaled_second_derivative_lnJ": 0.03431322368871911,
+  "slope_-dlnJ": 0.19144504832844786,
+  "best_chord": 0.19383353570826986,
+  "crude_tau_half": 4.744992427468558
+ },
+ {
+  "kind": "periodic",
+  "n": 5,
+  "min_scaled_second_derivative_lnJ": 0.012793385559520587,
+  "slope_-dlnJ": 9.678053936924691,
+  "best_chord": 9.678419780402864,
+  "crude_tau_half": 15.072816259707986
+ },
+ {
+  "kind": "atoms",
+  "n": 10,
+  "min_scaled_second_derivative_lnJ": 0.8585375122930053,
+  "slope_-dlnJ": 0.9955409733035862,
+  "best_chord": 1.0486519152334173,
+  "crude_tau_half": 1.3952324159894407
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 7,
+  "min_scaled_second_derivative_lnJ": 0.10819684591160694,
+  "slope_-dlnJ": 0.3861315260427982,
+  "best_chord": 0.39918320376444955,
+  "crude_tau_half": 4.598671517687666
+ },
+ {
+  "kind": "periodic",
+  "n": 6,
+  "min_scaled_second_derivative_lnJ": 0.014854228490658981,
+  "slope_-dlnJ": 2.466189297231576,
+  "best_chord": 2.4730632438888804,
+  "crude_tau_half": 4.635798303207997
+ },
+ {
+  "kind": "atoms",
+  "n": 3,
+  "min_scaled_second_derivative_lnJ": 0.9430854036432295,
+  "slope_-dlnJ": 1.0641684560647364,
+  "best_chord": 1.1207562453512618,
+  "crude_tau_half": 1.4733352648546612
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 7,
+  "min_scaled_second_derivative_lnJ": 0.2518879346146677,
+  "slope_-dlnJ": 0.7371799831643933,
+  "best_chord": 0.7679589141726284,
+  "crude_tau_half": 2.0447239295171613
+ },
+ {
+  "kind": "periodic",
+  "n": 5,
+  "min_scaled_second_derivative_lnJ": 0.011923953063591952,
+  "slope_-dlnJ": NaN,
+  "best_chord": NaN,
+  "crude_tau_half": NaN
+ },
+ {
+  "kind": "atoms",
+  "n": 2,
+  "min_scaled_second_derivative_lnJ": 0.7497711206713341,
+  "slope_-dlnJ": 0.8933404462746878,
+  "best_chord": 0.9364447024318253,
+  "crude_tau_half": 1.6203528184971399
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 7,
+  "min_scaled_second_derivative_lnJ": 0.005559653409554683,
+  "slope_-dlnJ": 0.19960806566309056,
+  "best_chord": 0.2019037839453825,
+  "crude_tau_half": 4.647957978088197
+ },
+ {
+  "kind": "periodic",
+  "n": 8,
+  "min_scaled_second_derivative_lnJ": 0.011891936252551359,
+  "slope_-dlnJ": 7.281139884771518,
+  "best_chord": 7.2821211200365275,
+  "crude_tau_half": 12.327868714394606
+ },
+ {
+  "kind": "atoms",
+  "n": 5,
+  "min_scaled_second_derivative_lnJ": 0.7225248334480199,
+  "slope_-dlnJ": 0.8875695365192786,
+  "best_chord": 0.9300854319035508,
+  "crude_tau_half": 1.6332252764543944
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 9,
+  "min_scaled_second_derivative_lnJ": 0.4278933242851566,
+  "slope_-dlnJ": 0.5304126189689105,
+  "best_chord": 0.5621384829092149,
+  "crude_tau_half": 3.6816596769052983
+ },
+ {
+  "kind": "periodic",
+  "n": 10,
+  "min_scaled_second_derivative_lnJ": 0.01132598672775309,
+  "slope_-dlnJ": 3.1577789732971837,
+  "best_chord": 3.168223187961201,
+  "crude_tau_half": 6.52050132285689
+ },
+ {
+  "kind": "atoms",
+  "n": 10,
+  "min_scaled_second_derivative_lnJ": 0.8506587425790849,
+  "slope_-dlnJ": 0.9953262147950259,
+  "best_chord": 1.0484134098875537,
+  "crude_tau_half": 1.3956638443792935
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 10,
+  "min_scaled_second_derivative_lnJ": 0.3257208681604068,
+  "slope_-dlnJ": 0.8463922873071139,
+  "best_chord": 0.8696751484464601,
+  "crude_tau_half": 2.7152738032777584
+ },
+ {
+  "kind": "periodic",
+  "n": 8,
+  "min_scaled_second_derivative_lnJ": 0.011111692384824678,
+  "slope_-dlnJ": 23.021810822419187,
+  "best_chord": 23.021810823866268,
+  "crude_tau_half": 42.85823976129059
+ },
+ {
+  "kind": "atoms",
+  "n": 7,
+  "min_scaled_second_derivative_lnJ": 0.3761094794389666,
+  "slope_-dlnJ": 0.8599343855022816,
+  "best_chord": 0.8991841729930076,
+  "crude_tau_half": 1.688179800380636
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 7,
+  "min_scaled_second_derivative_lnJ": 0.5782346679395587,
+  "slope_-dlnJ": 0.8955403968060597,
+  "best_chord": 0.9565965815784454,
+  "crude_tau_half": 3.5319071629183347
+ },
+ {
+  "kind": "periodic",
+  "n": 9,
+  "min_scaled_second_derivative_lnJ": 0.023743555537790506,
+  "slope_-dlnJ": 1.5026947172613143,
+  "best_chord": 1.5539122795658151,
+  "crude_tau_half": 7.2787156234876464
+ },
+ {
+  "kind": "atoms",
+  "n": 9,
+  "min_scaled_second_derivative_lnJ": 0.5587998392730581,
+  "slope_-dlnJ": 0.7063437361543708,
+  "best_chord": 0.7362746405822861,
+  "crude_tau_half": 2.143962222792889
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 8,
+  "min_scaled_second_derivative_lnJ": 0.0021920302595190774,
+  "slope_-dlnJ": 0.4019467747662921,
+  "best_chord": 0.40922169410406517,
+  "crude_tau_half": 4.658667372805437
+ },
+ {
+  "kind": "periodic",
+  "n": 10,
+  "min_scaled_second_derivative_lnJ": 0.01276876330665111,
+  "slope_-dlnJ": NaN,
+  "best_chord": NaN,
+  "crude_tau_half": NaN
+ },
+ {
+  "kind": "atoms",
+  "n": 2,
+  "min_scaled_second_derivative_lnJ": 0.9313373606837613,
+  "slope_-dlnJ": 0.9933954213371579,
+  "best_chord": 1.0462714787607998,
+  "crude_tau_half": 1.3995683715824745
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 2,
+  "min_scaled_second_derivative_lnJ": 0.00342939534526085,
+  "slope_-dlnJ": 0.5187170143376153,
+  "best_chord": 0.5326682455148338,
+  "crude_tau_half": 2.699479479763654
+ },
+ {
+  "kind": "periodic",
+  "n": 10,
+  "min_scaled_second_derivative_lnJ": 0.014609530137140947,
+  "slope_-dlnJ": 1.6395894543484966,
+  "best_chord": 1.723866659314493,
+  "crude_tau_half": 4.165972656334623
+ },
+ {
+  "kind": "atoms",
+  "n": 7,
+  "min_scaled_second_derivative_lnJ": 0.8328540201236532,
+  "slope_-dlnJ": 0.9946503438376042,
+  "best_chord": 1.0476628698882084,
+  "crude_tau_half": 1.3970224982298838
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 4,
+  "min_scaled_second_derivative_lnJ": 0.2890474882887134,
+  "slope_-dlnJ": 0.4572688703206034,
+  "best_chord": 0.47274398310891425,
+  "crude_tau_half": 3.110302712198609
+ },
+ {
+  "kind": "periodic",
+  "n": 3,
+  "min_scaled_second_derivative_lnJ": 0.012435453949036557,
+  "slope_-dlnJ": 23.63457185501656,
+  "best_chord": 23.634571857404207,
+  "crude_tau_half": 41.952571972070096
+ },
+ {
+  "kind": "atoms",
+  "n": 3,
+  "min_scaled_second_derivative_lnJ": 0.8061616037573056,
+  "slope_-dlnJ": 1.0469988114538589,
+  "best_chord": 1.090480690349774,
+  "crude_tau_half": 1.541862916180771
+ },
+ {
+  "kind": "gaussian mixture",
+  "n": 7,
+  "min_scaled_second_derivative_lnJ": 0.007912276527394117,
+  "slope_-dlnJ": 0.3988668164217355,
+  "best_chord": 0.41199361943492513,
+  "crude_tau_half": 3.670754966513654
+ },
+ {
+  "kind": "periodic",
+  "n": 5,
+  "min_scaled_second_derivative_lnJ": 0.019025589871334958,
+  "slope_-dlnJ": 2.420495307851249,
+  "best_chord": 2.4278037412811586,
+  "crude_tau_half": 3.828654805891085
+ },
+ {
+  "kind": "ES enemy: EP centre n=1, R=6",
+  "min_scaled_second_derivative_lnJ": 0.7444293797111241,
+  "slope_-dlnJ": 1.000001928297904,
+  "best_chord": 1.0536060975689487,
+  "crude_tau_half": 1.386294600445906
+ },
+ {
+  "kind": "ES enemy: EP centre n=2, R=6",
+  "min_scaled_second_derivative_lnJ": 0.7444293796738749,
+  "slope_-dlnJ": 1.0000019282520345,
+  "best_chord": 1.0536060975170543,
+  "crude_tau_half": 1.3862946005674084
+ },
+ {
+  "kind": "ES enemy: EP centre n=4, R=6",
+  "min_scaled_second_derivative_lnJ": 0.7444293795989645,
+  "slope_-dlnJ": 1.0000019281581802,
+  "best_chord": 1.0536060974108272,
+  "crude_tau_half": 1.386294600813131
+ },
+ {
+  "kind": "ES enemy: EP centre n=2, R=12",
+  "min_scaled_second_derivative_lnJ": 0.9999935693415475,
+  "slope_-dlnJ": 1.0,
+  "best_chord": 1.0536051565782598,
+  "crude_tau_half": 1.3862943611198906
+ },
+ {
+  "kind": "ES enemy: EP off-centre n=2, R=6, offset 1.5",
+  "min_scaled_second_derivative_lnJ": 0.7444247541736466,
+  "slope_-dlnJ": 1.0000035715642954,
+  "best_chord": 1.053608831714797,
+  "crude_tau_half": 1.3863078780647076
+ },
+ {
+  "kind": "ES enemy: EO off-centre dipole, walls +-24 (D1/(aL) = 1.059)",
+  "min_scaled_second_derivative_lnJ": 0.9999999999998949,
+  "slope_-dlnJ": 1.0,
+  "best_chord": 1.0536051565782598,
+  "crude_tau_half": 1.3862943611198906
+ },
+ {
+  "kind": "ES enemy: EO off-centre dipole, walls +-8",
+  "min_scaled_second_derivative_lnJ": 0.9644422608817723,
+  "slope_-dlnJ": 1.0000000000597666,
+  "best_chord": 1.0536051566394609,
+  "crude_tau_half": 1.3862943612100567
+ },
+ {
+  "kind": "ES enemy: alternating lattice h=2",
+  "min_scaled_second_derivative_lnJ": 0.012957337328227682,
+  "slope_-dlnJ": 9.870114809273009,
+  "best_chord": 9.870474688128288,
+  "crude_tau_half": 15.160185820433927
+ },
+ {
+  "kind": "ES enemy: alternating lattice h=1",
+  "min_scaled_second_derivative_lnJ": 0.01299406085167476,
+  "slope_-dlnJ": 39.4784176239093,
+  "best_chord": 39.47841760708933,
+  "crude_tau_half": 71.60532694441838
+ },
+ {
+  "kind": "ES enemy: alternating lattice h=0.5",
+  "min_scaled_second_derivative_lnJ": 0.0130498422685843,
+  "slope_-dlnJ": NaN,
+  "best_chord": NaN,
+  "crude_tau_half": NaN
+ },
+ {
+  "kind": "ES enemy: lattice (+,+,-,-) h=0.5",
+  "min_scaled_second_derivative_lnJ": 0.013049842268552323,
+  "slope_-dlnJ": NaN,
+  "best_chord": NaN,
+  "crude_tau_half": NaN
+ },
+ {
+  "kind": "ES enemy: smooth walls S=1, R_eff=4, n=2",
+  "min_scaled_second_derivative_lnJ": 0.0028467616640469803,
+  "slope_-dlnJ": 0.5000058012922741,
+  "best_chord": 0.5129371025240022,
+  "crude_tau_half": 2.7725909369469863
+ },
+ {
+  "kind": "ES enemy: smooth walls S=2, R_eff=4, n=2",
+  "min_scaled_second_derivative_lnJ": 0.00020314533930725773,
+  "slope_-dlnJ": 0.20000000000000023,
+  "best_chord": 0.20202707317519258,
+  "crude_tau_half": 4.605170185988092
+ },
+ {
+  "kind": "ES enemy: one-sided wall, n=2 at distance 5",
+  "min_scaled_second_derivative_lnJ": 0.9999947348488295,
+  "slope_-dlnJ": 1.0000008522874537,
+  "best_chord": 1.0536066748996828,
+  "crude_tau_half": 1.38630105605505
+ },
+ {
+  "kind": "ES enemy: flat bottom, steep edges (plateaus), R=4, n=2",
+  "min_scaled_second_derivative_lnJ": 0.3799985573371999,
+  "slope_-dlnJ": 0.5807491635030545,
+  "best_chord": 0.6029199517402887,
+  "crude_tau_half": 2.608695285086765
+ },
+ {
+  "kind": "ES enemy: weak walls: wide Gaussians S=4 at +-6, visible cluster n=2",
+  "min_scaled_second_derivative_lnJ": 0.3790584352246352,
+  "slope_-dlnJ": 0.617716521872627,
+  "best_chord": 0.6422019006844044,
+  "crude_tau_half": 6.742106297984443
+ },
+ {
+  "kind": "ES enemy: weak walls: wide Gaussians S=4 at +-10, hidden cluster n=2",
+  "min_scaled_second_derivative_lnJ": 0.0005646782327810747,
+  "slope_-dlnJ": 0.07954885713916429,
+  "best_chord": 0.07968727063344999,
+  "crude_tau_half": 7.362953160992991
+ },
+ {
+  "kind": "ES enemy: wide background S=6 + visible dipole",
+  "min_scaled_second_derivative_lnJ": 0.04711406824175304,
+  "slope_-dlnJ": 0.08454021479537759,
+  "best_chord": 0.08935166622408887,
+  "crude_tau_half": 8.41749303940158
+ },
+ {
+  "kind": "ES enemy: wide background S=6 + faint dipole",
+  "min_scaled_second_derivative_lnJ": 9.097714978233921e-05,
+  "slope_-dlnJ": 0.027034069307086264,
+  "best_chord": 0.0270708355891232,
+  "crude_tau_half": 8.607741379974687
+ },
+ {
+  "kind": "ES enemy: bare dipole d=3.5 (ER: largest (D1-aL)/B_P)",
+  "min_scaled_second_derivative_lnJ": 0.7102174193750562,
+  "slope_-dlnJ": 1.4910521499521452,
+  "best_chord": 1.5834364959129563,
+  "crude_tau_half": 2.2996397713558068
+ }
+]

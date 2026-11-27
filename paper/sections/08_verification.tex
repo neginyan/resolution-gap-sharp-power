@@ -1,0 +1,48 @@
+\section{Independent verification}
+\label{sec:verification}
+
+The proof above is complete without this section.
+Here we report how every step was evaluated, independently of the proof, on concrete states: how close each inequality comes to equality, which states nearly attain it, and that deliberately wrong versions of the key steps fail.
+All ratios are written so that a value at most one means that the inequality holds.
+The code and the stored records are listed under Data and code availability.
+
+\paragraph*{The recorded states.}
+A code that evaluates every quantity of the paper from its definition, by quadrature on grids adapted to each state, was run on $334$ two-dimensional states with $\sigma$ between $10^{-36}$ and $2.8\times10^{-2}$: $19$ valleys and walls (some rotated by $15^\circ$, $30^\circ$ and $45^\circ$), $10$ states with several wells at $z=0$, $\pm\pi/2$, $\pm\pi$, $4$ adversarial states from earlier searches, $4$ comb and ripple states of Ref.~\cite{F}, $217$ recorded periodic window states, and $80$ states built inside $\Oset$ (a broad Gaussian with a weak comb).
+Since~\eqref{eq:IT} is an identity, its defect $|\mathrm{lhs}-\mathrm{rhs}|/(\sigma\E[\st_p^2])$ measures the quadrature error.
+On $36$ states this defect exceeds $10^{-2}$ ($31$ periodic window states, $4$ states inside $\Oset$, one state with several wells), because the envelope of the state is resolved by too few nodes.
+These states are listed with the records and are left out of the tests below.
+On the remaining $298$ states the largest defect is $9.4\times10^{-3}$, and it is below $10^{-6}$ for $77$ of them.
+
+\paragraph*{The core.}
+The Cauchy--Schwarz step of Theorem~\ref{thm:core} reaches $0.967$ on a periodic window state and $0.906$ on the comb of Ref.~\cite{F} at $\sigma=10^{-24}$; with the constant $4$ in place of $8$ it fails on $88$ states (up to $1.935$).
+The inequality~\eqref{eq:bT} reaches $0.422$ on a valley rotated by $45^\circ$.
+Combined in the form~\eqref{eq:core-Gamma} the ratio is at most $0.096$.
+
+\paragraph*{The main term.}
+The bounds (E1) and (E3) reach $0.500$, and (E2) $0.187$.
+The lower bound on $\E[\cos Y_z\st_p^2]$ used in case~3 holds with a margin of at least $1.54\,\Gm$; the state with the smallest margin has a valley at $z=\pi$, where $\cos z<0$, and a blob at $z=0$.
+The ratio of $\Gm/(\sigma J)$ to the bound $c_X/\sqrt\Lambda$ of Theorem~\ref{thm:mainterm} is at least $14.1$, the smallest value again on the comb at $\sigma=10^{-24}$.
+
+\paragraph*{Outside $\Oset$.}
+Lemma~\ref{lem:v2z2} is an equality for a single wall in $v$, where $X_v$ is determined by the observation and $\st_v=-Z_v$: there $\E[\st_v^4]=3.0000$ and $\E[\st_v^2\st_z^2]=1.500$.
+The bound on $\Gm$ in Lemma~\ref{lem:XM} reaches $0.99999$, and $\Gm/M$ reaches $1.99998$, so the factor two is needed: the wrong version $\Gm\le M$ fails on $292$ states.
+On the $271$ states outside $\Oset$, $g$ exceeds the bound $M/(2\sigma J)$ of the threshold lemma by a factor of at least $1.89$.
+
+\paragraph*{Inside $\Oset$.}
+On the $27$ states inside $\Oset$, $\Gm/\sigma^2$ is at most $116.4$ (the proof uses $243.081$), $B/(\sigma\sqrt\ell)$ at most $9.84$ (the bound of Proposition~\ref{prop:Binside} gives about $1.1\times10^3$), and $|E_2+R'|/\Gm$ at most $5.3\times10^{-3}$ (Theorem~\ref{thm:small} needs $\frac14$).
+On all $112$ states on which the remainders were evaluated, inside and outside $\Oset$, $(E_2+R')/\Gm$ lies between $-5.3\times10^{-3}$ and $1.4\times10^{-2}$.
+Lemma~\ref{lem:W} reaches $0.274$ on $112$ states; on two isolated atoms it is an equality, $2=1\times(1+1)$, and the version without the term $+1$ fails there by a factor two.
+
+\paragraph*{The gap.}
+On every one of the $298$ states, $g$ exceeds the bound of Theorem~\ref{thm:main}.
+The smallest ratio, $61.2$, is attained on the comb of Ref.~\cite{F} at $\sigma=10^{-24}$, where $g=0.1689$ and the bound is $2.76\times10^{-3}$; the comb at $\sigma=10^{-12}$ follows with $74.9$ and the ripple state of Ref.~\cite{F} with amplitude $10^{-12}$ with $89.1$, and the valleys and walls lie between $198$ and $3.0\times10^4$.
+
+\paragraph*{A second code.}
+A separate evaluator was written for mixtures of point masses, for which the posterior is a finite sum and every conditional moment is a closed form.
+On $40$ such states with $\sigma$ from $0.5$ to $0.05$, the identity~\eqref{eq:IT} holds to a relative $8.3\times10^{-14}$, and every step of Secs.~\ref{sec:core}--\ref{sec:inside} holds, with the Cauchy--Schwarz step of Theorem~\ref{thm:core} at most $0.170$ and~\eqref{eq:bT} at most $0.750$.
+On $14$ states evaluated by both codes every quantity agrees to a relative $1.1\times10^{-14}$, except $\E[\cos Y_z\st_p^2]$ and $\E[\sin Y_z\Dp\st_w]$ on a symmetric two-well state, which vanish there by symmetry and which both codes give as values of order $10^{-17}$.
+
+\paragraph*{One dimension.}
+On $120$ Gaussian mixtures ($1$ to $7$ components, $t$ from $0.05$ to $3$), the six integrations by parts of Appendix~\ref{app:lnw} hold to a relative $5.9\times10^{-13}$, the formulas for $J'$ and $J''$ agree with differences in $t$ to $6\times10^{-7}$ and $3.6\times10^{-5}$, and the identities $\langle v_1W\rangle=J'$ and $\langle W^2\rangle=J''-\frac1{45}\langle v_1^6\rangle$ hold to $1.1\times10^{-13}$; with $\frac1{30}$ in place of $\frac1{45}$ the second is off by half of $\frac1{45}\langle v_1^6\rangle$.
+The ratio in~\eqref{eq:slice2} reaches $1.0000$ for a single Gaussian, where it is an equality.
+On $260$ further measures ($80$ each of atoms, Gaussian mixtures and periodic clusters, with $2$ to $10$ components, and $20$ adversarial measures from earlier searches), the smallest value of $t^2(\ln J)''$ is $+9.1\times10^{-5}$, wherever $J>10^{-16}$; below that value the double-precision evaluation is limited by rounding.

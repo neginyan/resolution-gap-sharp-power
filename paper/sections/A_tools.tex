@@ -1,0 +1,127 @@
+\section{Proofs of the tools}
+\label{app:tools}
+
+This appendix proves the results stated in Sec.~\ref{sec:setting}.
+Lemmas~\ref{lem:ibp} and~\ref{lem:tweedie}, Proposition~\ref{prop:gap} and Lemma~\ref{lem:CR} are taken from Refs.~\cite{E,K}, Lemma~\ref{lem:G2} from Ref.~\cite{F}, and Lemmas~\ref{lem:threshold} and~\ref{lem:EGD} from Ref.~\cite{K}; we prove them again so that the paper can be checked on its own.
+Here $s$ and $H=-\nabla^2\ln\varrho$ are the raw score and Hessian ($\st=\sigma s$, $\Ht=\sigma^2H$), $\rho$ is any probability measure unless (M1) is stated, and $\gaussk$ is the Gaussian density of covariance $\sigma^2I$.
+
+\subsection{Integration by parts and Tweedie's formula}
+
+\begin{proof}[Proof of Lemma~\ref{lem:ibp}]
+(i) For a polynomial $q$, $\varrho(y)\E[|q(Z)|\mid y]=\int|q((y-x)/\sigma)|\,\gaussk(y-x)\,d\rho(x)$.
+Since $Z\sim N(0,I)$ whatever $\rho$ is, Jensen's and H\"older's inequalities give, for $n$ factors,
+\[
+\begin{aligned}
+\int\varrho\prod_{j\le n}\E[|q_j(Z)|\mid y]\,dy&\le\int\prod_{j\le n}\big(\varrho\,\E[|q_j(Z)|^n\mid y]\big)^{1/n}dy\\
+&\le\prod_{j\le n}\big(\E|q_j(Z)|^n\big)^{1/n}<\infty .
+\end{aligned}
+\]
+(ii) The function $\varrho$ is smooth with $\partial_e\varrho=-(\varrho/\sigma)\E[Z_e\mid y]$ (differentiate under the integral; the derivatives of the integrand are polynomials in $(y-x)/\sigma$ times $\gaussk(y-x)$, bounded uniformly in $x$).
+So $\partial_e(\varrho G)=\varrho(\partial_eG-\sigma^{-1}\E[Z_e\mid y]\,G)$ is bounded by $\varrho$ times a moment envelope, and $\varrho G$, $\partial_e(\varrho G)$ are integrable by (i).
+With a smooth cut-off $\chi_R(y)=\chi(y/R)$, $\int\chi_R\,\partial_e(\varrho G)=-\int\varrho G\,\partial_e\chi_R\to0$ as $R\to\infty$, while the left side tends to $\int\partial_e(\varrho G)$.
+(iii) $|\partial_e\varrho(y)|\le\int(|y-x|/\sigma^2)\gaussk(y-x)\,d\rho(x)$, so with $y=x+u$, $\int|a||\partial_e\varrho|\,dy\le\int d\rho(x)\int(|a(x)|+|a(u)-a(0)|)(|u|/\sigma^2)\gaussk(u)\,du<\infty$ by (M1), and similarly $\int|a|\varrho<\infty$.
+The cut-off argument applied to $a\varrho$ gives $\int\partial_e(a\varrho)=0$, that is, $\E[s_ea(Y)]=-\partial_ea$.
+\end{proof}
+
+The classes used in the text satisfy the hypothesis of (ii).
+Differentiating under the integral, $\partial_e\E[q(Z)\mid y]=\sigma^{-1}\big(\E[\partial_eq-Z_eq\mid y]+\E[q\mid y]\,\E[Z_e\mid y]\bigr)$, which is bounded by an envelope.
+Moment envelopes are closed under sums and products, so products of conditional moments, of $m=y-\sigma\E[Z\mid y]$, and of $C^1$ functions of $y$ and of $m$ that are bounded with bounded gradients ($\sin m_z$, $\cos Y_z$, $\varphi$) are admissible.
+So is $\Psi(y)=\E[f_0(X_z)-f_0(Y_z)\mid Y=y]$ with $f_0(x)=x-\sin x$: $|\Psi|\le2\sigma\E[|Z_z|\mid y]$ since $f_0$ is $2$-Lipschitz, and its gradient is given by the last identity of Lemma~\ref{lem:tweedie} together with $|f_0'|\le2$.
+
+\begin{proof}[Proof of Lemma~\ref{lem:tweedie}]
+Differentiate $\varrho(y)=\int\gaussk(y-x)\,d\rho(x)$ under the integral: $\sigma\partial_i\varrho/\varrho=-\E[Z_i\mid y]$ and $\sigma^2\partial_i\partial_j\varrho/\varrho=\E[Z_iZ_j\mid y]-\delta_{ij}$, which give $\st$, $\Ht$ and $m=Y+\sigma^2s$.
+The posterior of $X$ given $y$ is an exponential family in the parameter $y/\sigma^2$ with log-partition function $\ln\varrho(y)+|y|^2/(2\sigma^2)$ up to a constant, so its cumulants of order $n\ge3$ are $\sigma^{2n}\partial^n\ln\varrho$.
+For the last identity, $x_i\gaussk(y-x)=(y_i+\sigma^2\partial_{y_i})\gaussk(y-x)$.
+\end{proof}
+
+\subsection{The gap formula and the Cram\'er--Rao floor}
+
+\begin{proof}[Proof of Proposition~\ref{prop:gap}]
+$J=\sigma^2\E|s|^2>0$, since $s\equiv0$ would make $\varrho$ constant.
+In the $(z,p)$ components $\E[f(X)\mid y]=(m_p,\,m_z-\mathcal D)$ with $\mathcal D(y)=\E[f_0(X_z)\mid y]$, so $s\cdot\E[f\mid y]=s_zm_p+s_pm_z-s_p\mathcal D$.
+With $m=y+\sigma^2s$, $\E|s_zy_p|<\infty$ by the proof of Lemma~\ref{lem:ibp}(iii), and Lemma~\ref{lem:ibp}(iii) gives $\E[s_zy_p]=\E[s_py_z]=0$; so $\E[s_zm_p+s_pm_z]=2\sigma^2\E[s_zs_p]=\sigma^2\E[s_v^2-s_w^2]$.
+Write $\mathcal D=\Psi+f_0(y_z)$.
+Then $\E[s_pf_0(Y_z)]=\E[s_pY_z]-\E[s_p\sin Y_z]=0$ by Lemma~\ref{lem:ibp}(iii) and (ii), since $\sin y_z$ does not depend on $p$.
+So $R\,\sigma^2\E|s|^2=\sigma^2\E[s_v^2-s_w^2]-N$ with $N=\E[s_p\Psi]=\E[s_p(Y)(f_0(X_z)-f_0(Y_z))]$, which is finite by Cauchy--Schwarz, and
+\[
+\sigma Jg=\sigma^2\E|s|^2(1-R)=2\sigma^2\E[s_w^2]+N=2A+N .\qedhere
+\]
+\end{proof}
+
+\begin{proof}[Proof of Lemma~\ref{lem:CR}]
+By Lemma~\ref{lem:ibp}(iii), $\E[s_w(Y_z-\E Y_z)]=-\partial_wy_z=-1/\sqrt2$.
+Cauchy--Schwarz gives $\frac12\le\E[s_w^2]\Var(Y_z)=(A/\sigma^2)(\Var(X_z)+\sigma^2)\le(A/\sigma^2)(\pi^2+\sigma^2)$.
+\end{proof}
+
+\subsection{The threshold}
+
+The threshold lemma rests on the branch identity of Ref.~\cite{E} and on an expansion of its remainder from Ref.~\cite{F}.
+
+\begin{lemma}[Branch identity~\cite{E}]\label{lem:branch}
+Under \textup{(M1)}, $\sigma Jg=2\Aw+\Nphi+(\BF+R_3)$ with $R_3=N-\sigma^2\E[H_{pz}\varphi]$ and $\BF=\frac12\sigma^2\E[s_v\partial_v\varphi-s_w\partial_w\varphi]$.
+\end{lemma}
+
+\begin{proof}
+$H_{pz}=\frac12(H_{vv}-H_{ww})$, and by Lemma~\ref{lem:ibp}(ii), $\E[H_{vv}\varphi]=\E[s_v^2\varphi]+\E[s_v\partial_v\varphi]$, and likewise for $w$.
+So $\sigma^2\E[H_{pz}\varphi]=\Nphi-\frac12\E[\st_w^2\varphi]+\BF$, and $2A+N=2A-\frac12\E[\st_w^2\varphi]+\Nphi+\BF+R_3=2\Aw+\Nphi+\BF+R_3$.
+\end{proof}
+
+\begin{lemma}[The remainder; Ref.~\cite{F}, Lemma~G2]\label{lem:G2}
+For every state with \textup{(M1)},
+\[
+\begin{gathered}
+\BF=\frac{\sigma^4}2\E[\cos m_z\,H_{pz}]-\frac{\sigma^4}2\E\big[\sin m_z\,(s_vH_{vz}-s_wH_{wz})\big],\\
+R_3=T_2+R_L,
+\end{gathered}
+\]
+with $T_2=-\frac{\sigma^4}2\E[\sin m_z\,\partial_{pzz}\ln\varrho]$ and $|R_L|\le(\sqrt{960}/6)\,\sigma^2$.
+\end{lemma}
+
+\begin{proof}
+$\partial_vm_z=\partial_v(y_z+\sigma^2s_z)=1/\sqrt2-\sigma^2H_{vz}$, and likewise $\partial_wm_z=1/\sqrt2-\sigma^2H_{wz}$, so with $\partial\varphi=\sin m_z\,\partial m_z$,
+$\BF=\frac{\sigma^2}2\E[s_p\sin m_z]-\frac{\sigma^4}2\E[\sin m_z(s_vH_{vz}-s_wH_{wz})]$.
+By Lemma~\ref{lem:ibp}(ii) and $\partial_pm_z=-\sigma^2H_{pz}$, $\E[s_p\sin m_z]=-\E[\cos m_z\,\partial_pm_z]=\sigma^2\E[\cos m_z\,H_{pz}]$.
+For $R_3$, let $\zeta=X_z-m_z$ and expand $f_0(X_z)=f_0(m_z)+\varphi\,\zeta+\frac12\sin m_z\,\zeta^2+\rho_L$ with $|\rho_L|\le|\zeta|^3/6$.
+Since $\partial_p\E[F(X)\mid y]=\sigma^{-2}\Cov(X_p,F(X)\mid y)$, $N=-\E[\partial_p\Psi]=-\sigma^{-2}\E[\Cov(X_p,f_0(X_z)\mid Y)]$.
+By Lemma~\ref{lem:tweedie}, $\Cov(X_p,X_z\mid y)=-\sigma^4H_{pz}$ and $\Cov(X_p,\zeta^2\mid y)=\sigma^6\partial_{pzz}\ln\varrho$ (a third posterior cumulant).
+The term with $\varphi$ gives $\sigma^2\E[\varphi H_{pz}]$, which cancels in $R_3$; the term with $\zeta^2$ gives $T_2$; the rest is $R_L=-\sigma^{-2}\E[\Cov(X_p,\rho_L\mid Y)]$.
+Cauchy--Schwarz, conditionally and then in $Y$, gives $|R_L|\le\frac{\sigma^{-2}}6\sqrt{\E\Var(X_p\mid Y)}\sqrt{\E\zeta^6}$.
+Here $\E\Var(X_p\mid Y)\le\E(X_p-Y_p)^2=\sigma^2$, and $\zeta=-\sigma Z_z+\sigma\E[Z_z\mid Y]$ gives $\E\zeta^6\le2^5\cdot2\cdot15\,\sigma^6=960\,\sigma^6$.
+\end{proof}
+
+\begin{lemma}[Numerator]\label{lem:numerator}
+For every state with \textup{(M1)}, $|\BF+R_3|\le c_1\sigma^2+c_2\sigma\sqrt{2\Nphi}+c_3\sigma\sqrt A$ with
+$c_1=\frac{\sqrt3}2+\sqrt3+\frac{\sqrt{960}}6\le7.77$, $c_2=(2\sqrt2+\sqrt{3/2})/\sqrt2\le2.87$ and $c_3=(2\sqrt2+\sqrt{3/2})/2\le2.03$.
+\end{lemma}
+
+\begin{proof}
+Integrate $T_2$ once in $p$ (Lemma~\ref{lem:ibp}(ii)): $\partial_{pzz}\ln\varrho=-\partial_pH_{zz}$ and $\partial_pm_z=-\sigma^2H_{pz}$ give $T_2=-\frac{\sigma^4}2\E[\sin m_z\,s_pH_{zz}]+\frac{\sigma^6}2\E[\cos m_z\,H_{pz}H_{zz}]$.
+In dimensionless form, with $H_{vz}=(H_{zz}+H_{pz})/\sqrt2$, $H_{wz}=(H_{zz}-H_{pz})/\sqrt2$ and $s_p=(s_v-s_w)/\sqrt2$,
+\[
+\begin{aligned}
+\BF+R_3={}&\tfrac{\sigma^2}2\E[\cos m_z\,\Ht_{pz}]+\tfrac{\sigma^2}2\E[\cos m_z\,\Ht_{pz}\Ht_{zz}]+R_L\\
+&-\tfrac\sigma2\E[\sin m_z\,\st_vX_+]+\tfrac\sigma2\E[\sin m_z\,\st_wX_-],
+\end{aligned}
+\]
+with $X_\pm=\sqrt2\,\Ht_{zz}\pm\Ht_{pz}/\sqrt2$.
+By Lemma~\ref{lem:tweedie}, $\Ht_{zz}=1-V$ with $V=\Var(Z_z\mid Y)\ge0$; $(1-V)^2\le1+V^2$ and $\E V^2\le\E Z_z^4=3$ give $\|\Ht_{zz}\|_2\le2$, and $\Ht_{pz}=-\Cov(Z_p,Z_z\mid Y)$ gives $\|\Ht_{pz}\|_2\le\sqrt3$; so $\|X_\pm\|_2\le2\sqrt2+\sqrt{3/2}$.
+With $\sin^2m_z\le2\varphi$, $\E[\st_v^2\varphi]=2\Nphi$, $\E\st_w^2=A$, Lemma~\ref{lem:G2} and Cauchy--Schwarz term by term, the claim follows.
+\end{proof}
+
+\begin{proof}[Proof of Lemma~\ref{lem:threshold}]
+By Cauchy--Schwarz, $2.03\sqrt A+2.87\sqrt{2\Nphi}\le c_4\sqrt M$ with $c_4=\sqrt{2.03^2+2\cdot2.87^2}\le4.5382$.
+With $x=\sqrt M/\sigma$, Lemma~\ref{lem:numerator} gives $|\BF+R_3|\le\sigma^2(7.77+c_4x)$.
+The function $\frac12x^2-4.5382\,x-7.77$ increases for $x\ge4.5382$ and is at least $0.2022>0$ at $x=\sqrt{112}$.
+So $M\ge112\sigma^2$ implies $|\BF+R_3|\le\frac12M\le\frac12(2\Aw+\Nphi)$, where $A\le2\Aw$ is used; insert into Lemma~\ref{lem:branch}.
+\end{proof}
+
+\subsection{The expansion around the observed point}
+
+\begin{proof}[Proof of Lemma~\ref{lem:EGD}]
+By Proposition~\ref{prop:gap}, $\sigma Jg=2A+N$ with $N=\sigma^{-1}\E[\st_p(Y)(f_0(X_z)-f_0(Y_z))]$ and $X_z=Y_z-\sigma Z_z$.
+Taylor's formula with $f_0'=1-\cos$, $f_0''=\sin$, $|f_0'''|\le1$ gives $f_0(Y_z-\sigma Z_z)-f_0(Y_z)=-\sigma Z_z\varphi_0+\frac{\sigma^2}2Z_z^2\sin Y_z+\rho_D$ with $|\rho_D|\le\sigma^3|Z_z|^3/6$.
+The first-order term gives $-\E[\st_p\varphi_0Z_z]=\E[\st_p\st_z\varphi_0]$, and $\st_p\st_z=\frac12(\st_v^2-\st_w^2)$; so it contributes $\Nz-\frac12\E[\st_w^2\varphi_0]$, and $2A-\frac12\E[\st_w^2\varphi_0]=2\Az$.
+In the second-order term, $\E[\st_p\sin Y_z]=-\sigma\E[\partial_p\sin y_z]=0$ by Lemma~\ref{lem:ibp}(ii), so $\E[Z_z^2\mid Y]$ may be replaced by $\E[Z_z^2-1\mid Y]=\Wzz$; this gives $E_2$.
+The third-order term is at most $\frac{\sigma^2}6\|\st_p\|_2(\E Z_z^6)^{1/2}=\frac{\sqrt{15}}6\sigma^2\|\st_p\|_2$, with $\st_p^2\le\st_v^2+\st_w^2$ and $\sqrt{15}/6\le0.6455$.
+Finally $|E_2|\le\frac\sigma2\sqrt{\Sp}\,\|\Wzz\|_2$ by Cauchy--Schwarz.
+\end{proof}

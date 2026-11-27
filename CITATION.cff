@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper and this repository."
+title: "resolution-gap-sharp-power: code, interval arithmetic and verification for 'The sharp logarithmic lower bound on the resolution gap of the arrow of time for every state'"
+type: software
+version: 1.0.0
+# doi: to be added when the code is archived at Zenodo
+date-released: 2026-11-27
+license: MIT
+repository-code: "https://github.com/neginyan/resolution-gap-sharp-power"
+authors:
+  - family-names: "Namba"
+    given-names: "Taishi"
+    orcid: "https://orcid.org/0009-0002-7098-970X"
+    affiliation: "Independent Researcher, Atsugi, Kanagawa, Japan"
+keywords:
+  - arrow of time
+  - resolution gap
+  - logarithmic law
+  - Fisher information
+  - heat flow
+  - interval arithmetic
+preferred-citation:
+  type: article
+  title: "The sharp logarithmic lower bound on the resolution gap of the arrow of time for every state"
+  authors:
+    - family-names: "Namba"
+      given-names: "Taishi"
+      orcid: "https://orcid.org/0009-0002-7098-970X"
+  year: 2026
+  publisher:
+    name: "Zenodo"
+  notes: "Preprint"

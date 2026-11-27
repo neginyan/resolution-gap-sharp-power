@@ -1,0 +1,1395 @@
+{
+ "ok": true,
+ "n_tokens": 136,
+ "n_computed": 104,
+ "problems": [],
+ "rows": [
+  {
+   "number": "0.000580",
+   "kind": "computed",
+   "value": "0.000580",
+   "rounding": "down",
+   "ok": true,
+   "files": [
+    "06_inside.tex",
+    "D_constants.tex"
+   ]
+  },
+  {
+   "number": "0.000584",
+   "kind": "computed",
+   "value": "0.000583832037019386",
+   "rounding": "round",
+   "ok": true,
+   "files": [
+    "D_constants.tex"
+   ]
+  },
+  {
+   "number": "0.02106",
+   "kind": "computed",
+   "value": "0.021063183014857492",
+   "rounding": "down",
+   "ok": true,
+   "files": [
+    "00_abstract.tex",
+    "01_introduction.tex",
+    "02_setting.tex",
+    "07_proof.tex",
+    "09_conclusion.tex"
+   ]
+  },
+  {
+   "number": "0.021063",
+   "kind": "computed",
+   "value": "0.021063183014857492",
+   "rounding": "down",
+   "ok": true,
+   "files": [
+    "02_setting.tex"
+   ]
+  },
+  {
+   "number": "0.025",
+   "kind": "parameter",
+   "ok": true,
+   "files": [
+    "06_inside.tex",
+    "D_constants.tex"
+   ]
+  },
+  {
+   "number": "0.029653",
+   "kind": "computed",
+   "value": "0.029652510414815692",
+   "rounding": "up",
+   "ok": true,
+   "files": [
+    "06_inside.tex",
+    "D_constants.tex"
+   ]
+  },
+  {
+   "number": "0.031399",
+   "kind": "computed",
+   "value": "0.031399139362493544",
+   "rounding": "down",
+   "ok": true,
+   "files": [
+    "05_outside.tex"
+   ]
+  },
+  {
+   "number": "0.038754",
+   "kind": "computed",
+   "value": "0.038753967538821105",
+   "rounding": "up",
+   "ok": true,
+   "files": [
+    "06_inside.tex",
+    "D_constants.tex"
+   ]
+  },
+  {
+   "number": "0.05",
+   "kind": "computed",
+   "value": "0.05",
+   "rounding": "round",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "0.050649",
+   "kind": "computed",
+   "value": "0.050649446443571582",
+   "rounding": "down",
+   "ok": true,
+   "files": [
+    "06_inside.tex",
+    "D_constants.tex"
+   ]
+  },
+  {
+   "number": "0.053",
+   "kind": "computed",
+   "value": "0.052432121111929344",
+   "rounding": "up",
+   "ok": true,
+   "files": [
+    "06_inside.tex"
+   ]
+  },
+  {
+   "number": "0.068",
+   "kind": "computed",
+   "value": "0.068557844190143552",
+   "rounding": "down",
+   "ok": true,
+   "files": [
+    "07_proof.tex"
+   ]
+  },
+  {
+   "number": "0.086100",
+   "kind": "computed",
+   "value": "0.086099593625683554",
+   "rounding": "up",
+   "ok": true,
+   "files": [
+    "06_inside.tex",
+    "D_constants.tex"
+   ]
+  },
+  {
+   "number": "0.096",
+   "kind": "computed",
+   "value": "0.09569216139211273",
+   "rounding": "up",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "0.1",
+   "kind": "parameter",
+   "ok": true,
+   "files": [
+    "04_main_term.tex"
+   ]
+  },
+  {
+   "number": "0.1022",
+   "kind": "computed",
+   "value": "0.102221146918671436",
+   "rounding": "down",
+   "ok": true,
+   "files": [
+    "02_setting.tex",
+    "06_inside.tex",
+    "07_proof.tex",
+    "D_constants.tex"
+   ]
+  },
+  {
+   "number": "0.133667",
+   "kind": "computed",
+   "value": "0.133666234573996095",
+   "rounding": "up",
+   "ok": true,
+   "files": [
+    "06_inside.tex",
+    "D_constants.tex"
+   ]
+  },
+  {
+   "number": "0.13629",
+   "kind": "computed",
+   "value": "0.136294862558228581",
+   "rounding": "down",
+   "ok": true,
+   "files": [
+    "04_main_term.tex"
+   ]
+  },
+  {
+   "number": "0.1689",
+   "kind": "computed",
+   "value": "0.16886894611877448",
+   "rounding": "round",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "0.170",
+   "kind": "computed",
+   "value": "0.16967001314327876",
+   "rounding": "up",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "0.187",
+   "kind": "computed",
+   "value": "0.18749428149207256",
+   "rounding": "round",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "0.2022",
+   "kind": "computed",
+   "value": "0.202205600506699928",
+   "rounding": "down",
+   "ok": true,
+   "files": [
+    "A_tools.tex",
+    "D_constants.tex"
+   ]
+  },
+  {
+   "number": "0.2493",
+   "kind": "computed",
+   "value": "0.249376558603491271",
+   "rounding": "down",
+   "ok": true,
+   "files": [
+    "04_main_term.tex"
+   ]
+  },
+  {
+   "number": "0.249416",
+   "kind": "computed",
+   "value": "0.249416167962980613",
+   "rounding": "round",
+   "ok": true,
+   "files": [
+    "D_constants.tex"
+   ]
+  },
+  {
+   "number": "0.249420",
+   "kind": "computed",
+   "value": "0.249420",
+   "rounding": "up",
+   "ok": true,
+   "files": [
+    "06_inside.tex",
+    "D_constants.tex"
+   ]
+  },
+  {
+   "number": "0.274",
+   "kind": "computed",
+   "value": "0.27397134099149695",
+   "rounding": "round",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "0.422",
+   "kind": "computed",
+   "value": "0.4219240956025241",
+   "rounding": "round",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "0.44625",
+   "kind": "computed",
+   "value": "0.446250000000000000",
+   "rounding": "round",
+   "ok": true,
+   "files": [
+    "04_main_term.tex"
+   ]
+  },
+  {
+   "number": "0.45",
+   "kind": "parameter",
+   "ok": true,
+   "files": [
+    "02_setting.tex",
+    "07_proof.tex"
+   ]
+  },
+  {
+   "number": "0.4598",
+   "kind": "computed",
+   "value": "0.459849301464302901",
+   "rounding": "down",
+   "ok": true,
+   "files": [
+    "04_main_term.tex"
+   ]
+  },
+  {
+   "number": "0.5",
+   "kind": "computed",
+   "value": "0.5",
+   "rounding": "round",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "0.500",
+   "kind": "computed",
+   "value": "0.49999999875220325",
+   "rounding": "up",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "0.6455",
+   "kind": "computed",
+   "value": "0.645497224367902814",
+   "rounding": "up",
+   "ok": true,
+   "files": [
+    "02_setting.tex",
+    "06_inside.tex",
+    "A_tools.tex"
+   ]
+  },
+  {
+   "number": "0.750",
+   "kind": "computed",
+   "value": "0.7499977643260862",
+   "rounding": "up",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "0.9",
+   "kind": "parameter",
+   "ok": true,
+   "files": [
+    "02_setting.tex",
+    "04_main_term.tex",
+    "07_proof.tex"
+   ]
+  },
+  {
+   "number": "0.906",
+   "kind": "computed",
+   "value": "0.9060303012967973",
+   "rounding": "round",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "0.967",
+   "kind": "computed",
+   "value": "0.9674645422856769",
+   "rounding": "round",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "0.99999",
+   "kind": "computed",
+   "value": "0.9999877047142497",
+   "rounding": "round",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "1.0000",
+   "kind": "computed",
+   "value": "1.0000000000000004",
+   "rounding": "round",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "1.09153",
+   "kind": "computed",
+   "value": "1.091530124660205720",
+   "rounding": "down",
+   "ok": true,
+   "files": [
+    "D_constants.tex"
+   ]
+  },
+  {
+   "number": "1.09154",
+   "kind": "computed",
+   "value": "1.091530124660205720",
+   "rounding": "up",
+   "ok": true,
+   "files": [
+    "D_constants.tex"
+   ]
+  },
+  {
+   "number": "1.0916e-4",
+   "kind": "computed",
+   "value": "0.000109153012466020",
+   "rounding": "up",
+   "ok": true,
+   "files": [
+    "06_inside.tex"
+   ]
+  },
+  {
+   "number": "1.1e-13",
+   "kind": "computed",
+   "value": "1.0893581372197613e-",
+   "rounding": "round",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "1.1e-14",
+   "kind": "computed",
+   "value": "1.008783833584474e-1",
+   "rounding": "up",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "1.1e-4",
+   "kind": "parameter",
+   "ok": true,
+   "files": [
+    "06_inside.tex",
+    "09_conclusion.tex",
+    "D_constants.tex"
+   ]
+  },
+  {
+   "number": "1.1e3",
+   "kind": "computed",
+   "value": "1137.919849197341756",
+   "rounding": "round",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "1.4e-2",
+   "kind": "computed",
+   "value": "0.013656588198433656",
+   "rounding": "up",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "1.4e-2",
+   "kind": "computed",
+   "value": "0.013656588198433656",
+   "rounding": "round",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "1.500",
+   "kind": "computed",
+   "value": "1.5000001922187158",
+   "rounding": "round",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "1.50187e-3",
+   "kind": "computed",
+   "value": "0.001501864229664646",
+   "rounding": "up",
+   "ok": true,
+   "files": [
+    "06_inside.tex",
+    "D_constants.tex"
+   ]
+  },
+  {
+   "number": "1.54",
+   "kind": "computed",
+   "value": "1.5431280479908223",
+   "rounding": "down",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "1.5e-14",
+   "kind": "quoted",
+   "note": "the range of Ref. K's main theorem",
+   "ok": true,
+   "files": [
+    "01_introduction.tex"
+   ]
+  },
+  {
+   "number": "1.89",
+   "kind": "computed",
+   "value": "1.8997367458191199",
+   "rounding": "down",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "1.935",
+   "kind": "computed",
+   "value": "1.9349290845713538",
+   "rounding": "round",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "1.99998",
+   "kind": "computed",
+   "value": "1.9999754117464699",
+   "rounding": "round",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "10",
+   "kind": "parameter",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "112",
+   "kind": "computed",
+   "value": "112",
+   "rounding": "round",
+   "ok": true,
+   "files": [
+    "00_abstract.tex",
+    "01_introduction.tex",
+    "02_setting.tex",
+    "05_outside.tex",
+    "06_inside.tex",
+    "07_proof.tex",
+    "08_verification.tex",
+    "09_conclusion.tex",
+    "A_tools.tex",
+    "D_constants.tex"
+   ]
+  },
+  {
+   "number": "115",
+   "kind": "parameter",
+   "ok": true,
+   "files": [
+    "06_inside.tex",
+    "D_constants.tex"
+   ]
+  },
+  {
+   "number": "116.4",
+   "kind": "computed",
+   "value": "116.39986801207361",
+   "rounding": "up",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "12",
+   "kind": "parameter",
+   "ok": true,
+   "files": [
+    "02_setting.tex",
+    "B_lnw.tex",
+    "D_constants.tex"
+   ]
+  },
+  {
+   "number": "120",
+   "kind": "computed",
+   "value": "120",
+   "rounding": "round",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "13",
+   "kind": "parameter",
+   "ok": true,
+   "files": [
+    "06_inside.tex",
+    "D_constants.tex"
+   ]
+  },
+  {
+   "number": "14",
+   "kind": "computed",
+   "value": "14",
+   "rounding": "round",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "14.1",
+   "kind": "computed",
+   "value": "14.11161657522903",
+   "rounding": "down",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "15",
+   "kind": "parameter",
+   "ok": true,
+   "files": [
+    "08_verification.tex",
+    "A_tools.tex",
+    "D_constants.tex"
+   ]
+  },
+  {
+   "number": "19",
+   "kind": "computed",
+   "value": "19",
+   "rounding": "round",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "198",
+   "kind": "computed",
+   "value": "198.39832369650557",
+   "rounding": "round",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "1e-12",
+   "kind": "parameter",
+   "ok": true,
+   "files": [
+    "08_verification.tex",
+    "D_constants.tex"
+   ]
+  },
+  {
+   "number": "1e-15",
+   "kind": "parameter",
+   "ok": true,
+   "files": [
+    "01_introduction.tex",
+    "09_conclusion.tex"
+   ]
+  },
+  {
+   "number": "1e-16",
+   "kind": "parameter",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "1e-17",
+   "kind": "parameter",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "1e-2",
+   "kind": "parameter",
+   "ok": true,
+   "files": [
+    "00_abstract.tex",
+    "01_introduction.tex",
+    "02_setting.tex",
+    "04_main_term.tex",
+    "05_outside.tex",
+    "06_inside.tex",
+    "07_proof.tex",
+    "08_verification.tex",
+    "09_conclusion.tex"
+   ]
+  },
+  {
+   "number": "1e-24",
+   "kind": "parameter",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "1e-36",
+   "kind": "computed",
+   "value": "1e-36",
+   "rounding": "round",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "1e-4",
+   "kind": "parameter",
+   "ok": true,
+   "files": [
+    "02_setting.tex",
+    "07_proof.tex",
+    "D_constants.tex"
+   ]
+  },
+  {
+   "number": "1e-6",
+   "kind": "parameter",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "2.03",
+   "kind": "computed",
+   "value": "2.026585998068889573",
+   "rounding": "up",
+   "ok": true,
+   "files": [
+    "A_tools.tex"
+   ]
+  },
+  {
+   "number": "2.17036",
+   "kind": "computed",
+   "value": "2.170359846248422857",
+   "rounding": "up",
+   "ok": true,
+   "files": [
+    "05_outside.tex"
+   ]
+  },
+  {
+   "number": "2.1718e-3",
+   "kind": "computed",
+   "value": "0.002171790762207344",
+   "rounding": "up",
+   "ok": true,
+   "files": [
+    "06_inside.tex",
+    "D_constants.tex"
+   ]
+  },
+  {
+   "number": "2.3e-8",
+   "kind": "parameter",
+   "ok": true,
+   "files": [
+    "00_abstract.tex",
+    "01_introduction.tex",
+    "02_setting.tex",
+    "06_inside.tex",
+    "07_proof.tex",
+    "09_conclusion.tex",
+    "D_constants.tex"
+   ]
+  },
+  {
+   "number": "2.76e-3",
+   "kind": "computed",
+   "value": "0.002759324575898157",
+   "rounding": "round",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "2.87",
+   "kind": "computed",
+   "value": "2.866025403784438646",
+   "rounding": "up",
+   "ok": true,
+   "files": [
+    "A_tools.tex"
+   ]
+  },
+  {
+   "number": "2.8e-2",
+   "kind": "computed",
+   "value": "0.027777777777777776",
+   "rounding": "up",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "2.8e-8",
+   "kind": "computed",
+   "value": "2.794467061342657283",
+   "rounding": "round",
+   "ok": true,
+   "files": [
+    "01_introduction.tex"
+   ]
+  },
+  {
+   "number": "2.990",
+   "kind": "computed",
+   "value": "2.989174678939885660",
+   "rounding": "up",
+   "ok": true,
+   "files": [
+    "00_abstract.tex",
+    "01_introduction.tex",
+    "02_setting.tex",
+    "07_proof.tex",
+    "09_conclusion.tex"
+   ]
+  },
+  {
+   "number": "20",
+   "kind": "computed",
+   "value": "20",
+   "rounding": "round",
+   "ok": true,
+   "files": [
+    "02_setting.tex",
+    "04_main_term.tex",
+    "07_proof.tex",
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "20110.71",
+   "kind": "computed",
+   "value": "20110.70813399618823",
+   "rounding": "up",
+   "ok": true,
+   "files": [
+    "06_inside.tex",
+    "D_constants.tex"
+   ]
+  },
+  {
+   "number": "217",
+   "kind": "computed",
+   "value": "217",
+   "rounding": "round",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "224",
+   "kind": "parameter",
+   "ok": true,
+   "files": [
+    "06_inside.tex"
+   ]
+  },
+  {
+   "number": "243.081",
+   "kind": "computed",
+   "value": "243.0803027798233600",
+   "rounding": "up",
+   "ok": true,
+   "files": [
+    "06_inside.tex",
+    "08_verification.tex",
+    "D_constants.tex"
+   ]
+  },
+  {
+   "number": "260",
+   "kind": "computed",
+   "value": "260",
+   "rounding": "round",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "262.161",
+   "kind": "computed",
+   "value": "262.1606055596467200",
+   "rounding": "up",
+   "ok": true,
+   "files": [
+    "06_inside.tex",
+    "D_constants.tex"
+   ]
+  },
+  {
+   "number": "27",
+   "kind": "computed",
+   "value": "27",
+   "rounding": "round",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "271",
+   "kind": "computed",
+   "value": "271",
+   "rounding": "round",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "292",
+   "kind": "computed",
+   "value": "292",
+   "rounding": "round",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "298",
+   "kind": "computed",
+   "value": "298",
+   "rounding": "round",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "3.0000",
+   "kind": "computed",
+   "value": "2.9999999399931903",
+   "rounding": "round",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "3.0e4",
+   "kind": "computed",
+   "value": "29552.98751590118",
+   "rounding": "round",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "3.4e-3",
+   "kind": "computed",
+   "value": "0.003437764832102504",
+   "rounding": "round",
+   "ok": true,
+   "files": [
+    "01_introduction.tex"
+   ]
+  },
+  {
+   "number": "3.6e-5",
+   "kind": "computed",
+   "value": "3.558461225594556e-0",
+   "rounding": "round",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "30",
+   "kind": "parameter",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "31",
+   "kind": "computed",
+   "value": "31",
+   "rounding": "round",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "32",
+   "kind": "parameter",
+   "ok": true,
+   "files": [
+    "04_main_term.tex"
+   ]
+  },
+  {
+   "number": "334",
+   "kind": "computed",
+   "value": "334",
+   "rounding": "round",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "336",
+   "kind": "parameter",
+   "ok": true,
+   "files": [
+    "06_inside.tex"
+   ]
+  },
+  {
+   "number": "34.1",
+   "kind": "computed",
+   "value": "34.11949056778520916",
+   "rounding": "round",
+   "ok": true,
+   "files": [
+    "D_constants.tex"
+   ]
+  },
+  {
+   "number": "36",
+   "kind": "computed",
+   "value": "36",
+   "rounding": "round",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "4.5382",
+   "kind": "computed",
+   "value": "4.538138384844604978",
+   "rounding": "up",
+   "ok": true,
+   "files": [
+    "A_tools.tex",
+    "D_constants.tex"
+   ]
+  },
+  {
+   "number": "40",
+   "kind": "computed",
+   "value": "40",
+   "rounding": "round",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "400",
+   "kind": "parameter",
+   "ok": true,
+   "files": [
+    "04_main_term.tex"
+   ]
+  },
+  {
+   "number": "401",
+   "kind": "parameter",
+   "ok": true,
+   "files": [
+    "04_main_term.tex"
+   ]
+  },
+  {
+   "number": "448",
+   "kind": "parameter",
+   "ok": true,
+   "files": [
+    "05_outside.tex"
+   ]
+  },
+  {
+   "number": "45",
+   "kind": "parameter",
+   "ok": true,
+   "files": [
+    "08_verification.tex",
+    "B_lnw.tex"
+   ]
+  },
+  {
+   "number": "451",
+   "kind": "parameter",
+   "ok": true,
+   "files": [
+    "06_inside.tex"
+   ]
+  },
+  {
+   "number": "5.2",
+   "kind": "quoted",
+   "note": "model version (acknowledgments)",
+   "ok": true,
+   "files": [
+    "10_back_matter.tex"
+   ]
+  },
+  {
+   "number": "5.3e-3",
+   "kind": "computed",
+   "value": "0.005255178196432514",
+   "rounding": "up",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "5.3e-3",
+   "kind": "computed",
+   "value": "0.005255178196432514",
+   "rounding": "up",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "5.5",
+   "kind": "quoted",
+   "note": "model version (acknowledgments)",
+   "ok": true,
+   "files": [
+    "10_back_matter.tex"
+   ]
+  },
+  {
+   "number": "5.9e-13",
+   "kind": "computed",
+   "value": "5.854732839354603e-1",
+   "rounding": "round",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "524.322",
+   "kind": "computed",
+   "value": "524.3212111192934401",
+   "rounding": "up",
+   "ok": true,
+   "files": [
+    "06_inside.tex",
+    "D_constants.tex"
+   ]
+  },
+  {
+   "number": "60",
+   "kind": "parameter",
+   "ok": true,
+   "files": [
+    "D_constants.tex"
+   ]
+  },
+  {
+   "number": "61",
+   "kind": "computed",
+   "value": "61.18969731408578",
+   "rounding": "down",
+   "ok": true,
+   "files": [
+    "09_conclusion.tex"
+   ]
+  },
+  {
+   "number": "61.2",
+   "kind": "computed",
+   "value": "61.18969731408578",
+   "rounding": "round",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "6e-7",
+   "kind": "computed",
+   "value": "5.990015277124172e-0",
+   "rounding": "round",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "7.77",
+   "kind": "computed",
+   "value": "7.762054006296538453",
+   "rounding": "up",
+   "ok": true,
+   "files": [
+    "A_tools.tex"
+   ]
+  },
+  {
+   "number": "74.9",
+   "kind": "computed",
+   "value": "74.9177324170708",
+   "rounding": "round",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "75.05578314361382",
+   "kind": "parameter",
+   "ok": true,
+   "files": [
+    "D_constants.tex"
+   ]
+  },
+  {
+   "number": "75.06",
+   "kind": "computed",
+   "value": "75.05578314361382",
+   "rounding": "round",
+   "ok": true,
+   "files": [
+    "06_inside.tex"
+   ]
+  },
+  {
+   "number": "77",
+   "kind": "computed",
+   "value": "77",
+   "rounding": "round",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "8.3e-14",
+   "kind": "computed",
+   "value": "8.304469936367395e-1",
+   "rounding": "round",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "80",
+   "kind": "computed",
+   "value": "80",
+   "rounding": "round",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "802",
+   "kind": "computed",
+   "value": "802.2111442756202448",
+   "rounding": "round",
+   "ok": true,
+   "files": [
+    "06_inside.tex"
+   ]
+  },
+  {
+   "number": "88",
+   "kind": "computed",
+   "value": "88",
+   "rounding": "round",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "89.1",
+   "kind": "computed",
+   "value": "89.113323639482",
+   "rounding": "round",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "9.1e-5",
+   "kind": "computed",
+   "value": "9.097714978233921e-0",
+   "rounding": "round",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "9.4e-3",
+   "kind": "computed",
+   "value": "0.009400097199415543",
+   "rounding": "round",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "9.84",
+   "kind": "computed",
+   "value": "9.835142417634179",
+   "rounding": "up",
+   "ok": true,
+   "files": [
+    "08_verification.tex"
+   ]
+  },
+  {
+   "number": "960",
+   "kind": "parameter",
+   "ok": true,
+   "files": [
+    "A_tools.tex"
+   ]
+  }
+ ]
+}

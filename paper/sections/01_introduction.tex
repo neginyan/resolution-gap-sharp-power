@@ -1,0 +1,68 @@
+\section{Introduction}
+\label{sec:intro}
+
+How much of the arrow of time does an observer lose by looking at a system through a blur?
+We ask this for the simplest unstable motion, the pendulum near its upper equilibrium, $\dot z=p$, $\dot p=\sin z$, which pulls nearby states apart at the rate $\kappa=1$.
+The observer does not see the state $X$ itself, only $Y=X+\sigma Z$ with $Z\sim N(0,I_2)$: a Gaussian blur of width $\sigma$.
+From the blurred density the observer reconstructs a drift through its score, and the rate $R$ that this drift reaches is smaller than $\kappa$.
+The resolution gap $g=(\kappa-R)/\sigma$ measures the loss per unit of resolution (Sec.~\ref{sec:setting} gives the precise definition).
+The question is how small $g$ can become as the blur gets finer, and whether the answer depends on the state.
+
+The natural candidate for a uniform answer is the logarithmic law
+\begin{equation}
+g\;\ge\;\frac{c'}{\sqrt{\ell+C'}},\qquad \ell=\ln(1/\sigma),
+\label{eq:law}
+\end{equation}
+with constants $c',C'>0$ that do not depend on the state.
+A law of this form was conjectured in Ref.~\cite{E}, where a bound of this order was proved under a condition on the ratio of two measures of fineness of the state, and without that condition for product states and for states whose posterior spread stays within a fixed multiple of the blur.
+The law allows the gap to shrink as the blur gets finer, but only logarithmically, whatever the state.
+Its power cannot be improved: along an explicit family of comb-shaped states, $g\sqrt\ell\to1$ as $\sigma\to0$~\cite{F}.
+
+Until now the lower side of~\eqref{eq:law} was known only for restricted classes of states: besides those of Ref.~\cite{E}, states built from windows, smooth envelopes that carry a periodic ripple in the unstable direction of the equilibrium~\cite{F,H,I,J}.
+For every state, with no condition on its shape, the best bound was of order $\ell^{-5/4}(\ln\ell)^{3/4}$ for $\sigma\le1.5\times10^{-14}$~\cite{K}.
+
+\paragraph*{The result.}
+This paper proves the law~\eqref{eq:law} for every state, with the sharp power: the conjectured power $\ell^{-1/2}$ holds for general states at sufficiently fine resolution.
+Theorem~\ref{thm:main} states it with explicit constants and an explicit range: $c'=0.02106$ and $C'=2.990$, for every probability measure on the plane with a finite first moment that obeys the confinement $\Var(X_z)\le\pi^2$ of the problem, for all $0<\sigma\le2.3\times10^{-8}$; and for $0<\sigma\le10^{-2}$ whenever the information of the state exceeds $112\sigma^2$ in the sense of Eq.~\eqref{eq:Oset}.
+At $\sigma=10^{-15}$, for instance, the bound is $3.4\times10^{-3}$, against $2.8\times10^{-8}$ for the bound of Ref.~\cite{K}.
+We prove the form~\eqref{eq:law} itself, with a constant that does not depend on the state; Ref.~\cite{E} stated its conjecture with an additional state-dependent prefactor, and Sec.~\ref{sec:conclusion} compares the two forms.
+
+\paragraph*{The idea.}
+The gap is a balance of two costs~\cite{E}: the information $A$ of the blurred density along the stable direction $w$, and the information $B$ along the unstable direction $v$ weighted by how far the state sits from the line through the top.
+A small gap needs a state that is sharp along $v$ (large $B$) while keeping its sharpness close to that line and smooth along $w$ (small $A$).
+Both costs can be made small only together, and the question is how the blur couples them.
+We look at the blurred density along the lines on which the position $z$ of the pendulum is fixed.
+Because the blur is isotropic, the density on each such line is a one-dimensional Gaussian blur of width exactly $\sigma$ of a positive measure.
+Crossing the lines along the stable direction produces the information $A$ and nothing else; along each line, an integration by parts turns the weight $\cos z$ of the unstable information into $\sin z$ times the one-dimensional curvature of $\sqrt\varrho$.
+Cauchy--Schwarz then bounds the unstable information by $A$ times that curvature (Theorem~\ref{thm:core}).
+We call this the sheared transposed Heisenberg inequality: the classical window inequality pairs $\partial_v$ with the mixed derivative $\partial_v\partial_w$, while here the derivative across the lines is taken along $w$ and the second derivative stays on the line.
+The curvature on a line is controlled by the log-convexity of the one-dimensional Fisher information along the heat flow, a theorem of Ledoux, Nair and Wang~\cite{LNW}: it can exceed the information on the line only by a logarithm of its smallness.
+This logarithm is the $\ell$ under the square root in~\eqref{eq:law}.
+
+Earlier proofs passed through the effective wavenumber $\keff$ of Ref.~\cite{F}, a mixed second-order fineness $\sigma^2\int(\partial_v\partial_w\sqrt\varrho)^2/\int(\partial_w\sqrt\varrho)^2$.
+No bound of $\keff^2$ by a multiple of $\ln(1/A)$ is known for every state, and the bound proved for every state is of order $(\ln(1/A))^{5/2}$ up to a power of $\ln\ln(1/A)$~\cite{K}; this is where the power $5/4$ of Ref.~\cite{K} comes from.
+The route of the present paper does not use $\keff$.
+
+\paragraph*{Related work.}
+That the arrow of time appears on the side of the coarse-grained description is a classical view~\cite{Lebowitz}; the present problem is one concrete instance of it, with a Gaussian blur as the coarse-graining.
+A Gaussian blur moves the density along the heat flow, and how Fisher information behaves along that flow is the subject of de~Bruijn's identity and Stam's inequality~\cite{Stam}; for Gaussian channels, mutual information and the minimum mean-square error are related as well~\cite{GSV}.
+The signs of the higher time derivatives of the entropy along the flow were studied in Refs.~\cite{CG,ZAG}, and the log-convexity of the Fisher information in one dimension, which this paper uses, was proved in Ref.~\cite{LNW} by a refinement of their integrations by parts; in dimension two and higher it fails~\cite{Hex}, which is why the argument uses it only on one-dimensional lines.
+Tweedie's formula~\cite{Robbins,Efron}, which connects the posterior mean with the score, also underlies score-based estimation~\cite{Hyvarinen} and diffusion models~\cite{SongSDE}; the central object of this paper, $\st=-\E[Z\mid Y]$, is exactly that score.
+We use these connections as background; the results concern the pendulum and the gap.
+
+\paragraph*{How the results are checked.}
+The proof is self-contained: the lemmas taken from Refs.~\cite{E,F,K} are proved again in Appendix~\ref{app:tools}, and the log-convexity of Ref.~\cite{LNW} is proved in Appendix~\ref{app:lnw} in the form used here.
+Every explicit constant is checked in outward-rounded interval arithmetic (Appendix~\ref{app:constants}).
+Independently of the proof, every step was evaluated on several hundred recorded states and on states computed afresh by a separate code (Sec.~\ref{sec:verification}).
+
+\paragraph*{In the observer's words.}
+An observer who wants to see the unstable motion clearly needs a state that is sharp across the unstable direction.
+Sharpness costs nothing in itself, but it has to sit close to the line through the top, where the pendulum is straight, and there it can only be kept by a state that also changes quickly along the stable direction, which the observer sees as well.
+Following the lines on which the pendulum's position is fixed, the observer finds that the blur lets the unstable sharpness grow beyond the stable one only by the logarithm of how fine the blur is.
+That is why the loss per unit of resolution shrinks as the lens sharpens, but never faster than one over the square root of that logarithm.
+
+\paragraph*{Plan.}
+Section~\ref{sec:setting} states the setting, Theorem~\ref{thm:main} and the tools.
+Section~\ref{sec:core} proves the sheared transposed Heisenberg inequality.
+Section~\ref{sec:main} turns it into a lower bound on the main term of the gap, and Sections~\ref{sec:outside} and~\ref{sec:inside} connect that main term to the gap outside and inside a small open set of states.
+Section~\ref{sec:proof} assembles the proof, Section~\ref{sec:verification} reports the independent verification, and Section~\ref{sec:conclusion} concludes.

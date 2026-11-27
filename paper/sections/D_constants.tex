@@ -1,0 +1,31 @@
+\section{Explicit constants}
+\label{app:constants}
+
+Every explicit constant of the proof was recomputed in interval arithmetic with $60$ decimal digits and outward rounding (Python's \code{decimal} module; \code{src/iv.py} and \code{src/l\_constants.py}).
+Tables~\ref{tab:constants} and~\ref{tab:constants2} list each claim: the exact expression, the enclosure of its value, and the relation to the value printed in the text.
+A claim holds when the whole enclosure lies on the stated side of the printed value.
+All claims hold.
+
+\paragraph*{Rounding directions.}
+Every printed value is rounded in the direction in which it is used: upper bounds ($c_1$, $c_2$, $c_3$, $c_4$, $\sqrt{15}/6$, $\kout$, $C'$, $243.081$, $262.161$, $524.322$, $P^*$, $J_{\max}$) are rounded up, and lower bounds ($\lambda_{400}$, $c_X$, $c'$, $0.1022$, $0.2022$) down.
+The values that are inserted into later expressions are the printed ones, so that the rounding of one step is carried into the next; for instance, $B_{\max}$ is evaluated with $P^*=20110.71$ and $524.322$, and the threshold quadratic with $c_4=4.5382$.
+
+\paragraph*{The bracket of Theorem~\ref{thm:small}.}
+Its margin is small, so we list the chain in full.
+$J_0=1.1\times10^{-4}$ and $\tau_W=1/13$ are exact.
+(i) $\sigma^2\le2\pi^2J_0/(1-2J_0)$, rounded up to $2.1718\times10^{-3}$.
+(ii) $\alpha\ge1/(2(\pi^2+2.1718\times10^{-3}))$, rounded down to $0.050649$; a larger $\sigma^2$ gives a smaller $\alpha$, so (i) and (ii) are in the safe direction.
+(iii) $\Xi^2\le J_0(\ln(1/(\tau_WJ_0))/(1-\tau_W)+1)$, rounded up to $1.50187\times10^{-3}$, and $\Xi\le\sqrt{1.50187\times10^{-3}}$, rounded up to $0.038754$.
+(iv) The three terms are evaluated with the rounded-up $\Xi^2$, $\Xi$ and the rounded-down $\alpha$, each of which increases the term, and are rounded up: $0.029653$, $0.086100$, $0.133667$.
+(v) Their sum is $0.249420$ exactly, and $\frac14-0.249420=0.000580$.
+With the inputs not rounded, the bracket is $0.249416$ and the margin $0.000584$.
+
+\paragraph*{The range.}
+$J_{\max}(\sigma)=112\sigma^2+B_{\max}(\sigma)$ with $\tau_B=0.025$ is enclosed at $\sigma=2.3\times10^{-8}$ in $[1.09153,1.09154]\times10^{-4}$, below $J_0$; its monotonicity in $\sigma$ (Proposition~\ref{prop:inside}) needs $2\ell-\ln(115\tau_B)>1$, which holds with the value $34.1$ at $\sigma=2.3\times10^{-8}$ and therefore for all smaller $\sigma$.
+The parameter $\tau_B$ enters only $B_{\max}$; the choice $0.025$ is close to the best one for this range.
+
+\paragraph*{$P^*$.}
+The function $f(a)=a\,S_{\max}(a)$ is concave on $[0,112)$, because $f''(a)=-6-12/\sqrt{3(112-a)}-9a/(3(112-a))^{3/2}<0$.
+Its tangent at $a_0=75.05578314361382$ lies above it, so $P^*\le f(a_0)+|f'(a_0)|\cdot112$, and the enclosure of the right-hand side is below $20110.71$; the computed $|f'(a_0)|$ is below $10^{-12}$.
+
+\input{sections/D_table}

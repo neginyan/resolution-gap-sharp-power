@@ -1,0 +1,117 @@
+\section{The sheared transposed Heisenberg inequality}
+\label{sec:core}
+
+This section is the core of the proof.
+It bounds the information along the unstable direction, weighted by $\cos Y_z$, by the information $A$ along the stable direction and a logarithm.
+Let $u=\sqrt\varrho$ and
+\begin{equation}
+\begin{gathered}
+\Dp=\sigma^2\big(\partial_p^2\ln\varrho+\tfrac12s_p^2\big)=\Var(Z_p\mid Y)-1+\tfrac12\st_p^2,\\
+\Sp=\E[\sin^2Y_z\,\st_p^2],\qquad \ms=\E[\sin^2Y_z]\le1 .
+\end{gathered}
+\label{eq:Dp}
+\end{equation}
+The second form of $\Dp$ is Lemma~\ref{lem:tweedie}; $\Dp$ is a polynomial in conditional moments of $Z$.
+Since $\partial_p^2u=u\,(\frac12\partial_p^2\ln\varrho+\frac14s_p^2)=u\Dp/(2\sigma^2)$ and $\partial_wu=u\st_w/(2\sigma)$,
+\begin{equation}
+4\sigma^4(\partial_p^2u)^2=\varrho\,\Dp^2,\qquad \varrho\,\st_p^2=4\sigma^2(\partial_pu)^2 .
+\label{eq:udict}
+\end{equation}
+For $x\ge0$ we write $h_\tau(x)=x\ln\frac1{\tau x}$ (with $h_\tau(0)=0$); $h_\tau$ is concave on $[0,\infty)$ and increasing on $[0,1/(e\tau)]$.
+
+\begin{theorem}[Sheared transposed Heisenberg inequality]\label{thm:core}
+For every state and every $0<\tau<1$,
+\begin{align}
+\sigma\,\E[\cos Y_z\,\st_p^2]&=2\sqrt2\,\E[\sin Y_z\,\Dp\,\st_w],\label{eq:IT}\\
+\E[\sin^2Y_z\,\Dp^2]&\le\frac{\Sp}{1-\tau}\ln\frac{\ms}{\tau\Sp},\label{eq:bT}
+\end{align}
+and therefore
+\begin{equation}
+\begin{aligned}
+\sigma^2\big(\E[\cos Y_z\,\st_p^2]\big)^2&\le\frac{8}{1-\tau}\,A\,\Sp\ln\frac{\ms}{\tau\Sp}\\
+&\le\frac{8}{1-\tau}\,A\,h_\tau(\Sp).
+\end{aligned}
+\label{eq:core}
+\end{equation}
+\end{theorem}
+
+The identity~\eqref{eq:IT} moves the weight $\cos z$ of the unstable information onto $\sin z$ by crossing the lines $\{z=\mathrm{const}\}$ along the stable direction $w$; the price is the second derivative $\Dp$ along the line.
+The inequality~\eqref{eq:bT} says that this second derivative is controlled by the information on the line itself, up to a logarithm.
+The name refers to the classical form $\int f^2\partial_w\psi=-2\int\psi f\partial_wf$ of the window inequality, which pairs $\partial_v$ with $\partial_v\partial_w$.
+Here the derivative across the lines is $\partial_w$, which produces exactly $A$ (a derivative along $z$ would mix in $B$), and the second derivative stays on the line.
+
+\begin{proof}
+\emph{The identity.}
+Since $\partial_wy_z=1/\sqrt2$ and $\partial_py_z=0$, the function $\sin y_z$ is constant along each line $\{z=\mathrm{const}\}$ and changes along $w$.
+Take $G_1=\sin y_z\,\st_p^2$, a bounded function times a product of conditional moments; Lemma~\ref{lem:ibp}(ii) gives $\int\partial_w(\varrho G_1)\,dy=0$, that is, by~\eqref{eq:udict},
+\[
+\frac1{\sqrt2}\E[\cos Y_z\,\st_p^2]+8\sigma^2\!\int\sin y_z\,\partial_pu\,\partial_p\partial_wu\,dy=0 .
+\]
+Take $G_2=\sin y_z\,\st_p\st_w$; since $\partial_pu\,\partial_wu=\varrho\,\st_p\st_w/(4\sigma^2)$, Lemma~\ref{lem:ibp}(ii) in the direction $p$ gives
+\[
+\int\sin y_z\,\big(\partial_p^2u\,\partial_wu+\partial_pu\,\partial_p\partial_wu\big)\,dy=0 .
+\]
+Each of the four integrands is $\varrho$ times a bounded function times a product of conditional moments ($\partial_p^2u\,\partial_wu=\varrho\Dp\st_w/(4\sigma^3)$), so all of them are integrable.
+Together, $\E[\cos Y_z\,\st_p^2]=8\sqrt2\,\sigma^2\int\sin y_z\,\partial_p^2u\,\partial_wu\,dy=(2\sqrt2/\sigma)\E[\sin Y_z\,\Dp\,\st_w]$.
+
+\emph{The inequality on the lines.}
+Suppose first that $\rho$ has bounded support.
+In the orthonormal coordinates $(z,p)$ the two-dimensional Gaussian kernel factorizes, so for each $z$
+\[
+\begin{gathered}
+\varrho(z,p)=\int\gaussk_{\sigma^2}(p-x_p)\,d\nu_z(x_p),\\
+\nu_z(dx_p)=\int_{x_z}\gaussk_{\sigma^2}(z-x_z)\,\rho(dx_z,dx_p),
+\end{gathered}
+\]
+with one-dimensional kernels.
+The measure $\nu_z$ is positive, finite, of bounded support, and its mass $q(z)$ is the density of $Y_z$.
+So the slice $f=\varrho(z,\cdot)$ is the one-dimensional heat flow $f_t=\nu_z*\gaussk_t$ at time $t=\sigma^2$: because the blur is isotropic, its width along every line is exactly $\sigma$.
+On the slice, $\Dp=\sigma^2(v_2+\frac12v_1^2)$ with $v_k=\partial_p^k\ln f$, and $\varrho\Dp^2=4\sigma^4((\sqrt f)'')^2$.
+Let $\gamma(z)=\sigma^2J_z(\sigma^2)=\sigma^2\int f s_p^2\,dp$, where $J_z$ is the Fisher information of the slice flow.
+By~\eqref{eq:slice1} and~\eqref{eq:chord} at $t=\sigma^2$,
+\[
+\begin{aligned}
+\int\varrho\,\Dp^2\,dp&\le\sigma^4\big(-J_z'(\sigma^2)\big)\le\frac{\gamma(z)}{1-\tau}\ln\frac{q(z)}{\tau\gamma(z)}\\
+&=\frac{q(z)}{1-\tau}\,h_\tau\Big(\frac{\gamma(z)}{q(z)}\Big).
+\end{aligned}
+\]
+Multiply by $\sin^2z$ and integrate in $z$.
+The weights $\sin^2z\,q(z)\,dz$ have total mass $\ms$, and $\int\sin^2z\,\gamma(z)\,dz=\Sp$.
+Jensen's inequality for the concave $h_\tau$ gives
+\[
+\E[\sin^2Y_z\,\Dp^2]\le\frac{\ms}{1-\tau}\,h_\tau\Big(\frac{\Sp}{\ms}\Big)=\frac{\Sp}{1-\tau}\ln\frac{\ms}{\tau\Sp}.
+\]
+For a general state, both sides of~\eqref{eq:bT} are limits of the same expressions for the conditioned states $\rho(\cdot\mid|x|\le R)$ as $R\to\infty$ (Lemma~\ref{lem:approx} of Appendix~\ref{app:approx}), and the right-hand side is continuous in $(\Sp,\ms)$.
+
+\emph{Together.}
+Square~\eqref{eq:IT} and apply Cauchy--Schwarz with $\E[\st_w^2]=A$: $\sigma^2(\E[\cos Y_z\st_p^2])^2\le8A\,\E[\sin^2Y_z\,\Dp^2]$.
+Insert~\eqref{eq:bT}; the last form of~\eqref{eq:core} uses $\ms\le1$.
+\end{proof}
+
+Theorem~\ref{thm:core} needs neither (M1) nor (H2).
+The only property of the blur it uses beyond integration by parts is that it is isotropic, so that its restriction to the lines of fixed position is again a Gaussian blur of the same width.
+The losses in~\eqref{eq:core} are those of one Cauchy--Schwarz inequality, of the chord~\eqref{eq:chord} and of Jensen's inequality; how close they come to equality on recorded states is reported in Sec.~\ref{sec:verification}.
+
+We use the same tool once more, on the lines $\{p=\mathrm{const}\}$ and for the second derivative along $z$.
+
+\begin{lemma}[Second derivative along the position]\label{lem:W}
+Let $I_z=\E[\st_z^2]$ and $\Xi^2=\E[\Wzz^2]$ with $\Wzz=\sigma^2\partial_z^2\varrho/\varrho$.
+For every state and every $0<\tau<1$,
+\[
+\Xi^2\ \le\ I_z\Big(\frac{1}{1-\tau}\ln\frac{1}{\tau I_z}+1\Big).
+\]
+\end{lemma}
+
+\begin{proof}
+For bounded support, the slice $f=\varrho(\cdot,p)$ is the heat flow $\nu'_p*\gaussk_t$ at $t=\sigma^2$ of a positive measure $\nu'_p$ of mass $q'(p)$, the density of $Y_p$.
+By~\eqref{eq:slice2} and~\eqref{eq:chord},
+\[
+\begin{aligned}
+\sigma^4\!\int\frac{(\partial_z^2\varrho)^2}{\varrho}\,dz&\le\sigma^4\Big(-J_p'(\sigma^2)+\frac{J_p(\sigma^2)}{\sigma^2}\Big)\\
+&\le\frac{q'(p)}{1-\tau}h_\tau\Big(\frac{\gamma'(p)}{q'(p)}\Big)+\gamma'(p),
+\end{aligned}
+\]
+with $\gamma'(p)=\sigma^2J_p(\sigma^2)$ and $\int\gamma'(p)\,dp=I_z$.
+Integrate in $p$ and use Jensen with the weights $q'(p)\,dp$ of total mass one.
+For a general state, pass to the limit as in Theorem~\ref{thm:core} (Lemma~\ref{lem:approx}).
+\end{proof}

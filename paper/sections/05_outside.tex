@@ -1,0 +1,48 @@
+\section{Outside the set \texorpdfstring{$\Oset$}{O}}
+\label{sec:outside}
+
+Theorem~\ref{thm:mainterm} is a statement about $\Gm$, the main term at the observed point.
+The threshold lemma (Lemma~\ref{lem:threshold}) is a statement about $M$, the information measured at the posterior mean.
+The two differ by the shift $\delta=m_z-Y_z=\sigma\st_z$ (Lemma~\ref{lem:tweedie}), and this section shows that the difference costs a factor close to two.
+
+\begin{lemma}[A fourth moment]\label{lem:v2z2}
+For every state, $\E[\st_v^4]\le3$, $\E[\st_z^4]\le3$ and $\E[\st_v^2\st_z^2]\le3$.
+\end{lemma}
+
+\begin{proof}
+$\st_v=-\E[Z_v\mid Y]$, so the conditional Jensen inequality gives $\E[\st_v^4]\le\E[Z_v^4]=3$, and likewise for $z$; then Cauchy--Schwarz.
+\end{proof}
+
+\begin{lemma}[Observed point and posterior mean]\label{lem:XM}
+For every state,
+\[
+\Nz\le\Nphi+\sqrt3\,\sigma\sqrt{\Nphi}+\tfrac34\sigma^2,\qquad
+\Gm\le2M+\sqrt3\,\sigma\sqrt M+\tfrac34\sigma^2 .
+\]
+If $M\ge112\sigma^2$, then $\Gm\le\kout M$ with $\kout=2+\sqrt3/\sqrt{112}+3/448\le2.17036$.
+\end{lemma}
+
+\begin{proof}
+With $\delta=\sigma\st_z$, $\varphi_0-\varphi=\cos m_z-\cos(m_z-\delta)=\cos m_z\,(1-\cos\delta)-\sin m_z\sin\delta$, so $|\varphi_0-\varphi|\le|\sin m_z|\,|\delta|+\frac12\delta^2$.
+Hence
+\[
+\Nz\le\Nphi+\tfrac\sigma2\E\big[\st_v^2|\sin m_z|\,|\st_z|\big]+\tfrac{\sigma^2}4\E[\st_v^2\st_z^2].
+\]
+By Cauchy--Schwarz, $\sin^2m_z\le2\varphi$ and Lemma~\ref{lem:v2z2}, the middle term is at most $\frac\sigma2\sqrt{4\Nphi}\sqrt3=\sqrt3\,\sigma\sqrt\Nphi$, and the last at most $\frac34\sigma^2$.
+Next, $\Gm=2\Az+\Nz\le2A+\Nz$ because $\varphi_0\ge0$, and $2A+\Nphi\le2M$, $\Nphi\le M$.
+If $\sigma^2\le M/112$, then $\sqrt3\,\sigma\sqrt M\le(\sqrt3/\sqrt{112})M$ and $\frac34\sigma^2\le\frac3{448}M$.
+\end{proof}
+
+\begin{proposition}[Outside $\Oset$]\label{prop:outside}
+Let $\rho$ satisfy \textup{(M1)} and \textup{(H2)}, let $0<\sigma\le10^{-2}$, and let $M\ge112\sigma^2$.
+Then
+\[
+g\ \ge\ \frac{\Gm}{2\kout\,\sigma J}\ \ge\ \frac{c_X}{2\kout\sqrt\Lambda}\ \ge\ \frac{0.031399}{\sqrt\Lambda}.
+\]
+\end{proposition}
+
+\begin{proof}
+Lemma~\ref{lem:threshold} gives $\sigma Jg\ge\frac12M$, Lemma~\ref{lem:XM} gives $M\ge\Gm/\kout$, and Theorem~\ref{thm:mainterm} gives the second inequality.
+\end{proof}
+
+The threshold lemma holds for every $\sigma$; the restriction $\sigma\le10^{-2}$ enters only through case~1 of Theorem~\ref{thm:mainterm}.

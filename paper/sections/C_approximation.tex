@@ -1,0 +1,31 @@
+\section{States with unbounded support}
+\label{app:approx}
+
+\begin{lemma}[Approximation]\label{lem:approx}
+Let $\rho$ be a probability measure on $\mathbb R^2$, let $R$ be so large that $\rho(B_R)\ge\frac12$ for the ball $B_R=\{|x|\le R\}$, and let $\rho_R=\rho(\cdot\mid B_R)$, with blurred density $\varrho_R$ and conditional expectations $\E_R[\cdot\mid y]$.
+For polynomials $q_1,\dots,q_n$ and a bounded continuous function $\Psi$,
+\[
+\begin{aligned}
+&\int\Psi(y)\,\varrho_R(y)\prod_{j=1}^n\E_R[q_j(Z)\mid y]\,dy\\
+&\qquad\longrightarrow\ \int\Psi(y)\,\varrho(y)\prod_{j=1}^n\E[q_j(Z)\mid y]\,dy\qquad(R\to\infty).
+\end{aligned}
+\]
+In particular $\E[\cos Y_z\st_p^2]$, $\E[\sin^2Y_z\Dp^2]$, $A$, $\Sp$, $\ms$, $\Xi^2$ and $I_z$ of $\rho_R$ converge to those of $\rho$, and~\eqref{eq:bT} and Lemma~\ref{lem:W}, proved for bounded support, hold for every state.
+\end{lemma}
+
+\begin{proof}
+\emph{Pointwise convergence.}
+For fixed $y$, $\varrho_R(y)\E_R[q(Z)\mid y]=\rho(B_R)^{-1}\int_{B_R}q((y-x)/\sigma)\,\gaussk(y-x)\,d\rho(x)$, and the integrand is bounded in $x$; by dominated convergence this tends to $\varrho(y)\E[q(Z)\mid y]$.
+Since $\varrho_R(y)\to\varrho(y)>0$, the product $\varrho_R\prod_j\E_R[q_j\mid y]=\varrho_R^{1-n}\prod_j(\varrho_R\E_R[q_j\mid y])$ converges as well.
+
+\emph{Domination.}
+By the conditional Jensen inequality, $|\E_R[q_j\mid y]|\le\E_R[|q_j|^n\mid y]^{1/n}$, and $\varrho_R\E_R[|q|^n\mid y]\le\varrho\,\E[|q|^n\mid y]/\rho(B_R)$, since the integrand is non-negative and only restricted.
+So $|\varrho_R\prod_j\E_R[q_j\mid y]|\le2\,G^*(y)$ with $G^*=\prod_j(\varrho\,\E[|q_j|^n\mid y])^{1/n}$, and H\"older's inequality gives $\int G^*\le\prod_j(\E|q_j(Z)|^n)^{1/n}<\infty$, because $Z\sim N(0,I)$ whatever the state.
+Dominated convergence gives the first claim.
+
+\emph{The consequences.}
+Each listed quantity is a finite sum of integrals of this form: $\Dp$ and $\Wzz$ are polynomials in conditional moments, and $\sin^2y_z$, $\cos y_z$ are bounded and continuous.
+The right-hand sides of~\eqref{eq:bT} and of Lemma~\ref{lem:W} are continuous functions of $(\Sp,\ms)$ and of $I_z$ on $[0,\infty)\times(0,\infty)$ and on $[0,\infty)$, so the inequalities pass to the limit.
+\end{proof}
+
+The approximation uses neither (M1) nor (H2).

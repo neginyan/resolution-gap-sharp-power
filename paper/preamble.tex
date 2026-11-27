@@ -1,0 +1,54 @@
+% preamble.tex -- paper L (revtex4-2, aps, pre, twocolumn)
+\usepackage{amsmath,amssymb,amsthm,bm}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\raggedbottom
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=black]{hyperref}
+
+% theorem environments (one counter in the main text; the appendices number their results A1, B1, ...)
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+% notation
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\Jvv}{J_{vv}}
+\newcommand{\Jww}{J_{ww}}
+\newcommand{\keff}{k_{\mathrm{eff}}}
+\newcommand{\Lb}{\bar L}
+\newcommand{\Var}{\operatorname{Var}}
+\newcommand{\Cov}{\operatorname{Cov}}
+\newcommand{\st}{\tilde s}
+\newcommand{\Ht}{\tilde H}
+\newcommand{\gaussk}{\mathcal N}
+\newcommand{\Oset}{\mathcal O}
+\newcommand{\Aw}{A_w}
+\newcommand{\Nphi}{N_\varphi}
+\newcommand{\Az}{A_w^0}
+\newcommand{\Nz}{N_\varphi^0}
+\newcommand{\Gm}{\Gamma}
+\newcommand{\BF}{B_{\mathrm F}}
+\newcommand{\Wzz}{W_{zz}}
+\newcommand{\Dp}{D}
+\newcommand{\Sp}{S_p}
+\newcommand{\ms}{\mu_s}
+\newcommand{\kout}{k_{\mathrm{out}}}
+\newcommand{\code}[1]{\texttt{#1}}
+% DOIs
+\newcommand{\Edoi}{10.5281/zenodo.23617342}
+\newcommand{\Fdoi}{10.5281/zenodo.23746971}
+\newcommand{\Hdoi}{10.5281/zenodo.23932698}
+\newcommand{\Idoi}{10.5281/zenodo.24371172}
+\newcommand{\Jdoi}{10.5281/zenodo.24418628}
+\newcommand{\Kdoi}{10.5281/zenodo.24531663}
+\newcommand{\Fcodedoi}{10.5281/zenodo.23746555}
+\newcommand{\Kcodedoi}{10.5281/zenodo.24531112}
+\newcommand{\Krepourl}{https://github.com/neginyan/resolution-gap-every-state}
+% the code of this paper
+\newcommand{\Lrepourl}{https://github.com/neginyan/resolution-gap-sharp-power}

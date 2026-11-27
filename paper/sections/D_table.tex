@@ -1,0 +1,84 @@
+\begin{table*}[p]
+\caption{The explicit constants of the proof, recomputed in outward-rounded interval arithmetic (60 decimal digits; \texttt{src/l\_constants.py}). Each row gives the exact expression, the enclosure of its value (shown to ten digits; both ends agree to that precision unless an interval is shown), and the relation to the printed value that is used in the text. All 54 claims hold. The table continues as Table~\ref{tab:constants2}.}
+\label{tab:constants}
+\footnotesize
+\begin{ruledtabular}
+\begin{tabular}{p{0.56\textwidth}p{0.2\textwidth}p{0.16\textwidth}}
+claim & enclosure & printed value\\
+\hline
+\multicolumn{3}{l}{\emph{Threshold (Lemma~\ref{lem:threshold})}}\\
+c4 = sqrt(2.03\^{}2 + 2 * 2.87\^{}2) & 4.538138385 & $\le$ 4.5382\\
+112/2 - 4.5382 sqrt112 - 7.77 ($>$ 0) & 0.2022056005 & $\ge$ 0.2022\\
+x = sqrt112 $\ge$ c4 (the quadratic increases from there) & 10.58300524 & $\ge$ 4.5382\\
+\multicolumn{3}{l}{\emph{Numerator (Lemma~\ref{lem:numerator})}}\\
+c1 = sqrt3/2 + sqrt3 + sqrt960/6 & 7.762054006 & $\le$ 7.77\\
+c2 = (2 sqrt2 + sqrt(3/2))/sqrt2 & 2.866025404 & $\le$ 2.87\\
+c3 = (2 sqrt2 + sqrt(3/2))/2 & 2.026585998 & $\le$ 2.03\\
+\multicolumn{3}{l}{\emph{Expansion at the observed point (Lemma~\ref{lem:EGD})}}\\
+sqrt15/6 & 0.6454972244 & $\le$ 0.6455\\
+\multicolumn{3}{l}{\emph{Main term (Theorem~\ref{thm:mainterm})}}\\
+lambda\_400 = (1 - 1/20)\^{}2/2 - 2/400 & 0.44625 & $=$ 0.44625\\
+c\_X = lambda\_400/((1 + 1/400) sqrt(32/3)) & 0.1362948626 & $\ge$ 0.13629\\
+1/(e tau), tau = 0.1 (case 2 threshold for S*) & 3.678794412 & $\ge$ 3.678\\
+case 2: $\Gamma$ $>$ 1/(4 e tau) and $\Gamma$/(sigma J) $>$ 1/(8 e tau sigma); 1/(8 e tau) & 0.4598493015 & $\ge$ 0.4598\\
+case 1 at sigma = 1e-2: 1/(401 sigma) - c\_X/sqrt(Lambda) $>$ 0 & 0.2161992933 & $>$ 0\\
+Lambda at sigma = 1e-2 & 16.87632192 & $\le$ 16.88\\
+case 1: 1/(401 sigma) at sigma = 1e-2 & 0.2493765586 & $\ge$ 0.2493\\
+Lambda $\ge$ (ln(2 pi\^{}2) + ln 20)/0.9 $\ge$ 1 for sigma $\le$ 1 (so c\_X/sqrt(Lambda) $\le$ c\_X $<$ 0.2493) & 6.64259914 & $\ge$ 1\\
+\multicolumn{3}{l}{\emph{Outside $\mathcal O$ (Lemma~\ref{lem:XM})}}\\
+k\_out = 2 + sqrt3/sqrt112 + 3/448 & 2.170359846 & $\le$ 2.17036\\
+2 k\_out & 4.340719692 & $\le$ 4.34072\\
+\end{tabular}
+\end{ruledtabular}
+\end{table*}
+\begin{table*}[p]
+\caption{The explicit constants of the proof (continued from Table~\ref{tab:constants}).}
+\label{tab:constants2}
+\footnotesize
+\begin{ruledtabular}
+\begin{tabular}{p{0.56\textwidth}p{0.2\textwidth}p{0.16\textwidth}}
+claim & enclosure & printed value\\
+\hline
+\multicolumn{3}{l}{\emph{Inside $\mathcal O$ (Sec.~\ref{sec:inside})}}\\
+C\_X = 224 + sqrt(336) + 3/4 & 243.0803028 & $\le$ 243.081\\
+E[phi0 st\_p\^{}2] coefficient 2(112 + sqrt336 + 3/4) & 262.1606056 & $\le$ 262.161\\
+twice that & 524.3212111 & $\le$ 524.322\\
+$|$f'(a0)$|$ (the tangent point is a near-maximizer) & 8.141140537e-15 & $\le$ 1e-12\\
+P* $\le$ f(a0) + $|$f'(a0)$|$ 112 (tangent of the concave f at a0 = 75.0558) & 20110.70813 & $\le$ 20110.71\\
+f'' $<$ 0 on [0,112): -6 - 12/sqrt(3(112-a)) - 9a/(3(112-a))\^{}(3/2) $<$ 0 (every term negative) &  & holds\\
+S\_max(a) = 451 - 3a + 4 sqrt(3(112 - a)) decreases; S\_max(112) = 115 & 115 & $=$ 115\\
+(451 + 4 sqrt336) 1e-4 (the largest S\_p at sigma = 1e-2) & 0.05243212111 & $\le$ 0.053\\
+leading coefficient of B\_max: 2 sqrt(8 P*), P* = 20110.71 (printed as about 802) & 802.2111443 & $\le$ 802.3\\
+S\_max $\le$ 451 + 4 sqrt336 (for the monotonicity of S ln(1/(tau S)) at sigma $\le$ 1e-2): (451 + 4 sqrt336) 1e-4 $<$ 1/e &  & holds\\
+J\_max(2.3e-8), tau\_B = 0.025 (P* = 20110.71, 524.322) & 0.0001091530125 & $\le$ 1.0916e-4\\
+J\_max(2.3e-8) $\le$ J0 = 1.1e-4 & 0.0001091530125 & $\le$ 0.00011\\
+B\_max/(sigma sqrt l) at sigma = 1e-6 (compared with the records) & 1127.149118 & $\le$ 1140\\
+B\_max/(sigma sqrt l) at sigma = 1e-12 (compared with the records) & 1137.919849 & $\le$ 1140\\
+monotonicity of J\_max: 2 l - ln(115 tau\_B) $>$ 1 at sigma = 2.3e-8 & 34.11949057 & $>$ 1\\
+sigma\^{}2 $\le$ 2 pi\^{}2 J0/(1 - 2 J0) & 0.002171790762 & $\le$ 2.1718e-3\\
+alpha $\ge$ 1/(2(pi\^{}2 + 2.1718e-3)) & 0.05064944644 & $\ge$ 0.050649\\
+Xi\^{}2 $\le$ J0 (ln(1/(tau\_W J0))/(1 - tau\_W) + 1) & 0.00150186423 & $\le$ 1.50187e-3\\
+monotonicity of x (ln(1/(tau x))/(1 - tau) + 1) on (0, J0]: J0 $<$ exp(-tau\_W)/tau\_W & 12.03738402 & $>$ 0\\
+Xi $\le$ sqrt(1.50187e-3) & 0.03875396754 & $\le$ 0.038754\\
+Xi\^{}2/alpha & 0.02965251041 & $\le$ 0.029653\\
+Xi/(2 sqrt alpha) & 0.08609959363 & $\le$ 0.086100\\
+0.6455 sqrt(J0)/alpha & 0.1336662346 & $\le$ 0.133667\\
+bracket = sum of the three printed terms & 0.24942 & $\le$ 0.249420\\
+bracket $\le$ 1/4 & 0.24942 & $\le$ 0.25\\
+margin of the bracket: 1/4 - 0.249420 & 0.00058 & $\ge$ 0.000580\\
+the bracket without rounding the inputs (for comparison) & 0.249416168 & $\le$ 0.249417\\
+its margin 1/4 - bracket (unrounded inputs) & 0.000583832037 & $\ge$ 0.000583\\
+\multicolumn{3}{l}{\emph{Theorem~\ref{thm:main}}}\\
+c\_X/(2 k\_out) & 0.03139913936 & $\ge$ 0.031399\\
+C' = (ln(2(pi\^{}2 + 1e-4)) + ln 20)/2 & 2.989174679 & $\le$ 2.990\\
+c' = c\_X/(2 k\_out) sqrt(0.9/2) & 0.02106318301 & $\ge$ 0.02106\\
+inside O: (3/4) c\_X & 0.1022211469 & $\ge$ 0.1022\\
+inside O, in the form of Theorem 1: 0.1022 sqrt(0.45) $>$ c' & 0.06855784419 & $\ge$ 0.068\\
+\multicolumn{3}{l}{\emph{Numbers quoted in the text}}\\
+c'/sqrt(l + C') at sigma = 1e-15 & 0.003437764832 & $\ge$ 3.43e-3\\
+c'/sqrt(l + C') at sigma = 1e-24 & 0.002759324576 & $\le$ 2.760e-3\\
+the comb of Ref.~\cite{F} at 1e-24: g = 0.168869 over c'/sqrt(l + C') & 61.19939694 & $\ge$ 61.1\\
+Ref.~\cite{K}'s bound at sigma = 1e-15 & 2.794467061e-08 & $\le$ 2.8e-8\\
+\end{tabular}
+\end{ruledtabular}
+\end{table*}

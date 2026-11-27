@@ -1,0 +1,132 @@
+\section{Setting and main result}
+\label{sec:setting}
+
+\subsection{The state, the observer and the gap}
+A \emph{state} is a probability measure $\rho$ on $\mathbb R^2$; $X\sim\rho$.
+Coordinates $(v,w)$ are the unstable and stable directions of the pendulum at its upper equilibrium, and $z=(v+w)/\sqrt2$, $p=(v-w)/\sqrt2$ are its position and momentum.
+We assume
+\begin{equation}
+\text{(M1)}\quad \E|X|<\infty,\qquad\qquad \text{(H2)}\quad \Var(X_z)\le\pi^2 .
+\label{eq:assumptions}
+\end{equation}
+No density is required.
+(H2) is part of the problem: the observer looks at the neighbourhood of the equilibrium, one period of the pendulum in $z$.
+(M1) makes the gap well defined (Proposition~\ref{prop:gap}).
+
+The observer sees $Y=X+\sigma Z$ with $Z\sim N(0,I_2)$ independent of $X$ and $\sigma>0$; we write $Z=(Y-X)/\sigma$ throughout.
+The blurred density is $\varrho=\rho*\gaussk_{\sigma^2}$, where $\gaussk_t$ is the centred Gaussian density of covariance $tI$, and $\E$ is the expectation over $Y\sim\varrho$ (or over the pair $(X,Y)$).
+With the score $s=\nabla\ln\varrho$ and $f(x)=(x_p,\sin x_z)$ in the $(z,p)$ components, the critical rate and the gap are~\cite{E}
+\begin{equation}
+R=\frac{\E\big[s\cdot\E[f(X)\mid Y]\big]}{\sigma^2\E|s|^2},\qquad g=\frac{1-R}{\sigma}.
+\label{eq:gap}
+\end{equation}
+
+\subsection{Dimensionless quantities}
+Let $\st=\sigma s=-\E[Z\mid Y]$ and $\Ht=-\sigma^2\nabla^2\ln\varrho=I-\Cov(Z\mid Y)$ (Lemma~\ref{lem:tweedie}), and
+\begin{equation}
+A=\E[\st_w^2],\qquad B=\E[\st_v^2],\qquad J=A+B .
+\label{eq:AB}
+\end{equation}
+$A$ and $B$ are the Fisher informations of $\varrho$ along $w$ and $v$ in units of $\sigma^{-2}$; $0<A,B\le1$, since $\E[\st_i^2]\le\E[Z_i^2]=1$.
+With the posterior mean $m=\E[X\mid Y]$ and $\varphi=1-\cos m_z$,
+\begin{equation}
+\Aw=\E[\st_w^2(1-\tfrac14\varphi)],\quad \Nphi=\tfrac12\E[\st_v^2\varphi],\quad M=A+\Nphi,
+\label{eq:M}
+\end{equation}
+and
+\begin{equation}
+\Oset=\{\text{states with } M<112\,\sigma^2\}.
+\label{eq:Oset}
+\end{equation}
+At the observed point instead of the posterior mean, with $\varphi_0=1-\cos Y_z$,
+\begin{equation}
+\Az=\E[\st_w^2(1-\tfrac14\varphi_0)],\quad \Nz=\tfrac12\E[\st_v^2\varphi_0],\quad \Gm=2\Az+\Nz .
+\label{eq:Gamma}
+\end{equation}
+$\Gm$ is the main term of the gap (Lemma~\ref{lem:EGD}).
+Since $0\le\varphi_0\le2$, $1-\frac14\varphi_0\ge\frac12$ and
+\begin{equation}
+A\le2\Az,\qquad A+\Nz\le\Gm .
+\label{eq:AleGamma}
+\end{equation}
+We also use $\Wzz=\sigma^2\partial_z^2\varrho/\varrho=\E[Z_z^2-1\mid Y]$, $I_z=\E[\st_z^2]\le J$, and
+\begin{equation}
+\begin{gathered}
+\ell=\ln\frac1\sigma,\qquad \alpha=\frac1{2(\pi^2+\sigma^2)},\\
+\Lb=2\ell+\ln\frac1\alpha,\qquad \Lambda=\frac{\Lb+\ln20}{0.9}.
+\end{gathered}
+\label{eq:Lambda}
+\end{equation}
+For $\sigma\le10^{-2}$, $\ln(1/\alpha)\le\ln(2(\pi^2+10^{-4}))$ and therefore $\Lambda\le\frac{2}{0.9}(\ell+C')$ with $C'=2.990$ (App.~\ref{app:constants}).
+
+\subsection{The main result}
+
+\begin{theorem}[The sharp logarithmic lower bound]\label{thm:main}
+Let $\rho$ satisfy \textup{(M1)} and \textup{(H2)}, and let $c'=0.02106$ and $C'=2.990$.
+\begin{enumerate}
+\item[(a)] If $0<\sigma\le10^{-2}$ and $M\ge112\sigma^2$, then
+\[
+g\ \ge\ \frac{c'}{\sqrt{\ell+C'}} .
+\]
+\item[(b)] If $0<\sigma\le2.3\times10^{-8}$, then the same bound holds for every state.
+Inside $\Oset$ the stronger bound $g\ge0.1022/\sqrt\Lambda$ holds.
+\end{enumerate}
+\end{theorem}
+
+Part (a) covers every state outside $\Oset$, that is, every state whose information along $w$ and curved information along $v$ together exceed $112\sigma^2$.
+The range of part (b) is set by the analysis inside $\Oset$ (Sec.~\ref{sec:inside}).
+The constant $c'$ is the closed form $\frac{c_X}{2\kout}\sqrt{0.45}=0.021063\ldots$ rounded down, with $c_X$ of Theorem~\ref{thm:mainterm} and $\kout$ of Lemma~\ref{lem:XM}; App.~\ref{app:constants} lists every constant with its enclosure.
+
+\subsection{Tools}
+We use the following results, proved again in Appendix~\ref{app:tools}.
+
+\begin{lemma}[Integration by parts]\label{lem:ibp}
+Call a \emph{moment envelope} a finite sum of terms $c\prod_j\E[|q_j(Z)|\mid Y=y]$ with $c\ge0$ and polynomials $q_j$.
+(i) Every moment envelope is $\varrho$-integrable.
+(ii) If $G\in C^1(\mathbb R^2)$ and $|G|$, $|\nabla G|$ are bounded by moment envelopes, then $\varrho G$ and $\partial_e(\varrho G)$ are integrable and $\int\partial_e(\varrho G)\,dy=0$ for every direction $e$.
+(iii) Under \textup{(M1)}, $\E[s_e\,a(Y)]=-\partial_ea$ for every affine function $a$ and every direction $e$.
+\end{lemma}
+
+Functions of $y$ that are $C^1$ and bounded together with their gradient, conditional moments $\E[q(Z)\mid Y]$, the posterior mean $m$ and functions such as $\sin m_z$ and $\cos Y_z$ have derivatives bounded by moment envelopes (Lemma~\ref{lem:tweedie}); Lemma~\ref{lem:ibp}(ii) applies to products of them.
+
+\begin{lemma}[Tweedie~\cite{Robbins,Efron}]\label{lem:tweedie}
+$\st=-\E[Z\mid Y]$, $\Ht=I-\Cov(Z\mid Y)$, $m=Y+\sigma^2s$, and $\sigma^2\partial_i\partial_j\varrho/\varrho=\E[Z_iZ_j\mid Y]-\delta_{ij}$; the posterior cumulants of $X$ of order three are $\sigma^6\partial^3\ln\varrho$; and $\Cov(X_i,F(X)\mid y)=\sigma^2\partial_i\E[F(X)\mid y]$ for $F$ bounded or of linear growth.
+\end{lemma}
+
+\begin{proposition}[Gap formula~\cite{E}]\label{prop:gap}
+Under \textup{(M1)}, $R$ is well defined, $J>0$, and $\sigma Jg=2A+N$ with $N=\E\big[s_p(Y)\big(f_0(X_z)-f_0(Y_z)\big)\big]$, $f_0(x)=x-\sin x$.
+\end{proposition}
+
+\begin{lemma}[Cram\'er--Rao floor~\cite{Cramer,Rao}]\label{lem:CR}
+Under \textup{(M1)} and \textup{(H2)}, $A\ge\alpha\sigma^2$.
+\end{lemma}
+
+\begin{lemma}[Threshold~\cite{E,F,K}]\label{lem:threshold}
+Under \textup{(M1)}, if $M\ge112\sigma^2$, then $\sigma Jg\ge\frac12(2\Aw+\Nphi)\ge\frac12M$.
+\end{lemma}
+
+\begin{lemma}[Expansion around the observed point~\cite{K}]\label{lem:EGD}
+Under \textup{(M1)},
+\[
+\begin{gathered}
+\sigma Jg=\Gm+E_2+R',\qquad E_2=\tfrac\sigma2\E[\st_p\sin Y_z\,\Wzz],\\
+|R'|\le0.6455\,\sigma^2\sqrt J,
+\end{gathered}
+\]
+and $|E_2|\le\frac\sigma2\sqrt{\Sp}\,\|\Wzz\|_2$ with $\Sp=\E[\sin^2Y_z\,\st_p^2]$.
+\end{lemma}
+
+Lemma~\ref{lem:threshold} rests on the branch identity of Ref.~\cite{E} and on an expansion of the gap around the posterior mean from Ref.~\cite{F}; both are proved in Appendix~\ref{app:tools}.
+The one further tool is the log-convexity of the one-dimensional Fisher information along the heat flow~\cite{LNW}, Lemma~\ref{lem:lnw} of Appendix~\ref{app:lnw}, with the two facts that come with it:
+
+\begin{lemma}[One-dimensional facts]\label{lem:onedim}
+Let $\nu$ be a positive finite measure on $\mathbb R$ with bounded support and mass $q$, $f_t=\nu*\gaussk_t$, $s=(\ln f_t)'$ and $J(t)=\int f_ts^2$.
+For $0<\tau<1$,
+\begin{align}
+4\int\big((\sqrt{f_t})''\big)^2&=\int f_t s'^2-\tfrac1{12}\int f_ts^4\ \le\ -J'(t),\label{eq:slice1}\\
+\int\frac{(f_t'')^2}{f_t}&\le -J'(t)+\frac{J(t)}t,\label{eq:slice2}\\
+-J'(t)&\le\frac{J(t)}{(1-\tau)t}\,\ln\frac{q}{\tau tJ(t)} .\label{eq:chord}
+\end{align}
+\end{lemma}
+
+All three are proved in Appendix~\ref{app:lnw}; \eqref{eq:chord} is the log-convexity of $J$ combined with $J(\tau t)\le q/(\tau t)$.

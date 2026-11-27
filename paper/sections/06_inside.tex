@@ -1,0 +1,129 @@
+\section{Inside the set \texorpdfstring{$\Oset$}{O}}
+\label{sec:inside}
+
+Inside $\Oset$ the information along $w$ and the curved information along $v$ are of order $\sigma^2$, and the threshold lemma is not available.
+We use the expansion around the observed point, Lemma~\ref{lem:EGD}, whose remainders are small compared with $\Gm$ as soon as the total information $J$ is small.
+Two steps make this work: Theorem~\ref{thm:core} shows that inside $\Oset$ the unstable information $B$, and hence $J$, is small when $\sigma$ is; and Lemma~\ref{lem:W} controls the second derivative $\Wzz$ that appears in $E_2$.
+
+Throughout this section two parameters of the form $\tau$ appear, one for each application of Lemma~\ref{lem:onedim}: $\tau_B$ in the bound on $B$, and $\tau_W$ in the bound on $\Wzz$.
+They are chosen independently.
+
+\subsection{The unstable information}
+
+\begin{proposition}[$v$-information inside $\Oset$]\label{prop:Binside}
+Let $0<\sigma\le10^{-2}$, $0<\tau_B<1$, and $M<112\sigma^2$.
+Then $\Gm<243.081\,\sigma^2$ and
+\[
+\begin{gathered}
+B\ \le\ B_{\max}(\sigma):=\Big(\sqrt{112}\,\sigma+\sqrt{2\sigma R_O+524.322\,\sigma^2}\Big)^2,\\
+R_O=\sqrt{\frac{8P^*\big(2\ell-\ln(115\tau_B)\big)}{1-\tau_B}},
+\end{gathered}
+\]
+with
+\begin{equation}
+\begin{gathered}
+P^*=\max_{0\le a\le112}a\,S_{\max}(a)\le20110.71,\\
+S_{\max}(a)=451-3a+4\sqrt{3(112-a)} .
+\end{gathered}
+\label{eq:Pstar}
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+Write $A=a\sigma^2$ and $\Nphi=n\sigma^2$, so $a,n\ge0$ and $a+n<112$.
+By Lemma~\ref{lem:XM}, $\Nz\le(n+\sqrt{3n}+\frac34)\sigma^2$ and $\Gm<(224+\sqrt{336}+\frac34)\sigma^2\le243.081\,\sigma^2$.
+
+\emph{The product.}
+By (E1), $\Sp\le4\Nz+A\le(4n+4\sqrt{3n}+3+a)\sigma^2$, which increases in $n$; with $n\le112-a$ this gives $\Sp\le S_{\max}(a)\,\sigma^2$.
+The function $S_{\max}$ decreases on $[0,112]$, so $115\le S_{\max}(a)\le451+4\sqrt{336}$, and for $\sigma\le10^{-2}$ the value $S_{\max}(a)\sigma^2\le0.053$ lies where $h_{\tau_B}$ increases.
+Therefore
+\[
+\begin{aligned}
+A\,h_{\tau_B}(\Sp)&\le a\sigma^2\cdot S_{\max}(a)\sigma^2\ln\frac{1}{\tau_BS_{\max}(a)\sigma^2}\\
+&\le a\,S_{\max}(a)\,\sigma^4\big(2\ell-\ln(115\tau_B)\big)\\
+&\le P^*\sigma^4\big(2\ell-\ln(115\tau_B)\big).
+\end{aligned}
+\]
+The monotonicity is used on the product $h_{\tau_B}(\Sp)$, and the lower bound $S_{\max}\ge115$ only inside the logarithm, after the product has been bounded.
+The bound~\eqref{eq:Pstar} on $P^*$ is checked in App.~\ref{app:constants}; the maximum is attained near $a=75.06$.
+
+\emph{The core.}
+Theorem~\ref{thm:core} with $\tau=\tau_B$ now gives $\sigma\,|\E[\cos Y_z\,\st_p^2]|\le\sigma^2R_O$.
+
+\emph{The other side.}
+$\E[\varphi_0\st_p^2]\le\E[\varphi_0\st_v^2]+\E[\varphi_0\st_w^2]\le2\Nz+2A\le2(112+\sqrt{336}+\frac34)\sigma^2\le262.161\,\sigma^2$, using $n+a<112$ and $n\le112$.
+With (E4),
+\[
+\begin{aligned}
+\tfrac12\big(\sqrt B-\sqrt A\big)^2&\le\E[\st_p^2]=\E[\cos Y_z\,\st_p^2]+\E[\varphi_0\st_p^2]\\
+&\le\sigma R_O+262.161\,\sigma^2 .
+\end{aligned}
+\]
+If $B\ge A$, then $\sqrt B\le\sqrt A+\sqrt{2\sigma R_O+524.322\,\sigma^2}$ with $\sqrt A<\sqrt{112}\,\sigma$; if $B<A$, then $B<112\sigma^2$.
+\end{proof}
+
+The bound is of order $B\lesssim802\,\sigma\sqrt{2\ell}$: inside $\Oset$ the unstable information can exceed $\sigma^2$, but only by a factor of order $\sigma^{-1}\sqrt\ell$.
+It does not pass through the effective wavenumber of Ref.~\cite{F}.
+
+\subsection{Small information}
+
+\begin{theorem}[Small information]\label{thm:small}
+Let $\rho$ satisfy \textup{(M1)} and \textup{(H2)}, and let $J\le J_0=1.1\times10^{-4}$.
+Then $|E_2+R'|\le\frac14(\Nz+A)\le\frac14\Gm$, and therefore $\sigma Jg\ge\frac34\Gm$.
+\end{theorem}
+
+\begin{proof}
+\emph{The size of $\sigma$.}
+Lemma~\ref{lem:CR} gives $\alpha\sigma^2\le A\le J$, that is, $\sigma^2\le2(\pi^2+\sigma^2)J$; so $\sigma^2\le2\pi^2J_0/(1-2J_0)\le2.1718\times10^{-3}$ and $\alpha\ge1/(2(\pi^2+2.1718\times10^{-3}))\ge0.050649$.
+
+\emph{The second derivative.}
+Take $\tau_W=1/13$ in Lemma~\ref{lem:W}.
+The function $x\mapsto x\big(\ln(1/(\tau_Wx))/(1-\tau_W)+1\big)$ has the derivative $(\ln(1/(\tau_Wx))-\tau_W)/(1-\tau_W)$, which is positive for $x<e^{-\tau_W}/\tau_W$, in particular on $(0,J_0]$.
+Since $\st_z^2=\frac12(\st_v+\st_w)^2\le\st_v^2+\st_w^2$, $I_z\le J\le J_0$, and Lemma~\ref{lem:W} gives
+\[
+\Xi^2\le J_0\Big(\frac{1}{1-\tau_W}\ln\frac1{\tau_WJ_0}+1\Big)\le1.50187\times10^{-3},
+\]
+and $\Xi\le0.038754$.
+
+\emph{The remainders.}
+By Lemma~\ref{lem:EGD} and (E1), $\sqrt{\Sp}\le2\sqrt{\Nz}+\sqrt A$, so
+\[
+\begin{aligned}
+|E_2|&\le\sigma\Xi\sqrt{\Nz}+\tfrac{\sigma\Xi}2\sqrt A\le\tfrac14\Nz+\sigma^2\Xi^2+\tfrac{\sigma\Xi}2\sqrt A\\
+&\le\tfrac14\Nz+\Big(\frac{\Xi^2}\alpha+\frac{\Xi}{2\sqrt\alpha}\Big)A,
+\end{aligned}
+\]
+using $\sigma^2\le A/\alpha$; and $|R'|\le0.6455\,\sigma^2\sqrt J\le(0.6455\sqrt{J_0}/\alpha)\,A$.
+The bracket is
+\begin{equation}
+\begin{aligned}
+&\frac{\Xi^2}\alpha+\frac{\Xi}{2\sqrt\alpha}+\frac{0.6455\sqrt{J_0}}\alpha\\
+&\quad\le0.029653+0.086100+0.133667=0.249420\le\tfrac14 ,
+\end{aligned}
+\label{eq:bracket}
+\end{equation}
+each term evaluated with the bounds above and rounded up (App.~\ref{app:constants}).
+So $|E_2+R'|\le\frac14(\Nz+A)\le\frac14\Gm$ by~\eqref{eq:AleGamma}; insert into Lemma~\ref{lem:EGD}.
+\end{proof}
+
+The margin in~\eqref{eq:bracket} is $0.000580$.
+It is small, and it is kept by the directions of rounding listed in App.~\ref{app:constants}: every input enters the bracket through a bound in the direction that increases the bracket.
+The largest of the three terms is the one of $R'$; the second derivative contributes less than half.
+
+\subsection{The range}
+
+\begin{proposition}[Inside $\Oset$]\label{prop:inside}
+Let $\rho$ satisfy \textup{(M1)} and \textup{(H2)}, let $0<\sigma\le2.3\times10^{-8}$, and let $M<112\sigma^2$.
+Then $\sigma Jg\ge\frac34\Gm$ and
+\[
+g\ \ge\ \frac{3c_X}{4\sqrt\Lambda}\ \ge\ \frac{0.1022}{\sqrt\Lambda}.
+\]
+\end{proposition}
+
+\begin{proof}
+Take $\tau_B=0.025$ in Proposition~\ref{prop:Binside}.
+Then $J=A+B<J_{\max}(\sigma):=112\sigma^2+B_{\max}(\sigma)$.
+The function $J_{\max}$ increases on $(0,2.3\times10^{-8}]$: $\sigma^2$ does, and $\sigma\sqrt{c-2\ln\sigma}$ has the derivative $(c-2\ln\sigma-1)/\sqrt{c-2\ln\sigma}$, positive where $c-2\ln\sigma>1$, with $c=-\ln(115\tau_B)$.
+At $\sigma=2.3\times10^{-8}$, $J_{\max}\le1.0916\times10^{-4}\le J_0$ (App.~\ref{app:constants}).
+Theorem~\ref{thm:small} gives $\sigma Jg\ge\frac34\Gm$, and Theorem~\ref{thm:mainterm} gives the bound on $g$.
+\end{proof}

@@ -1,0 +1,17 @@
+\section{Conclusion}
+\label{sec:conclusion}
+
+We have proved that the resolution gap of the pendulum near its upper equilibrium obeys $g\ge c'/\sqrt{\ln(1/\sigma)+C'}$ with $c'=0.02106$ and $C'=2.990$, for every state with a finite first moment and $\Var(X_z)\le\pi^2$: for all $0<\sigma\le2.3\times10^{-8}$, and for all $0<\sigma\le10^{-2}$ outside the set $\Oset$ of states whose information is below $112\sigma^2$.
+The power $-\frac12$ is the conjectured one and is optimal.
+The proof has one new step, the sheared transposed Heisenberg inequality of Theorem~\ref{thm:core}; everything else is a careful bookkeeping of where the information of a state can sit, together with the log-convexity of the one-dimensional Fisher information along the heat flow~\cite{LNW}.
+The bound improves the previous bound for every state~\cite{K} by five orders of magnitude at $\sigma=10^{-15}$, and it widens the range by six orders of magnitude.
+In the observer's terms: a state may try to hide its unstable sharpness, but on every line of fixed position the blur keeps its width, so the reconstructed motion stays slower than the true one, and the loss per unit of resolution falls no faster than one over the square root of the logarithm of how fine the lens is.
+
+\paragraph*{Next extensions.}
+Three extensions are natural.
+The first is the range.
+Inside $\Oset$ the present argument needs the total information to be at most $J_0=1.1\times10^{-4}$, because the remainder $R'$ of the expansion around the observed point is bounded by $\sigma^2\sqrt J$ rather than by a multiple of $\Gm$; a bound $|E_2+R'|\le\frac14\Gm$ inside $\Oset$ that does not depend on the size of $J$ would extend part~(b) to $0<\sigma\le10^{-2}$; the coarse blurs $\sigma>10^{-2}$, where $\ell$ is no longer large, call for their own treatment.
+The second is the precise form of the conjecture of Ref.~\cite{E}, which carries a state-dependent prefactor, $g\ge\Pi\,c/\sqrt{\ln(1/\sigma)+C}$ with $\Pi=(a/d)(1-\varepsilon)_+(1-\varepsilon_m)_+\sqrt{1-\varepsilon_\pi^2}$ in the notation of that paper.
+For states with $\varepsilon\ge0$ one has $\Pi\le1$, and Theorem~\ref{thm:main} implies that form with $c=c'$, $C=C'$ in the same ranges of $\sigma$; for states with $\varepsilon<0$ the prefactor can exceed one, and that form is not implied.
+Ref.~\cite{E} assumed, besides (H2), a condition (H1) on the second moment of $\varrho^2/\|\varrho\|_2^2$, which is not used here; the finite first moment (M1) is used, as the condition under which $g$ is defined.
+The third is the constants: on the recorded states the gap exceeds the bound by a factor of at least $61$, so $c'$ is far from sharp, and the losses of the bookkeeping in Secs.~\ref{sec:main}--\ref{sec:inside} are the place to recover it.

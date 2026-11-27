@@ -1,0 +1,12 @@
+\begin{acknowledgments}
+The author used AI assistants in this work.
+Anthropic's Claude Opus 5.5 and Claude Fable 5.2 searched for the route of the proof and for counterexamples, wrote the proofs, the verification code and the interval arithmetic, and drafted the text.
+Google's Gemini 4 Neon and OpenAI's ChatGPT (GPT-6 Sol) independently checked the manuscript and its constants; the idea of cutting the plane along the lines of fixed pendulum position and of shearing the coordinates, which became one of the keys of the proof, came from Gemini.
+The author directed the research and made all decisions.
+\end{acknowledgments}
+
+\emph{Data and code availability.}
+All code, the stored records, the interval-arithmetic computations and the verification scripts are available at \url{\Lrepourl}.
+The script \code{verification/quick.py} re-checks every explicit constant in outward-rounded interval arithmetic, the bracket~\eqref{eq:bracket} and the range of Proposition~\ref{prop:inside}, the one-dimensional identities of Appendix~\ref{app:lnw} on Gaussian mixtures, the independent point-mass evaluator on representative states, and the summaries of Sec.~\ref{sec:verification} from the stored records, in a few minutes; \code{verification/text\_numbers.py} checks the numbers printed in the text against these computations.
+Refs.~\cite{E,F,H,I,J,K} and their repositories are not changed by this work.
+

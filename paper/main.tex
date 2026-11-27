@@ -1,0 +1,41 @@
+\documentclass[aps,pre,twocolumn,superscriptaddress,nofootinbib]{revtex4-2}
+\input{preamble}
+
+\begin{document}
+
+\title{\texorpdfstring{The sharp logarithmic lower bound on the resolution gap of the arrow of time for every state}{The sharp logarithmic lower bound on the resolution gap of the arrow of time for every state}}
+
+\author{Taishi Namba}
+\email{neginyan@gmail.com}
+\affiliation{Independent Researcher, Atsugi, Kanagawa, Japan}
+
+\begin{abstract}
+\input{sections/00_abstract}
+\end{abstract}
+
+\maketitle
+
+\input{sections/01_introduction}
+\input{sections/02_setting}
+\input{sections/03_core}
+\input{sections/04_main_term}
+\input{sections/05_outside}
+\input{sections/06_inside}
+\input{sections/07_proof}
+\input{sections/08_verification}
+\input{sections/09_conclusion}
+
+\input{sections/10_back_matter}
+
+\appendix
+\makeatletter\@addtoreset{theorem}{section}\makeatother
+\renewcommand{\thetheorem}{\thesection\arabic{theorem}}
+\setcounter{theorem}{0}
+\input{sections/A_tools}
+\input{sections/B_lnw}
+\input{sections/C_approximation}
+\input{sections/D_constants}
+
+\input{sections/11_references}
+
+\end{document}

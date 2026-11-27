@@ -1,0 +1,77 @@
+\section{The main term}
+\label{sec:main}
+
+Theorem~\ref{thm:core} bounds a weighted unstable information.
+This section turns it into a lower bound on the main term $\Gm$ of the gap relative to the total information $J$.
+
+\begin{theorem}[Main term]\label{thm:mainterm}
+Let $\rho$ satisfy \textup{(M1)} and \textup{(H2)}, and let $0<\sigma\le10^{-2}$.
+Then
+\[
+\frac{\Gm}{\sigma J}\ \ge\ \frac{c_X}{\sqrt\Lambda},\qquad c_X=\frac{\lambda_{400}}{(1+\frac1{400})\sqrt{32/3}}\ge0.13629,
+\]
+with $\lambda_{400}=\tfrac12(1-\tfrac1{20})^2-\tfrac2{400}=0.44625$.
+\end{theorem}
+
+We first collect five elementary bounds.
+All of them use only $0\le\varphi_0\le2$, $\sin^2Y_z=\varphi_0(2-\varphi_0)\le2\varphi_0$, and $\st_p^2=\frac12(\st_v-\st_w)^2\le\st_v^2+\st_w^2$.
+
+\begin{lemma}[Bookkeeping]\label{lem:book}
+For every state,
+\begin{align}
+&\Sp\le S^*:=4\Nz+A, \tag{E1}\\
+&A\,S^*\le\tfrac43\Gm^2, \qquad \tfrac12\Gm\le S^*\le4\Gm, \tag{E2}\\
+&\E[\varphi_0\,\st_p^2]\le2\Gm, \tag{E3}\\
+&\E[\st_p^2]\ge\tfrac12\big(\sqrt B-\sqrt A\big)^2. \tag{E4}
+\end{align}
+Under \textup{(M1)} and \textup{(H2)}, moreover, $\Gm\ge A\ge\alpha\sigma^2$. \hfill(E5)
+\end{lemma}
+
+\begin{proof}
+(E1) $\Sp\le\E[\sin^2Y_z(\st_v^2+\st_w^2)]\le2\E[\varphi_0\st_v^2]+A=4\Nz+A$.
+(E2) By~\eqref{eq:AleGamma}, $\Nz\le\Gm-A$, so $AS^*\le A(4\Gm-3A)\le\frac43\Gm^2$.
+Also $S^*\le4(\Nz+A)\le4\Gm$, and $\Gm\le2A+\Nz\le2S^*$.
+(E3) $\E[\varphi_0\st_p^2]\le\E[\varphi_0\st_v^2]+\E[\varphi_0\st_w^2]=2\Nz+4(A-\Az)$, and $2\Nz=2\Gm-4\Az$; so the sum is $2\Gm+4A-8\Az\le2\Gm$ by $A\le2\Az$.
+(E4) $\E[\st_p^2]=\frac12(A+B)-\E[\st_v\st_w]\ge\frac12(A+B)-\sqrt{AB}$.
+(E5) $\Gm\ge A$ by~\eqref{eq:AleGamma}, and $A\ge\alpha\sigma^2$ by Lemma~\ref{lem:CR}.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:mainterm}]
+Let $\tau=0.1$ and $K=400$. Three cases.
+
+\emph{Case 1: $B<K\Gm$.}
+Then $J=A+B<(1+K)\Gm$, so $\Gm/(\sigma J)>1/(401\sigma)\ge0.2493$.
+Since $\Lambda\ge1$, this exceeds $c_X\ge c_X/\sqrt\Lambda$.
+
+\emph{Case 2: $S^*>1/(e\tau)$.}
+By (E2), $\Gm\ge S^*/4>1/(4e\tau)$; with $J\le2$, $\Gm/(\sigma J)>1/(8e\tau\sigma)\ge0.4598/\sigma$, again larger than $c_X$.
+
+\emph{Case 3: $B\ge K\Gm$ and $S^*\le1/(e\tau)$.}
+Since $h_\tau$ increases on $[0,1/(e\tau)]$, (E1) and (E2) give
+\[
+h_\tau(\Sp)\le h_\tau(S^*)=S^*\ln\frac1{\tau S^*}\le S^*\ln\frac2{\tau\Gm}.
+\]
+By (E5), $\ln(2/(\tau\Gm))\le\ln(2/(\tau\alpha\sigma^2))=\Lb+\ln20$, so~\eqref{eq:core} and (E2) give
+\begin{equation}
+\begin{aligned}
+\sigma^2\big(\E[\cos Y_z\,\st_p^2]\big)^2&\le\frac{8}{0.9}\,A\,S^*\,(\Lb+\ln20)\\
+&\le\frac{32}3\,\Gm^2\,\Lambda .
+\end{aligned}
+\label{eq:core-Gamma}
+\end{equation}
+On the other side, $\cos Y_z=1-\varphi_0$, (E3), (E4) and $A\le\Gm\le B$ give, with $b=B/\Gm\ge K$,
+\[
+\begin{aligned}
+\E[\cos Y_z\,\st_p^2]&\ge\tfrac12\big(\sqrt B-\sqrt\Gm\big)^2-2\Gm\\
+&=B\Big(\tfrac12\big(1-b^{-1/2}\big)^2-\tfrac2b\Big)\ge\lambda_{400}\,B,
+\end{aligned}
+\]
+because the bracket increases in $b$ and equals $\lambda_{400}$ at $b=400$.
+With~\eqref{eq:core-Gamma}, $\sigma\lambda_{400}B\le\Gm\sqrt{(32/3)\Lambda}$.
+Finally $J=A+B\le\Gm+B\le(1+\frac1K)B$, and the claim follows.
+\end{proof}
+
+The three cases correspond to three ways in which a state could make the ratio small.
+In case 1 the unstable information is not much larger than the main term, and the ratio is of order $1/\sigma$.
+In case 2 the main term is of order one.
+Only in case 3, where the unstable information dominates, does the logarithm of Theorem~\ref{thm:core} enter; there the weight $\cos Y_z$ is close to one wherever the unstable information sits, because the curved part $\Nz$ of the main term would otherwise be large.

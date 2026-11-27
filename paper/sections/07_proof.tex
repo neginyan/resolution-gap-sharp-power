@@ -1,0 +1,27 @@
+\section{Proof of the main theorem}
+\label{sec:proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+For $0<\sigma\le10^{-2}$, $\ln(1/\alpha)=\ln(2(\pi^2+\sigma^2))\le\ln(2(\pi^2+10^{-4}))$, so
+\begin{equation}
+\begin{gathered}
+\Lambda=\frac{2\ell+\ln(1/\alpha)+\ln20}{0.9}\le\frac{2}{0.9}\big(\ell+C'\big),\\
+C'=\tfrac12\big(\ln(2(\pi^2+10^{-4}))+\ln20\big)\le2.990 .
+\end{gathered}
+\label{eq:LambdaC}
+\end{equation}
+
+(a) By Proposition~\ref{prop:outside} and~\eqref{eq:LambdaC},
+\[
+g\ \ge\ \frac{c_X}{2\kout}\,\frac{1}{\sqrt\Lambda}\ \ge\ \frac{c_X}{2\kout}\sqrt{\frac{0.9}{2}}\;\frac{1}{\sqrt{\ell+C'}}\ \ge\ \frac{c'}{\sqrt{\ell+C'}}
+\]
+with $c'=0.02106\le(c_X/(2\kout))\sqrt{0.45}$.
+
+(b) Let $0<\sigma\le2.3\times10^{-8}$.
+If $M\ge112\sigma^2$, part (a) applies.
+If $M<112\sigma^2$, Proposition~\ref{prop:inside} gives $g\ge0.1022/\sqrt\Lambda$, and by~\eqref{eq:LambdaC} $0.1022\sqrt{0.45}\ge0.068>c'$.
+\end{proof}
+
+The proof uses (M1) through the gap formula, the threshold lemma and the expansion around the observed point (all of which rest on Proposition~\ref{prop:gap}) and through the Cram\'er--Rao floor; it uses (H2) only through the Cram\'er--Rao floor, that is, only to bound $\ln(1/A)$ by $\Lb$.
+The constants enter as follows: $c_X$ from Theorem~\ref{thm:mainterm}, the factor $2\kout$ from the threshold lemma and Lemma~\ref{lem:XM}, and $\sqrt{0.45}$ and $C'$ from~\eqref{eq:LambdaC}.
+The range $0<\sigma\le10^{-2}$ of part (a) comes from case~1 of Theorem~\ref{thm:mainterm}, and the range of part (b) from the condition $J_{\max}(\sigma)\le J_0$ of Proposition~\ref{prop:inside}.
