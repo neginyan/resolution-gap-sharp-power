@@ -10,6 +10,10 @@ Code, stored records, interval-arithmetic checks and a verification script for t
 [![verify](https://github.com/neginyan/resolution-gap-sharp-power/actions/workflows/verify.yml/badge.svg)](https://github.com/neginyan/resolution-gap-sharp-power/actions/workflows/verify.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
+<p align="center">
+  <img src="docs/overview.png" width="620" alt="The resolution gap g against the blur sharpness ℓ = ln(1/σ), on log scales. The lower bound proved here for every state and the comb states of Paper F both fall with slope −1/2, so the rate is fixed from both sides; the previous bound for every state fell as ℓ^(−5/4).">
+</p>
+
 ## The result in brief
 
 An observer sees a state of the pendulum near its upper equilibrium through Gaussian noise of width σ; the resolution gap g measures how much of the true expansion rate the blurred description loses. The logarithmic law g ≥ c′/√(ℓ + C′), ℓ = ln(1/σ), was conjectured in [Paper E](https://doi.org/10.5281/zenodo.23617342). **This paper proves it for every state, with the sharp power ℓ<sup>−1/2</sup> and explicit constants.**
